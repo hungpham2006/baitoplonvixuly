@@ -1,0 +1,1181 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+[v ___lbdiv __lbdiv `(uc  1 e 1 0 ]
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+[v ___lbmod __lbmod `(uc  1 e 1 0 ]
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"356 D:\codepic\mach1lopcode.X\newmain.c
+[v _Bao Bao `(v  1 e 1 0 ]
+"368
+[v _Cam_Bien_Dong_Bo Cam_Bien_Dong_Bo `(v  1 e 1 0 ]
+"407
+[v _Dat_Che_Do Dat_Che_Do `(v  1 e 1 0 ]
+"437
+[v _NGAT NGAT `II(v  1 e 1 0 ]
+"471
+[v _LCD_4Bit LCD_4Bit `(v  1 e 1 0 ]
+"484
+[v _LCD_Send LCD_Send `(v  1 e 1 0 ]
+"494
+[v _LCD_XoaBuf LCD_XoaBuf `(v  1 e 1 0 ]
+"505
+[v _LCD_Init LCD_Init `(v  1 e 1 0 ]
+"538
+[v _LCD_Xoa LCD_Xoa `(v  1 e 1 0 ]
+"546
+[v _LCD_Ky_Tu LCD_Ky_Tu `(v  1 e 1 0 ]
+"553
+[v _LCD_Chuoi LCD_Chuoi `(v  1 e 1 0 ]
+"567
+[v _Quet_Cong_Nghe Quet_Cong_Nghe `(v  1 e 1 0 ]
+"596
+[v _Hieu_Ung_Khoi_Dong Hieu_Ung_Khoi_Dong `(v  1 e 1 0 ]
+"677
+[v _Hieu_Ung_Che_Do Hieu_Ung_Che_Do `(v  1 e 1 0 ]
+"754
+[v _Chuyen_Che_Do Chuyen_Che_Do `(v  1 e 1 0 ]
+"777
+[v _Xoa_Buf Xoa_Buf `(v  1 e 1 0 ]
+"786
+[v _Dat_Chuoi Dat_Chuoi `(v  1 e 1 0 ]
+"797
+[v _Dat_Giua Dat_Giua `(v  1 e 1 0 ]
+"810
+[v _Dat_So Dat_So `(v  1 e 1 0 ]
+"825
+[v _Dat_2So Dat_2So `(v  1 e 1 0 ]
+"832
+[v _Dat_Gio Dat_Gio `(v  1 e 1 0 ]
+"847
+[v _Dat_Dong_Ho Dat_Dong_Ho `(v  1 e 1 0 ]
+"860
+[v _Dat_Ngay Dat_Ngay `(v  1 e 1 0 ]
+"877
+[v _Dat_Bar Dat_Bar `(v  1 e 1 0 ]
+"899
+[v _LCD_InDong LCD_InDong `(v  1 e 1 0 ]
+"919
+[v _Dong_Giua Dong_Giua `(v  1 e 1 0 ]
+"952
+[v _DS_Dat DS_Dat `(v  1 e 1 0 ]
+"960
+[v _DS_Bat_Dau DS_Bat_Dau `(v  1 e 1 0 ]
+"981
+[v _DS_Ket_Thuc DS_Ket_Thuc `(v  1 e 1 0 ]
+"990
+[v _DS_Ghi_Byte DS_Ghi_Byte `(v  1 e 1 0 ]
+"1008
+[v _DS_Doc_Byte DS_Doc_Byte `(uc  1 e 1 0 ]
+"1027
+[v _DS_Ghi DS_Ghi `(v  1 e 1 0 ]
+"1035
+[v _DS_Doc_Ram DS_Doc_Ram `(uc  1 e 1 0 ]
+"1045
+[v _Bcd2Bin Bcd2Bin `(uc  1 e 1 0 ]
+"1050
+[v _Bin2Bcd Bin2Bcd `(uc  1 e 1 0 ]
+"1056
+[v _RTC_Doc RTC_Doc `(v  1 e 1 0 ]
+"1085
+[v _RTC_Ghi RTC_Ghi `(v  1 e 1 0 ]
+"1094
+[v _RTC_Ghi_Ngay RTC_Ghi_Ngay `(v  1 e 1 0 ]
+"1102
+[v _RTC_Dat_Chan RTC_Dat_Chan `(v  1 e 1 0 ]
+"1110
+[v _DS_Thu_Chan DS_Thu_Chan `(uc  1 e 1 0 ]
+"1126
+[v _RTC_Init RTC_Init `(v  1 e 1 0 ]
+"1174
+[v _RTC_Cap_Nhat RTC_Cap_Nhat `(v  1 e 1 0 ]
+"1255
+[v _DHT_Cho DHT_Cho `(uc  1 e 1 0 ]
+"1270
+[v _DHT_Doc DHT_Doc `(uc  1 e 1 0 ]
+"1321
+[v _Do_Nhiet_Do Do_Nhiet_Do `(v  1 e 1 0 ]
+"1346
+[v _Quet_Phim Quet_Phim `(uc  1 e 1 0 ]
+"1363
+[v _Doc_Phim Doc_Phim `(uc  1 e 1 0 ]
+"1458
+[v _PWM_Init PWM_Init `(v  1 e 1 0 ]
+"1468
+[v _PWM_Set_Duty PWM_Set_Duty `(v  1 e 1 0 ]
+"1492
+[v _PWM_Map PWM_Map `(uc  1 e 1 0 ]
+"1510
+[v _Do_1_Lan Do_1_Lan `(ui  1 e 2 0 ]
+"1557
+[v _Do_Khoang_Cach Do_Khoang_Cach `(ui  1 e 2 0 ]
+"1580
+[v _So_Muc So_Muc `(uc  1 e 1 0 ]
+"1593
+[v _Co_So Co_So `(uc  1 e 1 0 ]
+"1605
+[v _Ve_Chinh Ve_Chinh `(v  1 e 1 0 ]
+"1670
+[v _Ve_Danh_Sach Ve_Danh_Sach `(v  1 e 1 0 ]
+"1710
+[v _Ve_Nhap Ve_Nhap `(v  1 e 1 0 ]
+"1789
+[v _Ve_MatKhau Ve_MatKhau `(v  1 e 1 0 ]
+"1838
+[v _Ve_ThongBao Ve_ThongBao `(v  1 e 1 0 ]
+"1895
+[v _Ve_DemNguoc Ve_DemNguoc `(v  1 e 1 0 ]
+"1910
+[v _LCD_Ve LCD_Ve `(v  1 e 1 0 ]
+"1947
+[v _Ngay_Max Ngay_Max `(uc  1 e 1 0 ]
+"1959
+[v _Dieu_Chinh Dieu_Chinh `(v  1 e 1 0 ]
+"2055
+[v _Vao_Nhap Vao_Nhap `(v  1 e 1 0 ]
+"2087
+[v _Ap_Dung Ap_Dung `(v  1 e 1 0 ]
+"2141
+[v _Chon_Muc Chon_Muc `(v  1 e 1 0 ]
+"2199
+[v _Kiem_Tra_MK Kiem_Tra_MK `(v  1 e 1 0 ]
+"2238
+[v _Xu_Ly_Phim Xu_Ly_Phim `(v  1 e 1 0 ]
+"2405
+[v _Dieu_Khien_Quat Dieu_Khien_Quat `(v  1 e 1 0 ]
+"2485
+[v _Doi_Quat Doi_Quat `(v  1 e 1 0 ]
+"2513
+[v _Xet_Nguoi_Gan Xet_Nguoi_Gan `(v  1 e 1 0 ]
+"2537
+[v _Canh_Bao Canh_Bao `(v  1 e 1 0 ]
+"2573
+[v _Den_Canh_Bao Den_Canh_Bao `(v  1 e 1 0 ]
+"2582
+[v _Tick_1s Tick_1s `(v  1 e 1 0 ]
+"2615
+[v _main main `(v  1 e 1 0 ]
+"150 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[v _PORTA PORTA `VEuc  1 e 1 @5 ]
+"200
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"262
+[v _PORTC PORTC `VEuc  1 e 1 @7 ]
+"324
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+"386
+[v _PORTE PORTE `VEuc  1 e 1 @9 ]
+"625
+[v _TMR1L TMR1L `VEuc  1 e 1 @14 ]
+"632
+[v _TMR1H TMR1H `VEuc  1 e 1 @15 ]
+"639
+[v _T1CON T1CON `VEuc  1 e 1 @16 ]
+"721
+[v _T2CON T2CON `VEuc  1 e 1 @18 ]
+"1064
+[v _CCPR2L CCPR2L `VEuc  1 e 1 @27 ]
+"1078
+[v _CCP2CON CCP2CON `VEuc  1 e 1 @29 ]
+"1143
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @31 ]
+"1239
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @129 ]
+"1309
+[v _TRISA TRISA `VEuc  1 e 1 @133 ]
+"1359
+[v _TRISB TRISB `VEuc  1 e 1 @134 ]
+"1421
+[v _TRISC TRISC `VEuc  1 e 1 @135 ]
+"1483
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"1545
+[v _TRISE TRISE `VEuc  1 e 1 @137 ]
+"1800
+[v _PR2 PR2 `VEuc  1 e 1 @146 ]
+"2213
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
+"2557
+[v _GIE GIE `VEb  1 e 0 @95 ]
+"2617
+[v _PEIE PEIE `VEb  1 e 0 @94 ]
+"2644
+[v _RA0 RA0 `VEb  1 e 0 @40 ]
+"2647
+[v _RA1 RA1 `VEb  1 e 0 @41 ]
+"2650
+[v _RA2 RA2 `VEb  1 e 0 @42 ]
+"2653
+[v _RA3 RA3 `VEb  1 e 0 @43 ]
+"2656
+[v _RA4 RA4 `VEb  1 e 0 @44 ]
+"2659
+[v _RA5 RA5 `VEb  1 e 0 @45 ]
+"2665
+[v _RB1 RB1 `VEb  1 e 0 @49 ]
+"2692
+[v _RC0 RC0 `VEb  1 e 0 @56 ]
+"2695
+[v _RC1 RC1 `VEb  1 e 0 @57 ]
+"2701
+[v _RC3 RC3 `VEb  1 e 0 @59 ]
+"2707
+[v _RC5 RC5 `VEb  1 e 0 @61 ]
+"2710
+[v _RC6 RC6 `VEb  1 e 0 @62 ]
+"2713
+[v _RC7 RC7 `VEb  1 e 0 @63 ]
+"2740
+[v _RD1 RD1 `VEb  1 e 0 @65 ]
+"2743
+[v _RD2 RD2 `VEb  1 e 0 @66 ]
+"2746
+[v _RD3 RD3 `VEb  1 e 0 @67 ]
+"2749
+[v _RD4 RD4 `VEb  1 e 0 @68 ]
+"2752
+[v _RD5 RD5 `VEb  1 e 0 @69 ]
+"2755
+[v _RD6 RD6 `VEb  1 e 0 @70 ]
+"2758
+[v _RD7 RD7 `VEb  1 e 0 @71 ]
+"2761
+[v _RE0 RE0 `VEb  1 e 0 @72 ]
+"2881
+[v _TMR1ON TMR1ON `VEb  1 e 0 @128 ]
+"2884
+[v _TMR2IE TMR2IE `VEb  1 e 0 @1121 ]
+"2887
+[v _TMR2IF TMR2IF `VEb  1 e 0 @97 ]
+"2905
+[v _TRISA0 TRISA0 `VEb  1 e 0 @1064 ]
+"2950
+[v _TRISC1 TRISC1 `VEb  1 e 0 @1081 ]
+"216 D:\codepic\mach1lopcode.X\newmain.c
+[v _CF_MIN CF_MIN `DC[6]uc  1 e 6 0 ]
+"217
+[v _CF_MAX CF_MAX `DC[6]uc  1 e 6 0 ]
+"218
+[v _CF_BUOC CF_BUOC `DC[6]uc  1 e 6 0 ]
+"219
+[v _CF_MD CF_MD `DC[6]uc  1 e 6 0 ]
+"221
+[v _TIEU_DE TIEU_DE `DC[6][16]uc  1 e 96 0 ]
+"227
+[v _TEN TEN `DC[14][9]uc  1 e 126 0 ]
+"236
+[v _KD_STAGE KD_STAGE `DC[5][16]uc  1 e 80 0 ]
+"246
+[v _buoc_gio buoc_gio `DC[4]ui  1 e 8 0 ]
+"249
+[v _symbol symbol `DC[8][8]uc  1 e 64 0 ]
+"261
+[v _MAT_KHAU MAT_KHAU `DC[4]uc  1 e 4 0 ]
+"266
+[v _flag_100ms flag_100ms `uc  1 e 1 0 ]
+"267
+[v _co_ngat co_ngat `uc  1 e 1 0 ]
+"268
+[v _fc_dem fc_dem `uc  1 e 1 0 ]
+"269
+[v _ms ms `ui  1 e 2 0 ]
+"270
+[v _T_cho T_cho `uc  1 e 1 0 ]
+"273
+[v _rtc_h rtc_h `uc  1 e 1 0 ]
+[v _rtc_m rtc_m `uc  1 e 1 0 ]
+[v _rtc_s rtc_s `uc  1 e 1 0 ]
+"274
+[v _rtc_d rtc_d `uc  1 e 1 0 ]
+[v _rtc_mo rtc_mo `uc  1 e 1 0 ]
+[v _rtc_y rtc_y `uc  1 e 1 0 ]
+"275
+[v _rtc_ok rtc_ok `uc  1 e 1 0 ]
+"276
+[v _rtc_ngay_ok rtc_ngay_ok `uc  1 e 1 0 ]
+"277
+[v _rtc_bad rtc_bad `uc  1 e 1 0 ]
+"279
+[v _rtc_err rtc_err `uc  1 e 1 0 ]
+"281
+[v _dem_100 dem_100 `ui  1 e 2 0 ]
+"282
+[v _spin spin `uc  1 e 1 0 ]
+"285
+[v _nhiet_do nhiet_do `uc  1 e 1 0 ]
+"286
+[v _dht_ok dht_ok `uc  1 e 1 0 ]
+"287
+[v _dht_loi dht_loi `uc  1 e 1 0 ]
+"288
+[v _dht_t dht_t `uc  1 e 1 0 ]
+"289
+[v _dem_nd dem_nd `uc  1 e 1 0 ]
+"290
+[v _dem_kc dem_kc `uc  1 e 1 0 ]
+"291
+[v _khoang_cach khoang_cach `ui  1 e 2 0 ]
+"294
+[v _che_do che_do `uc  1 e 1 0 ]
+"295
+[v _quat_on quat_on `uc  1 e 1 0 ]
+"296
+[v _cb_kc_on cb_kc_on `uc  1 e 1 0 ]
+"297
+[v _cb_nd_on cb_nd_on `uc  1 e 1 0 ]
+"298
+[v _kc_en kc_en `uc  1 e 1 0 ]
+"299
+[v _nd_en nd_en `uc  1 e 1 0 ]
+"300
+[v _cfg cfg `[6]uc  1 e 6 0 ]
+"306
+[v _quat_tu_dong quat_tu_dong `uc  1 e 1 0 ]
+"307
+[v _auto_ep auto_ep `uc  1 e 1 0 ]
+"308
+[v _tb_im tb_im `uc  1 e 1 0 ]
+"309
+[v _duty_hien_tai duty_hien_tai `uc  1 e 1 0 ]
+"310
+[v _duty_pwm duty_pwm `uc  1 e 1 0 ]
+"311
+[v _quat_kick quat_kick `uc  1 e 1 0 ]
+"312
+[v _bz_cnt bz_cnt `uc  1 e 1 0 ]
+"313
+[v _bz_hen bz_hen `uc  1 e 1 0 ]
+"314
+[v _bz_kc bz_kc `uc  1 e 1 0 ]
+"315
+[v _bz_mk bz_mk `uc  1 e 1 0 ]
+"316
+[v _kc_vp kc_vp `uc  1 e 1 0 ]
+"319
+[v _t_vay t_vay `ui  1 e 2 0 ]
+"322
+[v _hen_gio hen_gio `ui  1 e 2 0 ]
+"323
+[v _co_hen_gio co_hen_gio `uc  1 e 1 0 ]
+"326
+[v _tb_loai tb_loai `uc  1 e 1 0 ]
+"327
+[v _tb_cnt tb_cnt `uc  1 e 1 0 ]
+"330
+[v _mk_buf mk_buf `[4]uc  1 e 4 0 ]
+"331
+[v _mk_len mk_len `uc  1 e 1 0 ]
+"332
+[v _mk_cur mk_cur `uc  1 e 1 0 ]
+"333
+[v _mk_sai mk_sai `uc  1 e 1 0 ]
+"334
+[v _mk_khoa mk_khoa `uc  1 e 1 0 ]
+"335
+[v _mk_loi mk_loi `uc  1 e 1 0 ]
+"338
+[v _man_hinh man_hinh `uc  1 e 1 0 ]
+"339
+[v _man_cha man_cha `uc  1 e 1 0 ]
+"340
+[v _con_tro con_tro `uc  1 e 1 0 ]
+"341
+[v _dich dich `uc  1 e 1 0 ]
+"342
+[v _nhap_val nhap_val `ui  1 e 2 0 ]
+"343
+[v _nhap_d nhap_d `uc  1 e 1 0 ]
+[v _nhap_mo nhap_mo `uc  1 e 1 0 ]
+[v _nhap_y nhap_y `uc  1 e 1 0 ]
+"344
+[v _tg_pos tg_pos `uc  1 e 1 0 ]
+"345
+[v _can_ve can_ve `uc  1 e 1 0 ]
+"346
+[v _hu_cm hu_cm `uc  1 e 1 0 ]
+"348
+[v _buf buf `[17]uc  1 e 17 0 ]
+"349
+[v _dong_lcd dong_lcd `[2][16]uc  1 e 32 0 ]
+"939
+[v _ds_io ds_io `uc  1 e 1 0 ]
+[v _ds_clk ds_clk `uc  1 e 1 0 ]
+[v _ds_rst ds_rst `uc  1 e 1 0 ]
+"942
+[v _DS_PERM DS_PERM `DC[6][3]uc  1 e 18 0 ]
+"2615
+[v _main main `(v  1 e 1 0 ]
+{
+"2617
+[v main@k k `uc  1 a 1 0 ]
+[v main@i i `uc  1 a 1 1 ]
+"2794
+} 0
+"2238
+[v _Xu_Ly_Phim Xu_Ly_Phim `(v  1 e 1 0 ]
+{
+[v Xu_Ly_Phim@k k `uc  1 p 1 wreg ]
+"2240
+[v Xu_Ly_Phim@n n `uc  1 a 1 23 ]
+"2243
+[v Xu_Ly_Phim@k k `uc  1 p 1 24 ]
+"2396
+} 1
+"2199
+[v _Kiem_Tra_MK Kiem_Tra_MK `(v  1 e 1 0 ]
+{
+"2201
+[v Kiem_Tra_MK@i i `uc  1 a 1 4 ]
+[v Kiem_Tra_MK@dung dung `uc  1 a 1 3 ]
+"2236
+} 0
+"1959
+[v _Dieu_Chinh Dieu_Chinh `(v  1 e 1 0 ]
+{
+[v Dieu_Chinh@tang tang `uc  1 p 1 wreg ]
+[v Dieu_Chinh@nho nho `uc  1 p 1 6 ]
+"1961
+[v Dieu_Chinh@mn mn `ui  1 a 2 2 ]
+[v Dieu_Chinh@mx mx `ui  1 a 2 4 ]
+[v Dieu_Chinh@bc bc `ui  1 a 2 8 ]
+[v Dieu_Chinh@lim lim `ui  1 a 2 0 ]
+"1962
+[v Dieu_Chinh@n n `uc  1 a 1 6 ]
+"1964
+[v Dieu_Chinh@tang tang `uc  1 p 1 7 ]
+"2052
+} 1
+"2141
+[v _Chon_Muc Chon_Muc `(v  1 e 1 0 ]
+{
+[v Chon_Muc@idx idx `uc  1 p 1 wreg ]
+[v Chon_Muc@idx idx `uc  1 p 1 22 ]
+"2196
+} 1
+"2055
+[v _Vao_Nhap Vao_Nhap `(v  1 e 1 0 ]
+{
+[v Vao_Nhap@d d `uc  1 p 1 wreg ]
+[v Vao_Nhap@cha cha `uc  1 p 1 8 ]
+"2057
+[v Vao_Nhap@d d `uc  1 p 1 9 ]
+"2084
+} 1
+"754
+[v _Chuyen_Che_Do Chuyen_Che_Do `(v  1 e 1 0 ]
+{
+[v Chuyen_Che_Do@m m `uc  1 p 1 wreg ]
+[v Chuyen_Che_Do@q q `uc  1 p 1 16 ]
+"756
+[v Chuyen_Che_Do@cu_auto cu_auto `uc  1 a 1 17 ]
+[v Chuyen_Che_Do@moi_auto moi_auto `uc  1 a 1 20 ]
+"758
+[v Chuyen_Che_Do@m m `uc  1 p 1 21 ]
+"772
+} 1
+"2087
+[v _Ap_Dung Ap_Dung `(v  1 e 1 0 ]
+{
+"2089
+[v Ap_Dung@n n `uc  1 a 1 14 ]
+"2138
+} 0
+"1094
+[v _RTC_Ghi_Ngay RTC_Ghi_Ngay `(v  1 e 1 0 ]
+{
+[v RTC_Ghi_Ngay@d d `uc  1 p 1 wreg ]
+[v RTC_Ghi_Ngay@mo mo `uc  1 p 1 6 ]
+[v RTC_Ghi_Ngay@y y `uc  1 p 1 7 ]
+"1096
+[v RTC_Ghi_Ngay@d d `uc  1 p 1 8 ]
+"1100
+} 1
+"1085
+[v _RTC_Ghi RTC_Ghi `(v  1 e 1 0 ]
+{
+[v RTC_Ghi@h h `uc  1 p 1 wreg ]
+[v RTC_Ghi@m m `uc  1 p 1 7 ]
+"1087
+[v RTC_Ghi@h h `uc  1 p 1 8 ]
+"1091
+} 1
+"1050
+[v _Bin2Bcd Bin2Bcd `(uc  1 e 1 0 ]
+{
+[v Bin2Bcd@v v `uc  1 p 1 wreg ]
+"1052
+[v Bin2Bcd@v v `uc  1 p 1 3 ]
+"1053
+} 1
+"1947
+[v _Ngay_Max Ngay_Max `(uc  1 e 1 0 ]
+{
+[v Ngay_Max@mo mo `uc  1 p 1 wreg ]
+[v Ngay_Max@y y `uc  1 p 1 2 ]
+"1949
+[v Ngay_Max@mo mo `uc  1 p 1 5 ]
+"1954
+} 1
+"2513
+[v _Xet_Nguoi_Gan Xet_Nguoi_Gan `(v  1 e 1 0 ]
+{
+"2529
+} 0
+"2582
+[v _Tick_1s Tick_1s `(v  1 e 1 0 ]
+{
+"2610
+} 0
+"407
+[v _Dat_Che_Do Dat_Che_Do `(v  1 e 1 0 ]
+{
+[v Dat_Che_Do@m m `uc  1 p 1 wreg ]
+[v Dat_Che_Do@q q `uc  1 p 1 12 ]
+"409
+[v Dat_Che_Do@m m `uc  1 p 1 15 ]
+"429
+} 1
+"368
+[v _Cam_Bien_Dong_Bo Cam_Bien_Dong_Bo `(v  1 e 1 0 ]
+{
+"370
+[v Cam_Bien_Dong_Bo@nd nd `uc  1 a 1 4 ]
+[v Cam_Bien_Dong_Bo@kc kc `uc  1 a 1 5 ]
+"402
+} 0
+"1126
+[v _RTC_Init RTC_Init `(v  1 e 1 0 ]
+{
+"1128
+[v RTC_Init@lan lan `uc  1 a 1 11 ]
+[v RTC_Init@p p `uc  1 a 1 13 ]
+[v RTC_Init@found found `uc  1 a 1 12 ]
+"1169
+} 0
+"1102
+[v _RTC_Dat_Chan RTC_Dat_Chan `(v  1 e 1 0 ]
+{
+[v RTC_Dat_Chan@p p `uc  1 p 1 wreg ]
+"1104
+[v RTC_Dat_Chan@p p `uc  1 p 1 5 ]
+"1107
+} 1
+"1110
+[v _DS_Thu_Chan DS_Thu_Chan `(uc  1 e 1 0 ]
+{
+"1112
+[v DS_Thu_Chan@a a `uc  1 a 1 6 ]
+[v DS_Thu_Chan@b b `uc  1 a 1 7 ]
+"1120
+} 0
+"1027
+[v _DS_Ghi DS_Ghi `(v  1 e 1 0 ]
+{
+[v DS_Ghi@reg reg `uc  1 p 1 wreg ]
+[v DS_Ghi@d d `uc  1 p 1 4 ]
+"1029
+[v DS_Ghi@reg reg `uc  1 p 1 5 ]
+"1032
+} 1
+"990
+[v _DS_Ghi_Byte DS_Ghi_Byte `(v  1 e 1 0 ]
+{
+[v DS_Ghi_Byte@d d `uc  1 p 1 wreg ]
+"992
+[v DS_Ghi_Byte@i i `uc  1 a 1 6 ]
+"994
+[v DS_Ghi_Byte@d d `uc  1 p 1 5 ]
+"1005
+} 1
+"1035
+[v _DS_Doc_Ram DS_Doc_Ram `(uc  1 e 1 0 ]
+{
+[v DS_Doc_Ram@lenh_doc lenh_doc `uc  1 p 1 wreg ]
+"1037
+[v DS_Doc_Ram@v v `uc  1 a 1 8 ]
+"1039
+[v DS_Doc_Ram@lenh_doc lenh_doc `uc  1 p 1 7 ]
+"1043
+} 1
+"1174
+[v _RTC_Cap_Nhat RTC_Cap_Nhat `(v  1 e 1 0 ]
+{
+"1176
+[v RTC_Cap_Nhat@ok_cu ok_cu `uc  1 a 1 11 ]
+[v RTC_Cap_Nhat@ngay_cu ngay_cu `uc  1 a 1 12 ]
+[v RTC_Cap_Nhat@diff diff `uc  1 a 1 23 ]
+"1177
+[v RTC_Cap_Nhat@s0 s0 `uc  1 a 1 13 ]
+[v RTC_Cap_Nhat@m0 m0 `uc  1 a 1 14 ]
+[v RTC_Cap_Nhat@h0 h0 `uc  1 a 1 15 ]
+[v RTC_Cap_Nhat@d0 d0 `uc  1 a 1 20 ]
+[v RTC_Cap_Nhat@mo0 mo0 `uc  1 a 1 21 ]
+[v RTC_Cap_Nhat@y0 y0 `uc  1 a 1 22 ]
+"1178
+[v RTC_Cap_Nhat@t_cu t_cu `ui  1 a 2 16 ]
+[v RTC_Cap_Nhat@t_moi t_moi `ui  1 a 2 18 ]
+[v RTC_Cap_Nhat@dm dm `ui  1 a 2 9 ]
+"1244
+} 0
+"1056
+[v _RTC_Doc RTC_Doc `(v  1 e 1 0 ]
+{
+"1058
+[v RTC_Doc@s s `uc  1 a 1 7 ]
+[v RTC_Doc@m m `uc  1 a 1 0 ]
+[v RTC_Doc@h h `uc  1 a 1 8 ]
+[v RTC_Doc@d d `uc  1 a 1 1 ]
+[v RTC_Doc@mo mo `uc  1 a 1 2 ]
+[v RTC_Doc@y y `uc  1 a 1 3 ]
+"1082
+} 0
+"981
+[v _DS_Ket_Thuc DS_Ket_Thuc `(v  1 e 1 0 ]
+{
+"988
+} 0
+"1008
+[v _DS_Doc_Byte DS_Doc_Byte `(uc  1 e 1 0 ]
+{
+"1010
+[v DS_Doc_Byte@i i `uc  1 a 1 6 ]
+[v DS_Doc_Byte@d d `uc  1 a 1 5 ]
+"1024
+} 0
+"960
+[v _DS_Bat_Dau DS_Bat_Dau `(v  1 e 1 0 ]
+{
+[v DS_Bat_Dau@lenh lenh `uc  1 p 1 wreg ]
+"962
+[v DS_Bat_Dau@i i `uc  1 a 1 6 ]
+"964
+[v DS_Bat_Dau@lenh lenh `uc  1 p 1 5 ]
+"979
+} 1
+"952
+[v _DS_Dat DS_Dat `(v  1 e 1 0 ]
+{
+[v DS_Dat@m m `uc  1 p 1 wreg ]
+[v DS_Dat@v v `uc  1 p 1 2 ]
+"954
+[v DS_Dat@m m `uc  1 p 1 3 ]
+"958
+} 1
+"1045
+[v _Bcd2Bin Bcd2Bin `(uc  1 e 1 0 ]
+{
+[v Bcd2Bin@b b `uc  1 p 1 wreg ]
+"1047
+[v Bcd2Bin@b b `uc  1 p 1 6 ]
+"1048
+} 1
+"1458
+[v _PWM_Init PWM_Init `(v  1 e 1 0 ]
+{
+"1466
+} 0
+"1910
+[v _LCD_Ve LCD_Ve `(v  1 e 1 0 ]
+{
+"1940
+} 0
+"1838
+[v _Ve_ThongBao Ve_ThongBao `(v  1 e 1 0 ]
+{
+"1840
+[v Ve_ThongBao@ic ic `uc  1 a 1 21 ]
+"1892
+} 0
+"1710
+[v _Ve_Nhap Ve_Nhap `(v  1 e 1 0 ]
+{
+"1712
+[v Ve_Nhap@mn mn `ui  1 a 2 23 ]
+[v Ve_Nhap@mx mx `ui  1 a 2 19 ]
+[v Ve_Nhap@v v `ui  1 a 2 21 ]
+"1713
+[v Ve_Nhap@col col `uc  1 a 1 14 ]
+"1786
+} 0
+"877
+[v _Dat_Bar Dat_Bar `(v  1 e 1 0 ]
+{
+[v Dat_Bar@vt vt `uc  1 p 1 wreg ]
+[v Dat_Bar@cells cells `uc  1 p 1 7 ]
+[v Dat_Bar@steps steps `uc  1 p 1 8 ]
+"879
+[v Dat_Bar@i i `uc  1 a 1 10 ]
+"881
+{
+[v Dat_Bar@vt vt `uc  1 p 1 9 ]
+"895
+}
+"896
+} 1
+"1789
+[v _Ve_MatKhau Ve_MatKhau `(v  1 e 1 0 ]
+{
+"1791
+[v Ve_MatKhau@i i `uc  1 a 1 17 ]
+"1835
+} 0
+"1895
+[v _Ve_DemNguoc Ve_DemNguoc `(v  1 e 1 0 ]
+{
+"1897
+[v Ve_DemNguoc@ic ic `uc  1 a 1 17 ]
+"1908
+} 0
+"919
+[v _Dong_Giua Dong_Giua `(v  1 e 1 0 ]
+{
+[v Dong_Giua@d d `uc  1 p 1 wreg ]
+[v Dong_Giua@s s `*.25DCuc  1 p 2 13 ]
+[v Dong_Giua@ic ic `uc  1 p 1 15 ]
+"921
+[v Dong_Giua@d d `uc  1 p 1 16 ]
+"926
+} 1
+"797
+[v _Dat_Giua Dat_Giua `(v  1 e 1 0 ]
+{
+[v Dat_Giua@s s `*.25DCuc  1 p 2 4 ]
+"799
+[v Dat_Giua@n n `uc  1 a 1 6 ]
+"807
+} 0
+"1670
+[v _Ve_Danh_Sach Ve_Danh_Sach `(v  1 e 1 0 ]
+{
+"1672
+[v Ve_Danh_Sach@n n `uc  1 a 1 29 ]
+[v Ve_Danh_Sach@r r `uc  1 a 1 30 ]
+[v Ve_Danh_Sach@idx idx `uc  1 a 1 31 ]
+[v Ve_Danh_Sach@base base `uc  1 a 1 16 ]
+[v Ve_Danh_Sach@top top `uc  1 a 1 17 ]
+[v Ve_Danh_Sach@st st `uc  1 a 1 18 ]
+"1707
+} 0
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+{
+[v ___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+[v ___bmul@multiplicand multiplicand `uc  1 p 1 2 ]
+"6
+[v ___bmul@product product `uc  1 a 1 3 ]
+[v ___bmul@multiplier multiplier `uc  1 p 1 4 ]
+"51
+} 1
+"1580 D:\codepic\mach1lopcode.X\newmain.c
+[v _So_Muc So_Muc `(uc  1 e 1 0 ]
+{
+"1590
+} 0
+"1593
+[v _Co_So Co_So `(uc  1 e 1 0 ]
+{
+"1602
+} 0
+"1605
+[v _Ve_Chinh Ve_Chinh `(v  1 e 1 0 ]
+{
+"1607
+[v Ve_Chinh@t t `uc  1 a 1 15 ]
+"1667
+} 0
+"777
+[v _Xoa_Buf Xoa_Buf `(v  1 e 1 0 ]
+{
+"779
+[v Xoa_Buf@i i `uc  1 a 1 2 ]
+"784
+} 0
+"899
+[v _LCD_InDong LCD_InDong `(v  1 e 1 0 ]
+{
+[v LCD_InDong@dong dong `uc  1 p 1 wreg ]
+"901
+[v LCD_InDong@i i `uc  1 a 1 12 ]
+"902
+[v LCD_InDong@kt kt `uc  1 a 1 10 ]
+[v LCD_InDong@dong dong `uc  1 p 1 11 ]
+"916
+} 1
+"810
+[v _Dat_So Dat_So `(v  1 e 1 0 ]
+{
+[v Dat_So@vt vt `uc  1 p 1 wreg ]
+[v Dat_So@v v `ui  1 p 2 7 ]
+[v Dat_So@w w `uc  1 p 1 9 ]
+"812
+[v Dat_So@i i `uc  1 a 1 11 ]
+"814
+{
+[v Dat_So@vt vt `uc  1 p 1 10 ]
+"821
+}
+"822
+} 1
+"860
+[v _Dat_Ngay Dat_Ngay `(v  1 e 1 0 ]
+{
+[v Dat_Ngay@vt vt `uc  1 p 1 wreg ]
+"862
+[v Dat_Ngay@vt vt `uc  1 p 1 4 ]
+"874
+} 1
+"825
+[v _Dat_2So Dat_2So `(v  1 e 1 0 ]
+{
+[v Dat_2So@vt vt `uc  1 p 1 wreg ]
+[v Dat_2So@v v `uc  1 p 1 8 ]
+"827
+[v Dat_2So@vt vt `uc  1 p 1 9 ]
+"829
+} 1
+"847
+[v _Dat_Dong_Ho Dat_Dong_Ho `(v  1 e 1 0 ]
+{
+[v Dat_Dong_Ho@vt vt `uc  1 p 1 wreg ]
+"849
+[v Dat_Dong_Ho@vt vt `uc  1 p 1 14 ]
+"857
+} 1
+"832
+[v _Dat_Gio Dat_Gio `(v  1 e 1 0 ]
+{
+[v Dat_Gio@vt vt `uc  1 p 1 wreg ]
+[v Dat_Gio@tong tong `ui  1 p 2 7 ]
+"834
+[v Dat_Gio@p p `ui  1 a 2 9 ]
+[v Dat_Gio@s s `ui  1 a 2 11 ]
+"836
+[v Dat_Gio@vt vt `uc  1 p 1 13 ]
+"844
+} 1
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+[v ___lwmod@divisor divisor `ui  1 p 2 2 ]
+[v ___lwmod@dividend dividend `ui  1 p 2 4 ]
+"10
+[v ___lwmod@counter counter `uc  1 a 1 6 ]
+"25
+} 0
+"786 D:\codepic\mach1lopcode.X\newmain.c
+[v _Dat_Chuoi Dat_Chuoi `(v  1 e 1 0 ]
+{
+[v Dat_Chuoi@vt vt `uc  1 p 1 wreg ]
+[v Dat_Chuoi@s s `*.25DCuc  1 p 2 0 ]
+[v Dat_Chuoi@vt vt `uc  1 p 1 3 ]
+"794
+} 1
+"505
+[v _LCD_Init LCD_Init `(v  1 e 1 0 ]
+{
+"507
+[v LCD_Init@i i `uc  1 a 1 8 ]
+"535
+} 0
+"596
+[v _Hieu_Ung_Khoi_Dong Hieu_Ung_Khoi_Dong `(v  1 e 1 0 ]
+{
+"598
+[v Hieu_Ung_Khoi_Dong@i i `uc  1 a 1 30 ]
+[v Hieu_Ung_Khoi_Dong@pc pc `uc  1 a 1 31 ]
+[v Hieu_Ung_Khoi_Dong@stg stg `uc  1 a 1 28 ]
+[v Hieu_Ung_Khoi_Dong@stg_cu stg_cu `uc  1 a 1 22 ]
+[v Hieu_Ung_Khoi_Dong@steps steps `uc  1 a 1 29 ]
+[v Hieu_Ung_Khoi_Dong@cell cell `uc  1 a 1 17 ]
+[v Hieu_Ung_Khoi_Dong@sub sub `uc  1 a 1 27 ]
+"666
+} 0
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+[v ___lbmod __lbmod `(uc  1 e 1 0 ]
+{
+[v ___lbmod@dividend dividend `uc  1 p 1 wreg ]
+[v ___lbmod@divisor divisor `uc  1 p 1 6 ]
+"6
+[v ___lbmod@rem rem `uc  1 a 1 2 ]
+"7
+[v ___lbmod@counter counter `uc  1 a 1 1 ]
+"9
+[v ___lbmod@dividend dividend `uc  1 p 1 0 ]
+"18
+} 1
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+[v ___awmod@divisor divisor `i  1 p 2 2 ]
+[v ___awmod@dividend dividend `i  1 p 2 4 ]
+"10
+[v ___awmod@counter counter `uc  1 a 1 6 ]
+[v ___awmod@sign sign `uc  1 a 1 7 ]
+"34
+} 0
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+{
+[v ___awdiv@divisor divisor `i  1 p 2 2 ]
+[v ___awdiv@dividend dividend `i  1 p 2 4 ]
+"10
+[v ___awdiv@quotient quotient `i  1 a 2 8 ]
+"11
+[v ___awdiv@counter counter `uc  1 a 1 6 ]
+[v ___awdiv@sign sign `uc  1 a 1 7 ]
+"41
+} 0
+"553 D:\codepic\mach1lopcode.X\newmain.c
+[v _LCD_Chuoi LCD_Chuoi `(v  1 e 1 0 ]
+{
+[v LCD_Chuoi@row row `uc  1 p 1 wreg ]
+[v LCD_Chuoi@col col `uc  1 p 1 4 ]
+[v LCD_Chuoi@s s `*.25DCuc  1 p 2 5 ]
+"555
+[v LCD_Chuoi@row row `uc  1 p 1 7 ]
+"561
+} 1
+"677
+[v _Hieu_Ung_Che_Do Hieu_Ung_Che_Do `(v  1 e 1 0 ]
+{
+[v Hieu_Ung_Che_Do@tu_dong tu_dong `uc  1 p 1 wreg ]
+"679
+[v Hieu_Ung_Che_Do@i i `uc  1 a 1 35 ]
+[v Hieu_Ung_Che_Do@c2 c2 `uc  1 a 1 25 ]
+[v Hieu_Ung_Che_Do@l l `uc  1 a 1 34 ]
+[v Hieu_Ung_Che_Do@r r `uc  1 a 1 32 ]
+[v Hieu_Ung_Che_Do@d1 d1 `uc  1 a 1 33 ]
+[v Hieu_Ung_Che_Do@d2 d2 `uc  1 a 1 26 ]
+"680
+[v Hieu_Ung_Che_Do@t1 t1 `*.25DCuc  1 a 2 27 ]
+"681
+[v Hieu_Ung_Che_Do@t2 t2 `*.25DCuc  1 a 2 29 ]
+"683
+[v Hieu_Ung_Che_Do@tu_dong tu_dong `uc  1 p 1 31 ]
+"748
+} 1
+"567
+[v _Quet_Cong_Nghe Quet_Cong_Nghe `(v  1 e 1 0 ]
+{
+[v Quet_Cong_Nghe@cham cham `uc  1 p 1 wreg ]
+"569
+[v Quet_Cong_Nghe@i i `uc  1 a 1 13 ]
+[v Quet_Cong_Nghe@j j `uc  1 a 1 12 ]
+"571
+{
+[v Quet_Cong_Nghe@cham cham `uc  1 p 1 11 ]
+"585
+}
+"586
+} 1
+"546
+[v _LCD_Ky_Tu LCD_Ky_Tu `(v  1 e 1 0 ]
+{
+[v LCD_Ky_Tu@row row `uc  1 p 1 wreg ]
+[v LCD_Ky_Tu@col col `uc  1 p 1 4 ]
+[v LCD_Ky_Tu@c c `uc  1 p 1 5 ]
+"548
+[v LCD_Ky_Tu@row row `uc  1 p 1 6 ]
+"550
+} 1
+"538
+[v _LCD_Xoa LCD_Xoa `(v  1 e 1 0 ]
+{
+"543
+} 0
+"494
+[v _LCD_XoaBuf LCD_XoaBuf `(v  1 e 1 0 ]
+{
+"496
+[v LCD_XoaBuf@i i `uc  1 a 1 2 ]
+"503
+} 0
+"484
+[v _LCD_Send LCD_Send `(v  1 e 1 0 ]
+{
+[v LCD_Send@data data `uc  1 p 1 wreg ]
+[v LCD_Send@rs rs `uc  1 p 1 8 ]
+"486
+[v LCD_Send@data data `uc  1 p 1 3 ]
+"491
+} 1
+"471
+[v _LCD_4Bit LCD_4Bit `(v  1 e 1 0 ]
+{
+[v LCD_4Bit@n n `uc  1 p 1 wreg ]
+"473
+[v LCD_4Bit@n n `uc  1 p 1 3 ]
+"482
+} 1
+"2485
+[v _Doi_Quat Doi_Quat `(v  1 e 1 0 ]
+{
+"2504
+} 0
+"2405
+[v _Dieu_Khien_Quat Dieu_Khien_Quat `(v  1 e 1 0 ]
+{
+"2407
+[v Dieu_Khien_Quat@duty duty `uc  1 a 1 11 ]
+[v Dieu_Khien_Quat@out out `uc  1 a 1 8 ]
+[v Dieu_Khien_Quat@cu cu `uc  1 a 1 5 ]
+"2408
+[v Dieu_Khien_Quat@d d `i  1 a 2 9 ]
+"2477
+} 0
+"1468
+[v _PWM_Set_Duty PWM_Set_Duty `(v  1 e 1 0 ]
+{
+[v PWM_Set_Duty@duty duty `uc  1 p 1 wreg ]
+"1470
+[v PWM_Set_Duty@v v `ui  1 a 2 0 ]
+"1472
+[v PWM_Set_Duty@duty duty `uc  1 p 1 2 ]
+"1486
+} 1
+"15 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+{
+[v ___wmul@multiplier multiplier `ui  1 p 2 2 ]
+[v ___wmul@multiplicand multiplicand `ui  1 p 2 4 ]
+"17
+[v ___wmul@product product `ui  1 a 2 6 ]
+"53
+} 0
+"1492 D:\codepic\mach1lopcode.X\newmain.c
+[v _PWM_Map PWM_Map `(uc  1 e 1 0 ]
+{
+[v PWM_Map@d d `uc  1 p 1 wreg ]
+"1494
+[v PWM_Map@d d `uc  1 p 1 8 ]
+"1503
+} 1
+"4 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+[v ___lbdiv __lbdiv `(uc  1 e 1 0 ]
+{
+[v ___lbdiv@dividend dividend `uc  1 p 1 wreg ]
+[v ___lbdiv@divisor divisor `uc  1 p 1 2 ]
+"6
+[v ___lbdiv@quotient quotient `uc  1 a 1 5 ]
+"7
+[v ___lbdiv@counter counter `uc  1 a 1 4 ]
+"9
+[v ___lbdiv@dividend dividend `uc  1 p 1 3 ]
+"26
+} 1
+"356 D:\codepic\mach1lopcode.X\newmain.c
+[v _Bao Bao `(v  1 e 1 0 ]
+{
+[v Bao@loai loai `uc  1 p 1 wreg ]
+"358
+[v Bao@loai loai `uc  1 p 1 2 ]
+"361
+} 1
+"1363
+[v _Doc_Phim Doc_Phim `(uc  1 e 1 0 ]
+{
+"1369
+[v Doc_Phim@t_scan t_scan `ui  1 s 2 t_scan ]
+"1370
+[v Doc_Phim@k k `uc  1 a 1 4 ]
+"1371
+[v Doc_Phim@now now `ui  1 a 2 5 ]
+"1449
+} 0
+"1346
+[v _Quet_Phim Quet_Phim `(uc  1 e 1 0 ]
+{
+"1356
+} 0
+"1321
+[v _Do_Nhiet_Do Do_Nhiet_Do `(v  1 e 1 0 ]
+{
+"1341
+} 0
+"1270
+[v _DHT_Doc DHT_Doc `(uc  1 e 1 0 ]
+{
+"1272
+[v DHT_Doc@b b `[5]uc  1 a 5 0 ]
+[v DHT_Doc@i i `uc  1 a 1 6 ]
+[v DHT_Doc@j j `uc  1 a 1 7 ]
+[v DHT_Doc@d d `uc  1 a 1 5 ]
+[v DHT_Doc@ok ok `uc  1 a 1 8 ]
+"1318
+} 0
+"1255
+[v _DHT_Cho DHT_Cho `(uc  1 e 1 0 ]
+{
+[v DHT_Cho@muc muc `uc  1 p 1 wreg ]
+"1257
+[v DHT_Cho@t t `uc  1 a 1 4 ]
+[v DHT_Cho@muc muc `uc  1 p 1 3 ]
+"1267
+} 1
+"1557
+[v _Do_Khoang_Cach Do_Khoang_Cach `(ui  1 e 2 0 ]
+{
+"1559
+[v Do_Khoang_Cach@a0 a0 `ui  1 a 2 19 ]
+[v Do_Khoang_Cach@a1 a1 `ui  1 a 2 21 ]
+[v Do_Khoang_Cach@a2 a2 `ui  1 a 2 15 ]
+[v Do_Khoang_Cach@tmp tmp `ui  1 a 2 17 ]
+"1573
+} 0
+"1510
+[v _Do_1_Lan Do_1_Lan `(ui  1 e 2 0 ]
+{
+"1512
+[v Do_1_Lan@t t `ui  1 a 2 9 ]
+"1555
+} 0
+"5 C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+[v ___lwdiv@divisor divisor `ui  1 p 2 0 ]
+[v ___lwdiv@dividend dividend `ui  1 p 2 2 ]
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 5 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 4 ]
+"30
+} 0
+"2573 D:\codepic\mach1lopcode.X\newmain.c
+[v _Den_Canh_Bao Den_Canh_Bao `(v  1 e 1 0 ]
+{
+"2577
+} 0
+"2537
+[v _Canh_Bao Canh_Bao `(v  1 e 1 0 ]
+{
+"2539
+[v Canh_Bao@cb cb `uc  1 a 1 3 ]
+"2567
+} 0
+"437
+[v _NGAT NGAT `II(v  1 e 1 0 ]
+{
+"465
+} 0

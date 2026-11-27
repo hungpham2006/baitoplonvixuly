@@ -1,0 +1,1193 @@
+Microchip MPLAB XC8 Compiler V4.00
+
+Linker command line:
+
+-W-3 \
+  --edf=C:\Program Files\Microchip\xc8\v4.00\pic\dat\20260614213421_en.msgs \
+  -cn -h+dist/default/production\mach1lopcode.X.production.sym \
+  --cmf=dist/default/production\mach1lopcode.X.production.cmf -z -Q16F877A \
+  -oC:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_3.o \
+  --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
+  -Mdist/default/production/mach1lopcode.X.production.map \
+  --md=C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_0.dat -E1 \
+  -ver=XC8 Compiler -ACODE=00h-07FFhx4 -ASTRCODE=00h-01FFFh \
+  -ASTRING=00h-0FFhx32 -ACONST=00h-0FFhx32 -AENTRY=00h-0FFhx32 \
+  -ACOMMON=070h-07Fh -ABANK0=020h-06Fh -ABANK1=0A0h-0EFh \
+  -ABANK2=0110h-016Fh -ABANK3=0190h-01EFh \
+  -ARAM=020h-06Fh,0A0h-0EFh,0110h-016Fh,0190h-01EFh \
+  -AABS1=020h-07Fh,0A0h-0EFh,0110h-016Fh,0190h-01EFh -ASFR0=00h-01Fh \
+  -ASFR1=080h-09Fh -ASFR2=0100h-010Fh -ASFR3=0180h-018Fh \
+  -ACONFIG=02007h-02007h -DCONFIG=2 -AIDLOC=02000h-02003h -DIDLOC=2 \
+  -AEEDATA=00h-0FFh/02100h -peeprom_data=EEDATA -DEEDATA=2 -DCODE=2 \
+  -DSTRCODE=2 -DSTRING=2 -DCONST=2 -DENTRY=2 \
+  -preset_vec=00h,intentry=04h,sivt,init,end_init -ppowerup=CODE \
+  -pcinit=CODE -pfunctab=ENTRY -k \
+  C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o \
+  dist/default/production\mach1lopcode.X.production.o 
+
+Object code version is 3.11
+
+Machine type is 16F877A
+
+
+
+                Name                               Link     Load   Length Selector   Space Scale
+C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+                end_init                              C        C        3        8       0
+                reset_vec                             0        0        3        0       0
+                config                             2007     2007        1        0       4
+dist/default/production\mach1lopcode.X.production.o
+                cinit                                 F        F       1E        8       0
+                intentry                              4        4        8        8       0
+                config                             2007     2007        1        0       4
+                text82                             1D34     1D34       2E     3A68       0
+                text81                             1D9E     1D9E       3D     3B3C       0
+                text80                             1D12     1D12       22     3A24       0
+                text77                             1E8A     1E8A       B4     3D14       0
+                text74                             1DDB     1DDB       AF     3BB6       0
+                text72                             1F3E     1F3E       C2     3E7C       0
+                text58                              848      848      168     1090       0
+                text55                              80A      80A       3E     1014       0
+                text52                              6E8      6E8       E4        8       0
+                text33                              7CC      7CC       30        8       0
+                text31                               2D       2D      4F3        8       0
+                text30                             1003     1003       75     2006       0
+                text29                             1D06     1D06        C     3A0C       0
+                text22                             1078     1078       C6     20F0       0
+                text20                             1D62     1D62       3C     3AC4       0
+                text16                             113E     113E       D0     227C       0
+                text12                              520      520      1C8        8       0
+                text8                               B2A      B2A      4D6     1654       0
+                text3                              120E     120E      146     241C       0
+                text1                              1354     1354      4AC     26A8       0
+                maintext                            9B0      9B0      17A     1360       0
+                cstackBANK0                          4A       4A       26       20       1
+                cstackCOMMON                         70       70        A       70       1
+                cstackBANK1                          DD       DD        2       A0       1
+                clrtext                             802      802        8     1004       0
+                bssBANK3                            190      190       20      190       1
+                bssBANK1                             A0       A0       3D       A0       1
+                bssBANK0                             20       20       2A       20       1
+                bssCOMMON                            7A       7A        2       70       1
+                stringtext                         1800     1800      307       30       0
+
+TOTAL           Name                               Link     Load   Length     Space
+        CLASS   CODE           
+                end_init                              C        C        3         0
+                cinit                                 F        F       1E         0
+                intentry                              4        4        8         0
+                reset_vec                             0        0        3         0
+                text82                             1D34     1D34       2E         0
+                text81                             1D9E     1D9E       3D         0
+                text80                             1D12     1D12       22         0
+                text77                             1E8A     1E8A       B4         0
+                text74                             1DDB     1DDB       AF         0
+                text72                             1F3E     1F3E       C2         0
+                text58                              848      848      168         0
+                text55                              80A      80A       3E         0
+                text52                              6E8      6E8       E4         0
+                text33                              7CC      7CC       30         0
+                text31                               2D       2D      4F3         0
+                text30                             1003     1003       75         0
+                text29                             1D06     1D06        C         0
+                text22                             1078     1078       C6         0
+                text20                             1D62     1D62       3C         0
+                text16                             113E     113E       D0         0
+                text12                              520      520      1C8         0
+                text8                               B2A      B2A      4D6         0
+                text3                              120E     120E      146         0
+                text1                              1354     1354      4AC         0
+                maintext                            9B0      9B0      17A         0
+                clrtext                             802      802        8         0
+
+        CLASS   STRCODE        
+                stringtext                         1800     1800      307         0
+
+        CLASS   STRING         
+
+        CLASS   CONST          
+
+        CLASS   ENTRY          
+
+        CLASS   COMMON         
+                cstackCOMMON                         70       70        A         1
+                bssCOMMON                            7A       7A        2         1
+
+        CLASS   BANK0          
+                cstackBANK0                          4A       4A       26         1
+                bssBANK0                             20       20       2A         1
+
+        CLASS   BANK1          
+                cstackBANK1                          DD       DD        2         1
+                bssBANK1                             A0       A0       3D         1
+
+        CLASS   BANK2          
+
+        CLASS   BANK3          
+                bssBANK3                            190      190       20         1
+
+        CLASS   RAM            
+
+        CLASS   ABS1           
+                abs_s1                               7E       7E        2         1
+
+        CLASS   SFR0           
+
+        CLASS   SFR1           
+
+        CLASS   SFR2           
+
+        CLASS   SFR3           
+
+        CLASS   CONFIG         
+                config                             2007     2007        1         4
+
+        CLASS   IDLOC          
+
+        CLASS   EEDATA         
+
+        CLASS   HEAP           
+
+        CLASS   STACK          
+
+
+
+SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class     Delta
+
+                reset_vec                      000000  000003  000003         0       0  CODE        2
+                intentry                       000004  0007F8  0007FC         8       0  CODE        2
+                bssBANK0                       000020  000050  000070        20       1  BANK0       1
+                cstackCOMMON                   000070  00000C  00007C        70       1  COMMON      1
+                bssBANK1                       0000A0  00003F  0000DF        A0       1  BANK1       1
+                bssBANK3                       000190  000020  0001B0       190       1  BANK3       1
+                clrtext                        000802  000008  00080A      1004       0  CODE        2
+                text55                         00080A  00003E  000848      1014       0  CODE        2
+                text58                         000848  000168  0009B0      1090       0  CODE        2
+                maintext                       0009B0  00017A  000B2A      1360       0  CODE        2
+                text8                          000B2A  0004D6  001000      1654       0  CODE        2
+                text30                         001003  000075  001078      2006       0  CODE        2
+                text22                         001078  0000C6  00113E      20F0       0  CODE        2
+                text16                         00113E  0000D0  00120E      227C       0  CODE        2
+                text3                          00120E  000146  001354      241C       0  CODE        2
+                text1                          001354  0004AC  001800      26A8       0  CODE        2
+                stringtext                     001800  000307  001B07        30       0  STRCODE     2
+                text29                         001D06  00000C  001D12      3A0C       0  CODE        2
+                text80                         001D12  000022  001D34      3A24       0  CODE        2
+                text82                         001D34  00002E  001D62      3A68       0  CODE        2
+                text20                         001D62  00003C  001D9E      3AC4       0  CODE        2
+                text81                         001D9E  00003D  001DDB      3B3C       0  CODE        2
+                text74                         001DDB  0000AF  001E8A      3BB6       0  CODE        2
+                text77                         001E8A  0000B4  001F3E      3D14       0  CODE        2
+                text72                         001F3E  0000C2  002000      3E7C       0  CODE        2
+
+
+UNUSED ADDRESS RANGES
+
+        Name                Unused          Largest block    Delta
+        BANK1            00DF-00EF             11           1
+        BANK2            0110-016F             60           1
+        BANK3            01B0-01EF             40           1
+        CODE             0003-0003              1           2
+                         07FC-0801              4
+                         1000-1002              3
+                         1B07-1D05            1FF
+        COMMON           007C-007D              2           1
+        CONST            0003-0003              1           2
+                         07FC-0801              4
+                         1000-1002              3
+                         1B07-1D05            100
+        EEDATA           2100-21FF            100           2
+        ENTRY            0003-0003              1           2
+                         07FC-0801              4
+                         1000-1002              3
+                         1B07-1D05            100
+        IDLOC            2000-2003              4           2
+        RAM              00DF-00EF             11           1
+                         0110-016F             60
+                         01B0-01EF             40
+        SFR0             0000-001F             20           1
+        SFR1             0080-009F             20           1
+        SFR2             0100-010F             10           1
+        SFR3             0180-018F             10           1
+        STRCODE          0003-0003              1           2
+                         07FC-0801              6
+                         1000-1002              3
+                         1B07-1D05            1FF
+        STRING           0003-0003              1           2
+                         07FC-0801              4
+                         1000-1002              3
+                         1B07-1D05            100
+
+                                  Symbol Table
+
+?_Do_1_Lan                  cstackBANK0  0051
+?_Do_Khoang_Cach            cstackBANK0  0055
+?___awdiv                   cstackCOMMON 0072
+?___awmod                   cstackCOMMON 0072
+?___lwdiv                   cstackBANK0  004A
+?___lwmod                   cstackCOMMON 0072
+?___wmul                    cstackCOMMON 0072
+Ap_Dung@n                   cstackBANK0  0058
+Bao@loai                    cstackCOMMON 0072
+Bcd2Bin@b                   cstackCOMMON 0076
+Bin2Bcd@v                   cstackBANK0  004D
+Cam_Bien_Dong_Bo@kc         cstackCOMMON 0075
+Cam_Bien_Dong_Bo@nd         cstackCOMMON 0074
+Canh_Bao@cb                 cstackCOMMON 0073
+Chon_Muc@idx                cstackBANK0  0060
+Chuyen_Che_Do@cu_auto       cstackBANK0  005B
+Chuyen_Che_Do@m             cstackBANK0  005F
+Chuyen_Che_Do@moi_auto      cstackBANK0  005E
+Chuyen_Che_Do@q             cstackBANK0  005A
+DHT_Cho@muc                 cstackCOMMON 0073
+DHT_Cho@t                   cstackCOMMON 0074
+DHT_Doc@b                   cstackBANK0  004A
+DHT_Doc@d                   cstackBANK0  004F
+DHT_Doc@i                   cstackBANK0  0050
+DHT_Doc@j                   cstackBANK0  0051
+DHT_Doc@ok                  cstackBANK0  0052
+DS_Bat_Dau@i                cstackCOMMON 0076
+DS_Bat_Dau@lenh             cstackCOMMON 0075
+DS_Dat@m                    cstackCOMMON 0073
+DS_Dat@v                    cstackCOMMON 0072
+DS_Doc_Byte@d               cstackCOMMON 0075
+DS_Doc_Byte@i               cstackCOMMON 0076
+DS_Doc_Ram@lenh_doc         cstackCOMMON 0077
+DS_Doc_Ram@v                cstackCOMMON 0078
+DS_Ghi@d                    cstackBANK0  004E
+DS_Ghi@reg                  cstackBANK0  004F
+DS_Ghi_Byte@d               cstackCOMMON 0075
+DS_Ghi_Byte@i               cstackCOMMON 0076
+DS_Thu_Chan@a               cstackBANK0  0050
+DS_Thu_Chan@b               cstackBANK0  0051
+Dat_2So@v                   cstackCOMMON 0078
+Dat_2So@vt                  cstackCOMMON 0079
+Dat_Bar@cells               cstackBANK0  0051
+Dat_Bar@i                   cstackBANK0  0054
+Dat_Bar@steps               cstackBANK0  0052
+Dat_Bar@vt                  cstackBANK0  0053
+Dat_Che_Do@m                cstackBANK0  0059
+Dat_Che_Do@q                cstackBANK0  0056
+Dat_Chuoi@s                 cstackBANK0  004A
+Dat_Chuoi@vt                cstackBANK0  004D
+Dat_Dong_Ho@vt              cstackBANK0  0058
+Dat_Gio@p                   cstackBANK0  0053
+Dat_Gio@s                   cstackBANK0  0055
+Dat_Gio@tong                cstackBANK0  0051
+Dat_Gio@vt                  cstackBANK0  0057
+Dat_Giua@n                  cstackBANK0  0050
+Dat_Giua@s                  cstackBANK0  004E
+Dat_Ngay@vt                 cstackBANK0  004E
+Dat_So@i                    cstackBANK0  0055
+Dat_So@v                    cstackBANK0  0051
+Dat_So@vt                   cstackBANK0  0054
+Dat_So@w                    cstackBANK0  0053
+Dieu_Chinh@bc               cstackBANK0  0052
+Dieu_Chinh@lim              cstackBANK0  004A
+Dieu_Chinh@mn               cstackBANK0  004C
+Dieu_Chinh@mx               cstackBANK0  004E
+Dieu_Chinh@n                cstackBANK0  0050
+Dieu_Chinh@nho              cstackCOMMON 0076
+Dieu_Chinh@tang             cstackBANK0  0051
+Dieu_Khien_Quat@cu          cstackBANK0  004F
+Dieu_Khien_Quat@d           cstackBANK0  0053
+Dieu_Khien_Quat@duty        cstackBANK0  0055
+Dieu_Khien_Quat@out         cstackBANK0  0052
+Do_1_Lan@t                  cstackBANK0  0053
+Do_Khoang_Cach@a0           cstackBANK0  005D
+Do_Khoang_Cach@a1           cstackBANK0  005F
+Do_Khoang_Cach@a2           cstackBANK0  0059
+Do_Khoang_Cach@tmp          cstackBANK0  005B
+Doc_Phim@k                  cstackCOMMON 0074
+Doc_Phim@k_cur              bssBANK0     0028
+Doc_Phim@lap                bssBANK1     00C3
+Doc_Phim@now                cstackCOMMON 0075
+Doc_Phim@st                 bssBANK1     00C4
+Doc_Phim@t0                 bssBANK1     00BD
+Doc_Phim@t_scan             bssBANK1     00BB
+Dong_Giua@d                 cstackBANK0  005A
+Dong_Giua@ic                cstackBANK0  0059
+Dong_Giua@s                 cstackBANK0  0057
+Hieu_Ung_Che_Do@c2          cstackBANK0  0063
+Hieu_Ung_Che_Do@d1          cstackBANK0  006B
+Hieu_Ung_Che_Do@d2          cstackBANK0  0064
+Hieu_Ung_Che_Do@i           cstackBANK0  006D
+Hieu_Ung_Che_Do@l           cstackBANK0  006C
+Hieu_Ung_Che_Do@r           cstackBANK0  006A
+Hieu_Ung_Che_Do@t1          cstackBANK0  0065
+Hieu_Ung_Che_Do@t2          cstackBANK0  0067
+Hieu_Ung_Che_Do@tu_dong     cstackBANK0  0069
+Hieu_Ung_Khoi_Dong@cell     cstackBANK0  005B
+Hieu_Ung_Khoi_Dong@i        cstackBANK0  0068
+Hieu_Ung_Khoi_Dong@pc       cstackBANK0  0069
+Hieu_Ung_Khoi_Dong@steps    cstackBANK0  0067
+Hieu_Ung_Khoi_Dong@stg      cstackBANK0  0066
+Hieu_Ung_Khoi_Dong@stg_cu   cstackBANK0  0060
+Hieu_Ung_Khoi_Dong@sub      cstackBANK0  0065
+Kiem_Tra_MK@dung            cstackCOMMON 0073
+Kiem_Tra_MK@i               cstackCOMMON 0074
+LCD_4Bit@n                  cstackCOMMON 0073
+LCD_Chuoi@col               cstackBANK0  004E
+LCD_Chuoi@row               cstackBANK0  0051
+LCD_Chuoi@s                 cstackBANK0  004F
+LCD_InDong@dong             cstackBANK0  0055
+LCD_InDong@i                cstackBANK0  0056
+LCD_InDong@kt               cstackBANK0  0054
+LCD_Init@i                  cstackBANK0  0052
+LCD_Ky_Tu@c                 cstackBANK0  004F
+LCD_Ky_Tu@col               cstackBANK0  004E
+LCD_Ky_Tu@row               cstackBANK0  0050
+LCD_Send@data               cstackBANK0  004D
+LCD_Send@rs                 cstackCOMMON 0078
+LCD_XoaBuf@i                cstackCOMMON 0072
+Ngay_Max@mo                 cstackCOMMON 0075
+Ngay_Max@y                  cstackCOMMON 0072
+PL10                        text8        0FE5
+PL12                        text1        17F8
+PL14                        text8        0FEC
+PL16                        text33       07F5
+PL18                        text22       1130
+PL2                         text72       1FF0
+PL20                        text8        0FF3
+PL22                        text31       050B
+PL24                        text58       0999
+PL26                        text58       09A0
+PL28                        text58       09A8
+PL30                        text20       1D91
+PL32                        text72       1FF9
+PL34                        text22       1137
+PL36                        text3        134D
+PL38                        text31       0513
+PL4                         text77       1F31
+PL40                        text8        0FFB
+PL42                        text31       051A
+PL44                        text20       1D98
+PL6                         text16       1205
+PL8                         maintext     0B22
+PWM_Map@d                   cstackCOMMON 0078
+PWM_Set_Duty@duty           cstackBANK0  004C
+PWM_Set_Duty@v              cstackBANK0  004A
+Quet_Cong_Nghe@cham         cstackBANK0  0055
+Quet_Cong_Nghe@i            cstackBANK0  0057
+Quet_Cong_Nghe@j            cstackBANK0  0056
+RTC_Cap_Nhat@d0             cstackBANK0  005E
+RTC_Cap_Nhat@diff           cstackBANK0  0061
+RTC_Cap_Nhat@dm             cstackBANK0  0053
+RTC_Cap_Nhat@h0             cstackBANK0  0059
+RTC_Cap_Nhat@m0             cstackBANK0  0058
+RTC_Cap_Nhat@mo0            cstackBANK0  005F
+RTC_Cap_Nhat@ngay_cu        cstackBANK0  0056
+RTC_Cap_Nhat@ok_cu          cstackBANK0  0055
+RTC_Cap_Nhat@s0             cstackBANK0  0057
+RTC_Cap_Nhat@t_cu           cstackBANK0  005A
+RTC_Cap_Nhat@t_moi          cstackBANK0  005C
+RTC_Cap_Nhat@y0             cstackBANK0  0060
+RTC_Dat_Chan@p              cstackCOMMON 0075
+RTC_Doc@d                   cstackBANK0  004B
+RTC_Doc@h                   cstackBANK0  0052
+RTC_Doc@m                   cstackBANK0  004A
+RTC_Doc@mo                  cstackBANK0  004C
+RTC_Doc@s                   cstackBANK0  0051
+RTC_Doc@y                   cstackBANK0  004D
+RTC_Ghi@h                   cstackBANK0  0052
+RTC_Ghi@m                   cstackBANK0  0051
+RTC_Ghi_Ngay@d              cstackBANK0  0052
+RTC_Ghi_Ngay@mo             cstackBANK0  0050
+RTC_Ghi_Ngay@y              cstackBANK0  0051
+RTC_Init@found              cstackBANK0  0056
+RTC_Init@lan                cstackBANK0  0055
+RTC_Init@p                  cstackBANK0  0057
+Vao_Nhap@cha                cstackCOMMON 0078
+Vao_Nhap@d                  cstackCOMMON 0079
+Ve_Chinh@t                  cstackBANK0  0059
+Ve_Danh_Sach@base           cstackBANK0  005A
+Ve_Danh_Sach@idx            cstackBANK0  0069
+Ve_Danh_Sach@n              cstackBANK0  0067
+Ve_Danh_Sach@r              cstackBANK0  0068
+Ve_Danh_Sach@st             cstackBANK0  005C
+Ve_Danh_Sach@top            cstackBANK0  005B
+Ve_DemNguoc@ic              cstackBANK0  005B
+Ve_MatKhau@i                cstackBANK0  005B
+Ve_Nhap@col                 cstackBANK0  0058
+Ve_Nhap@mn                  cstackBANK0  0061
+Ve_Nhap@mx                  cstackBANK0  005D
+Ve_Nhap@v                   cstackBANK0  005F
+Ve_ThongBao@ic              cstackBANK0  005F
+Xoa_Buf@i                   cstackCOMMON 0072
+Xu_Ly_Phim@k                cstackBANK0  0062
+Xu_Ly_Phim@n                cstackBANK0  0061
+_ADCON0                     (abs)        001F
+_ADCON1                     (abs)        009F
+_Ap_Dung                    text8        0B4F
+_Bao                        text12       0677
+_Bcd2Bin                    text1        1636
+_Bin2Bcd                    text8        0C2E
+_CCP2CON                    (abs)        001D
+_CCPR2L                     (abs)        001B
+_CF_BUOC                    stringtext   1872
+_CF_MAX                     stringtext   1878
+_CF_MD                      stringtext   186C
+_CF_MIN                     stringtext   187E
+_Cam_Bien_Dong_Bo           text1        14D1
+_Cam_Bien_Dong_Bo$167       cstackCOMMON 0072
+_Cam_Bien_Dong_Bo$168       cstackCOMMON 0073
+_Canh_Bao                   text81       1D9E
+_Canh_Bao$540               cstackCOMMON 0072
+_Chon_Muc                   text1        173A
+_Chuyen_Che_Do              text1        1471
+_Chuyen_Che_Do$247          cstackBANK0  005C
+_Co_So                      text1        1714
+_DHT_Cho                    text74       1E75
+_DHT_Doc                    text74       1DFC
+_DS_Bat_Dau                 text8        0C43
+_DS_Dat                     text8        0C87
+_DS_Doc_Byte                text1        15FA
+_DS_Doc_Ram                 text16       11F4
+_DS_Ghi                     text8        0C21
+_DS_Ghi_Byte                text20       1D62
+_DS_Ket_Thuc                text1        1640
+_DS_PERM                    stringtext   1852
+_DS_Thu_Chan                text16       11C1
+_DS_Thu_Chan$354            cstackBANK0  0052
+_Dat_2So                    text8        0FCA
+_Dat_Bar                    text33       07CC
+_Dat_Che_Do                 text1        14A2
+_Dat_Che_Do$172             cstackBANK0  0057
+_Dat_Chuoi                  text31       0487
+_Dat_Dong_Ho                text8        0F55
+_Dat_Gio                    text8        0EF0
+_Dat_Giua                   text8        0E7F
+_Dat_Ngay                   text8        0F97
+_Dat_So                     text8        0DFB
+_Den_Canh_Bao               text80       1D12
+_Den_Canh_Bao$542           cstackCOMMON 0072
+_Dieu_Chinh                 text3        120E
+_Dieu_Khien_Quat            text12       059E
+_Dieu_Khien_Quat$532        cstackBANK0  0050
+_Do_1_Lan                   text77       1EE2
+_Do_Khoang_Cach             text77       1E8A
+_Do_Nhiet_Do                text74       1DDB
+_Doc_Phim                   text72       1F3E
+_Doi_Quat                   text12       0584
+_Dong_Giua                  text8        0DE3
+_GIE                        (abs)        005F
+_Hieu_Ung_Che_Do            text58       0848
+_Hieu_Ung_Che_Do$237        cstackBANK0  005B
+_Hieu_Ung_Che_Do$238        cstackBANK0  005D
+_Hieu_Ung_Che_Do$239        cstackBANK0  005F
+_Hieu_Ung_Che_Do$240        cstackBANK0  0061
+_Hieu_Ung_Khoi_Dong         text31       0272
+_Hieu_Ung_Khoi_Dong$219     cstackBANK0  005C
+_Hieu_Ung_Khoi_Dong$220     cstackBANK0  0061
+_Hieu_Ung_Khoi_Dong$221     cstackBANK0  005E
+_Hieu_Ung_Khoi_Dong$222     cstackBANK0  0063
+_KD_STAGE                   stringtext   1966
+_Kiem_Tra_MK                text1        1515
+_LCD_4Bit                   text52       0788
+_LCD_Chuoi                  text31       04C9
+_LCD_Chuoi$201              cstackBANK0  0052
+_LCD_InDong                 text31       0221
+_LCD_InDong$287             cstackBANK0  0052
+_LCD_Init                   text52       06E8
+_LCD_Ky_Tu                  text58       092F
+_LCD_Ky_Tu$196              cstackBANK0  0051
+_LCD_Send                   text31       0464
+_LCD_Ve                     text30       1003
+_LCD_Xoa                    text31       04F9
+_LCD_XoaBuf                 text52       07BA
+_MAT_KHAU                   stringtext   1884
+_NGAT                       text82       1D34
+_Ngay_Max                   text3        132E
+_Ngay_Max$496               cstackCOMMON 0073
+_OPTION_REG                 (abs)        0081
+_PEIE                       (abs)        005E
+_PORTA                      (abs)        0005
+_PORTB                      (abs)        0006
+_PORTC                      (abs)        0007
+_PORTD                      (abs)        0008
+_PORTE                      (abs)        0009
+_PR2                        (abs)        0092
+_PWM_Init                   text29       1D06
+_PWM_Map                    text12       0680
+_PWM_Map$403                cstackCOMMON 0076
+_PWM_Set_Duty               text12       06BC
+_Quet_Cong_Nghe             text58       0949
+_Quet_Phim                  text72       1FE2
+_RA0                        (abs)        0028
+_RA1                        (abs)        0029
+_RA2                        (abs)        002A
+_RA3                        (abs)        002B
+_RA4                        (abs)        002C
+_RA5                        (abs)        002D
+_RB1                        (abs)        0031
+_RC0                        (abs)        0038
+_RC1                        (abs)        0039
+_RC3                        (abs)        003B
+_RC5                        (abs)        003D
+_RC6                        (abs)        003E
+_RC7                        (abs)        003F
+_RD1                        (abs)        0041
+_RD2                        (abs)        0042
+_RD3                        (abs)        0043
+_RD4                        (abs)        0044
+_RD5                        (abs)        0045
+_RD6                        (abs)        0046
+_RD7                        (abs)        0047
+_RE0                        (abs)        0048
+_RTC_Cap_Nhat               text22       1078
+_RTC_Dat_Chan               text16       1191
+_RTC_Doc                    text1        155A
+_RTC_Doc$335                cstackBANK0  004E
+_RTC_Doc$337                cstackBANK0  004F
+_RTC_Doc$338                cstackBANK0  0050
+_RTC_Ghi                    text8        0C00
+_RTC_Ghi_Ngay               text8        0B2A
+_RTC_Init                   text16       113E
+_So_Muc                     text1        1725
+_T1CON                      (abs)        0010
+_T2CON                      (abs)        0012
+_TEN                        stringtext   1888
+_TIEU_DE                    stringtext   1906
+_TMR1H                      (abs)        000F
+_TMR1L                      (abs)        000E
+_TMR1ON                     (abs)        0080
+_TMR2IE                     (abs)        0461
+_TMR2IF                     (abs)        0061
+_TRISA                      (abs)        0085
+_TRISA0                     (abs)        0428
+_TRISB                      (abs)        0086
+_TRISC                      (abs)        0087
+_TRISC1                     (abs)        0439
+_TRISD                      (abs)        0088
+_TRISE                      (abs)        0089
+_T_cho                      bssBANK0     0048
+_Tick_1s                    text12       054E
+_Vao_Nhap                   text1        17AB
+_Ve_Chinh                   text8        0C93
+_Ve_Chinh$418               cstackBANK0  005A
+_Ve_Chinh$420               cstackBANK0  005C
+_Ve_Chinh$422               cstackBANK0  005E
+_Ve_Danh_Sach               text1        1661
+_Ve_Danh_Sach$434           cstackBANK0  005D
+_Ve_Danh_Sach$435           cstackBANK0  005F
+_Ve_Danh_Sach$436           cstackBANK0  0061
+_Ve_Danh_Sach$437           cstackBANK0  0063
+_Ve_Danh_Sach$441           cstackBANK0  0065
+_Ve_DemNguoc                text30       1047
+_Ve_MatKhau                 text8        0D4D
+_Ve_Nhap                    text31       00E3
+_Ve_Nhap$450                cstackBANK0  0059
+_Ve_Nhap$451                cstackBANK0  005B
+_Ve_ThongBao                text31       002D
+_Ve_ThongBao$471            cstackBANK0  005B
+_Ve_ThongBao$476            cstackBANK0  005D
+_Xet_Nguoi_Gan              text12       0520
+_Xoa_Buf                    text31       0212
+_Xu_Ly_Phim                 text1        1354
+__H__absolute__             __absolute__ 0000
+__Habs1                     abs1         0000
+__Hbank0                    bank0        0000
+__Hbank1                    bank1        0000
+__Hbank2                    bank2        0000
+__Hbank3                    bank3        0000
+__HbssBANK0                 bssBANK0     0000
+__HbssBANK1                 bssBANK1     0000
+__HbssBANK3                 bssBANK3     0000
+__HbssCOMMON                bssCOMMON    0000
+__Hcinit                    cinit        002D
+__Hclrtext                  clrtext      0000
+__Hcode                     code         0000
+__Hcommon                   common       0000
+__Hconfig                   config       2008
+__HcstackBANK0              cstackBANK0  0000
+__HcstackBANK1              cstackBANK1  0000
+__HcstackCOMMON             cstackCOMMON 0000
+__Heeprom_data              eeprom_data  0000
+__Hend_init                 end_init     000F
+__Hfunctab                  functab      0000
+__Hheap                     heap         0000
+__Hinit                     init         000C
+__Hintentry                 intentry     000C
+__Hmaintext                 maintext     0000
+__Hpa_nodes0                pa_nodes0    0000
+__Hpowerup                  powerup      0000
+__Hram                      ram          0000
+__Hreset_vec                reset_vec    0003
+__Hsfr0                     sfr0         0000
+__Hsfr1                     sfr1         0000
+__Hsfr2                     sfr2         0000
+__Hsfr3                     sfr3         0000
+__Hsivt                     sivt         000C
+__Hspace_0                  (abs)        2000
+__Hspace_1                  (abs)        01B0
+__Hspace_2                  (abs)        0000
+__Hspace_3                  (abs)        0000
+__Hspace_4                  (abs)        400F
+__Hstack                    stack        0000
+__Hstrings                  strings      0000
+__Hstringtext               stringtext   0000
+__Htext                     text         0000
+__L__absolute__             __absolute__ 0000
+__Labs1                     abs1         0000
+__Lbank0                    bank0        0000
+__Lbank1                    bank1        0000
+__Lbank2                    bank2        0000
+__Lbank3                    bank3        0000
+__LbssBANK0                 bssBANK0     0000
+__LbssBANK1                 bssBANK1     0000
+__LbssBANK3                 bssBANK3     0000
+__LbssCOMMON                bssCOMMON    0000
+__Lcinit                    cinit        000F
+__Lclrtext                  clrtext      0000
+__Lcode                     code         0000
+__Lcommon                   common       0000
+__Lconfig                   config       0000
+__LcstackBANK0              cstackBANK0  0000
+__LcstackBANK1              cstackBANK1  0000
+__LcstackCOMMON             cstackCOMMON 0000
+__Leeprom_data              eeprom_data  0000
+__Lend_init                 end_init     000C
+__Lfunctab                  functab      0000
+__Lheap                     heap         0000
+__Linit                     init         000C
+__Lintentry                 intentry     0004
+__Lmaintext                 maintext     0000
+__Lpa_nodes0                pa_nodes0    0000
+__Lpowerup                  powerup      0000
+__Lram                      ram          0000
+__Lreset_vec                reset_vec    0000
+__Lsfr0                     sfr0         0000
+__Lsfr1                     sfr1         0000
+__Lsfr2                     sfr2         0000
+__Lsfr3                     sfr3         0000
+__Lsivt                     sivt         000C
+__Lspace_0                  (abs)        0000
+__Lspace_1                  (abs)        0000
+__Lspace_2                  (abs)        0000
+__Lspace_3                  (abs)        0000
+__Lspace_4                  (abs)        0000
+__Lstack                    stack        0000
+__Lstrings                  strings      0000
+__Lstringtext               stringtext   0000
+__Ltext                     text         0000
+__S0                        (abs)        2000
+__S1                        (abs)        01B0
+__S3                        (abs)        0000
+___awdiv                    text8        0EAA
+___awdiv@counter            cstackCOMMON 0076
+___awdiv@dividend           cstackCOMMON 0074
+___awdiv@divisor            cstackCOMMON 0072
+___awdiv@quotient           cstackCOMMON 0078
+___awdiv@sign               cstackCOMMON 0077
+___awmod                    text55       080A
+___awmod@counter            cstackCOMMON 0076
+___awmod@dividend           cstackCOMMON 0074
+___awmod@divisor            cstackCOMMON 0072
+___awmod@sign               cstackCOMMON 0077
+___bmul                     text1        1706
+___bmul@multiplicand        cstackCOMMON 0072
+___bmul@multiplier          cstackCOMMON 0074
+___bmul@product             cstackCOMMON 0073
+___heap_hi                  (abs)        0000
+___heap_lo                  (abs)        0000
+___int_sp                   stack        0000
+___int_stack_hi             stack        0000
+___int_stack_lo             stack        0000
+___latbits                  (abs)        0002
+___lbdiv                    text12       06A0
+___lbdiv@counter            cstackCOMMON 0074
+___lbdiv@dividend           cstackCOMMON 0073
+___lbdiv@divisor            cstackCOMMON 0072
+___lbdiv@quotient           cstackCOMMON 0075
+___lbmod                    text31       04AD
+___lbmod@counter            cstackBANK0  004B
+___lbmod@dividend           cstackBANK0  004A
+___lbmod@divisor            cstackCOMMON 0076
+___lbmod@rem                cstackBANK0  004C
+___lwdiv                    text8        0E2F
+___lwdiv@counter            cstackBANK0  004E
+___lwdiv@dividend           cstackBANK0  004C
+___lwdiv@divisor            cstackBANK0  004A
+___lwdiv@quotient           cstackBANK0  004F
+___lwmod                    text8        0E5A
+___lwmod@counter            cstackCOMMON 0076
+___lwmod@dividend           cstackCOMMON 0074
+___lwmod@divisor            cstackCOMMON 0072
+___sp                       stack        0000
+___stack_hi                 stack        0000
+___stack_lo                 stack        0000
+___stackhi                  (abs)        0000
+___stacklo                  (abs)        0000
+___wmul                     text8        0F7E
+___wmul@multiplicand        cstackCOMMON 0074
+___wmul@multiplier          cstackCOMMON 0072
+___wmul@product             cstackCOMMON 0076
+__end_ofPL10                text8        0FEC
+__end_ofPL12                text1        1800
+__end_ofPL14                text8        0FF3
+__end_ofPL16                text33       07FC
+__end_ofPL18                text22       1137
+__end_ofPL2                 text72       1FF9
+__end_ofPL20                text8        0FFB
+__end_ofPL22                text31       0513
+__end_ofPL24                text58       09A0
+__end_ofPL26                text58       09A8
+__end_ofPL28                text58       09B0
+__end_ofPL30                text20       1D98
+__end_ofPL32                text72       2000
+__end_ofPL34                text22       113E
+__end_ofPL36                text3        1354
+__end_ofPL38                text31       051A
+__end_ofPL4                 text77       1F3E
+__end_ofPL40                text8        1000
+__end_ofPL42                text31       0520
+__end_ofPL44                text20       1D9E
+__end_ofPL6                 text16       120E
+__end_ofPL8                 maintext     0B2A
+__end_of_Ap_Dung            text8        0C00
+__end_of_Bao                text12       0680
+__end_of_Bcd2Bin            text1        1640
+__end_of_Bin2Bcd            text8        0C43
+__end_of_CF_BUOC            stringtext   1878
+__end_of_CF_MAX             stringtext   187E
+__end_of_CF_MD              stringtext   1872
+__end_of_CF_MIN             stringtext   1884
+__end_of_Cam_Bien_Dong_Bo   text1        1515
+__end_of_Canh_Bao           text81       1DDB
+__end_of_Chon_Muc           text1        17AB
+__end_of_Chuyen_Che_Do      text1        14A2
+__end_of_Co_So              text1        1725
+__end_of_DHT_Cho            text74       1E8A
+__end_of_DHT_Doc            text74       1E75
+__end_of_DS_Bat_Dau         text8        0C87
+__end_of_DS_Dat             text8        0C93
+__end_of_DS_Doc_Byte        text1        1636
+__end_of_DS_Doc_Ram         text16       1205
+__end_of_DS_Ghi             text8        0C2E
+__end_of_DS_Ghi_Byte        text20       1D91
+__end_of_DS_Ket_Thuc        text1        1661
+__end_of_DS_PERM            stringtext   1864
+__end_of_DS_Thu_Chan        text16       11F4
+__end_of_Dat_2So            text8        0FE5
+__end_of_Dat_Bar            text33       07F5
+__end_of_Dat_Che_Do         text1        14D1
+__end_of_Dat_Chuoi          text31       04AD
+__end_of_Dat_Dong_Ho        text8        0F7E
+__end_of_Dat_Gio            text8        0F55
+__end_of_Dat_Giua           text8        0EAA
+__end_of_Dat_Ngay           text8        0FCA
+__end_of_Dat_So             text8        0E2F
+__end_of_Den_Canh_Bao       text80       1D34
+__end_of_Dieu_Chinh         text3        132E
+__end_of_Dieu_Khien_Quat    text12       0677
+__end_of_Do_1_Lan           text77       1F31
+__end_of_Do_Khoang_Cach     text77       1EE2
+__end_of_Do_Nhiet_Do        text74       1DFC
+__end_of_Doc_Phim           text72       1FE2
+__end_of_Doi_Quat           text12       059E
+__end_of_Dong_Giua          text8        0DFB
+__end_of_Hieu_Ung_Che_Do    text58       092F
+__end_of_Hieu_Ung_Khoi_Dong text31       0464
+__end_of_KD_STAGE           stringtext   19B6
+__end_of_Kiem_Tra_MK        text1        155A
+__end_of_LCD_4Bit           text52       07BA
+__end_of_LCD_Chuoi          text31       04F9
+__end_of_LCD_InDong         text31       0272
+__end_of_LCD_Init           text52       0788
+__end_of_LCD_Ky_Tu          text58       0949
+__end_of_LCD_Send           text31       0487
+__end_of_LCD_Ve             text30       1047
+__end_of_LCD_Xoa            text31       050B
+__end_of_LCD_XoaBuf         text52       07CC
+__end_of_MAT_KHAU           stringtext   1888
+__end_of_NGAT               text82       1D62
+__end_of_Ngay_Max           text3        134D
+__end_of_PWM_Init           text29       1D12
+__end_of_PWM_Map            text12       06A0
+__end_of_PWM_Set_Duty       text12       06E8
+__end_of_Quet_Cong_Nghe     text58       0999
+__end_of_Quet_Phim          text72       1FF0
+__end_of_RTC_Cap_Nhat       text22       1130
+__end_of_RTC_Dat_Chan       text16       11C1
+__end_of_RTC_Doc            text1        15FA
+__end_of_RTC_Ghi            text8        0C21
+__end_of_RTC_Ghi_Ngay       text8        0B4F
+__end_of_RTC_Init           text16       1191
+__end_of_So_Muc             text1        173A
+__end_of_TEN                stringtext   1906
+__end_of_TIEU_DE            stringtext   1966
+__end_of_Tick_1s            text12       0584
+__end_of_Vao_Nhap           text1        17F8
+__end_of_Ve_Chinh           text8        0D4D
+__end_of_Ve_Danh_Sach       text1        1706
+__end_of_Ve_DemNguoc        text30       1078
+__end_of_Ve_MatKhau         text8        0DE3
+__end_of_Ve_Nhap            text31       0212
+__end_of_Ve_ThongBao        text31       00E3
+__end_of_Xet_Nguoi_Gan      text12       054E
+__end_of_Xoa_Buf            text31       0221
+__end_of_Xu_Ly_Phim         text1        1471
+__end_of___awdiv            text8        0EF0
+__end_of___awmod            text55       0848
+__end_of___bmul             text1        1714
+__end_of___lbdiv            text12       06BC
+__end_of___lbmod            text31       04C9
+__end_of___lwdiv            text8        0E5A
+__end_of___lwmod            text8        0E7F
+__end_of___wmul             text8        0F97
+__end_of__initialization    cinit        0029
+__end_of__stringtab         stringtext   1812
+__end_of_buoc_gio           stringtext   186C
+__end_of_main               maintext     0B22
+__end_of_symbol             stringtext   1852
+__initialization            cinit        000F
+__pbssBANK0                 bssBANK0     0020
+__pbssBANK1                 bssBANK1     00A0
+__pbssBANK3                 bssBANK3     0190
+__pbssCOMMON                bssCOMMON    007A
+__pcstackBANK0              cstackBANK0  004A
+__pcstackBANK1              cstackBANK1  00DD
+__pcstackCOMMON             cstackCOMMON 0070
+__pintentry                 intentry     0004
+__pmaintext                 maintext     09B0
+__pstringtext               stringtext   1800
+__ptext1                    text1        1354
+__ptext10                   text8        0C2E
+__ptext11                   text3        132E
+__ptext12                   text12       0520
+__ptext13                   text12       054E
+__ptext14                   text1        14A2
+__ptext15                   text1        14D1
+__ptext16                   text16       113E
+__ptext17                   text16       1191
+__ptext18                   text16       11C1
+__ptext19                   text8        0C21
+__ptext2                    text1        1515
+__ptext20                   text20       1D62
+__ptext21                   text16       11F4
+__ptext22                   text22       1078
+__ptext23                   text1        155A
+__ptext24                   text1        1640
+__ptext25                   text1        15FA
+__ptext26                   text8        0C43
+__ptext27                   text8        0C87
+__ptext28                   text1        1636
+__ptext29                   text29       1D06
+__ptext3                    text3        120E
+__ptext30                   text30       1003
+__ptext31                   text31       002D
+__ptext32                   text31       00E3
+__ptext33                   text33       07CC
+__ptext34                   text8        0D4D
+__ptext35                   text30       1047
+__ptext36                   text8        0DE3
+__ptext37                   text8        0E7F
+__ptext38                   text1        1661
+__ptext39                   text1        1706
+__ptext4                    text1        173A
+__ptext40                   text1        1725
+__ptext41                   text1        1714
+__ptext42                   text8        0C93
+__ptext43                   text31       0212
+__ptext44                   text31       0221
+__ptext45                   text8        0DFB
+__ptext46                   text8        0F97
+__ptext47                   text8        0FCA
+__ptext48                   text8        0F55
+__ptext49                   text8        0EF0
+__ptext5                    text1        17AB
+__ptext50                   text8        0E5A
+__ptext51                   text31       0487
+__ptext52                   text52       06E8
+__ptext53                   text31       0272
+__ptext54                   text31       04AD
+__ptext55                   text55       080A
+__ptext56                   text8        0EAA
+__ptext57                   text31       04C9
+__ptext58                   text58       0848
+__ptext59                   text58       0949
+__ptext6                    text1        1471
+__ptext60                   text58       092F
+__ptext61                   text31       04F9
+__ptext62                   text52       07BA
+__ptext63                   text31       0464
+__ptext64                   text52       0788
+__ptext65                   text12       0584
+__ptext66                   text12       059E
+__ptext67                   text12       06BC
+__ptext68                   text8        0F7E
+__ptext69                   text12       0680
+__ptext7                    text8        0B4F
+__ptext70                   text12       06A0
+__ptext71                   text12       0677
+__ptext72                   text72       1F3E
+__ptext73                   text72       1FE2
+__ptext74                   text74       1DDB
+__ptext75                   text74       1DFC
+__ptext76                   text74       1E75
+__ptext77                   text77       1E8A
+__ptext78                   text77       1EE2
+__ptext79                   text8        0E2F
+__ptext8                    text8        0B2A
+__ptext80                   text80       1D12
+__ptext81                   text81       1D9E
+__ptext82                   text82       1D34
+__ptext9                    text8        0C00
+__stringbase                stringtext   1812
+__stringtab                 stringtext   1800
+_auto_ep                    bssBANK1     00D1
+_buf                        bssBANK1     00A0
+_buoc_gio                   stringtext   1864
+_bz_cnt                     bssBANK0     0036
+_bz_hen                     bssBANK1     00CE
+_bz_kc                      bssBANK1     00CD
+_bz_mk                      bssBANK1     00CC
+_can_ve                     bssBANK1     00C7
+_cb_kc_on                   bssBANK0     003C
+_cb_nd_on                   bssBANK0     003B
+_cfg                        bssBANK1     00B1
+_che_do                     bssBANK0     003E
+_co_hen_gio                 bssBANK0     0035
+_co_ngat                    bssBANK1     00DB
+_con_tro                    bssBANK0     002F
+_dem_100                    bssBANK1     00C1
+_dem_kc                     bssBANK1     00D3
+_dem_nd                     bssBANK1     00D4
+_dht_loi                    bssBANK1     00D6
+_dht_ok                     bssBANK1     00D7
+_dht_t                      bssBANK1     00D5
+_dich                       bssCOMMON    007A
+_dong_lcd                   bssBANK3     0190
+_ds_clk                     bssBANK0     0029
+_ds_io                      bssBANK0     002A
+_ds_rst                     bssBANK1     00C5
+_duty_hien_tai              bssBANK0     0037
+_duty_pwm                   bssBANK1     00D0
+_fc_dem                     bssBANK0     0049
+_flag_100ms                 bssBANK1     00DC
+_hen_gio                    bssBANK0     0022
+_hu_cm                      bssBANK1     00C6
+_kc_en                      bssBANK1     00D2
+_kc_vp                      bssBANK1     00CB
+_khoang_cach                bssBANK0     0024
+_main                       maintext     09B0
+_man_cha                    bssBANK1     00C8
+_man_hinh                   bssCOMMON    007B
+_mk_buf                     bssBANK1     00B7
+_mk_cur                     bssBANK0     0031
+_mk_khoa                    bssBANK0     0030
+_mk_len                     bssBANK0     0032
+_mk_loi                     bssBANK1     00C9
+_mk_sai                     bssBANK1     00CA
+_ms                         bssBANK0     0026
+_nd_en                      bssBANK0     003A
+_nhap_d                     bssBANK0     002E
+_nhap_mo                    bssBANK0     002D
+_nhap_val                   bssBANK0     0020
+_nhap_y                     bssBANK0     002C
+_nhiet_do                   bssBANK0     003F
+_quat_kick                  bssBANK1     00CF
+_quat_on                    bssBANK0     003D
+_quat_tu_dong               bssBANK0     0039
+_rtc_bad                    bssBANK1     00DA
+_rtc_d                      bssBANK0     0044
+_rtc_err                    bssBANK1     00D9
+_rtc_h                      bssBANK0     0047
+_rtc_m                      bssBANK0     0046
+_rtc_mo                     bssBANK0     0043
+_rtc_ngay_ok                bssBANK0     0040
+_rtc_ok                     bssBANK0     0041
+_rtc_s                      bssBANK0     0045
+_rtc_y                      bssBANK0     0042
+_spin                       bssBANK1     00D8
+_symbol                     stringtext   1812
+_t_vay                      bssBANK1     00BF
+_tb_cnt                     bssBANK0     0033
+_tb_im                      bssBANK0     0038
+_tb_loai                    bssBANK0     0034
+_tg_pos                     bssBANK0     002B
+btemp                       (abs)        007E
+btemp0                      (abs)        007E
+btemp1                      (abs)        007F
+clear_ram0                  clrtext      0802
+end_of_initialization       cinit        0029
+interrupt_function          intentry     0004
+intlevel0                   functab      0000
+intlevel1                   functab      0000
+intlevel2                   functab      0000
+intlevel3                   functab      0000
+intlevel4                   functab      0000
+intlevel5                   functab      0000
+ltemp0a                     (abs)        0080
+main@i                      cstackBANK1  00DE
+main@k                      cstackBANK1  00DD
+reset_vec                   reset_vec    0000
+saved_w                     (abs)        007E
+start                       init         000C
+start_initialization        cinit        000F
+ttemp0a                     (abs)        007F
+wtemp0                      (abs)        007E
+wtemp0a                     (abs)        007F
+
+
+MODULE INFORMATION
+
+Module		Function		Class		Link	Load	Size
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+		___lwdiv       		CODE           	0E2F	0000	43
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c estimated size: 43
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+		___awdiv       		CODE           	0EAA	0000	70
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c estimated size: 70
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+		___lbmod       		CODE           	04AD	0000	28
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c estimated size: 28
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+		___bmul        		CODE           	1706	0000	14
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c estimated size: 14
+
+newmain.c
+		_RTC_Ghi       		CODE           	0C00	0000	33
+		_DS_Doc_Ram    		CODE           	11F4	0000	17
+		_DS_Doc_Byte   		CODE           	15FA	0000	60
+		_LCD_Init      		CODE           	06E8	0000	160
+		_Ve_MatKhau    		CODE           	0D4D	0000	150
+		_RTC_Ghi_Ngay  		CODE           	0B2A	0000	37
+		_DS_Dat        		CODE           	0C87	0000	12
+		_DHT_Doc       		CODE           	1DFC	0000	121
+		_LCD_Send      		CODE           	0464	0000	35
+		_Chuyen_Che_Do 		CODE           	1471	0000	49
+		_DS_Ghi_Byte   		CODE           	1D62	0000	47
+		_PWM_Set_Duty  		CODE           	06BC	0000	44
+		_Quet_Phim     		CODE           	1FE2	0000	14
+		_Dat_Bar       		CODE           	07CC	0000	41
+		_Hieu_Ung_Khoi_Dong		CODE           	0272	0000	498
+		_LCD_Chuoi     		CODE           	04C9	0000	48
+		_So_Muc        		CODE           	1725	0000	21
+		_Ve_Danh_Sach  		CODE           	1661	0000	165
+		_Ve_ThongBao   		CODE           	002D	0000	182
+		_Ngay_Max      		CODE           	132E	0000	31
+		_Ve_Nhap       		CODE           	00E3	0000	303
+		_Bin2Bcd       		CODE           	0C2E	0000	21
+		_Hieu_Ung_Che_Do		CODE           	0848	0000	231
+		_main          		CODE           	09B0	0000	370
+		_DS_Bat_Dau    		CODE           	0C43	0000	68
+		_LCD_Ky_Tu     		CODE           	092F	0000	26
+		_LCD_4Bit      		CODE           	0788	0000	50
+		_Canh_Bao      		CODE           	1D9E	0000	61
+		_Doc_Phim      		CODE           	1F3E	0000	164
+		_Dieu_Chinh    		CODE           	120E	0000	288
+		_DS_Thu_Chan   		CODE           	11C1	0000	51
+		_RTC_Init      		CODE           	113E	0000	83
+		_NGAT          		CODE           	1D34	0000	46
+		_LCD_Xoa       		CODE           	04F9	0000	18
+		_LCD_XoaBuf    		CODE           	07BA	0000	18
+		_Co_So         		CODE           	1714	0000	17
+		_Dat_So        		CODE           	0DFB	0000	52
+		_Do_Nhiet_Do   		CODE           	1DDB	0000	33
+		_Den_Canh_Bao  		CODE           	1D12	0000	34
+		_Xoa_Buf       		CODE           	0212	0000	15
+		_Kiem_Tra_MK   		CODE           	1515	0000	69
+		_Dat_2So       		CODE           	0FCA	0000	27
+		_Chon_Muc      		CODE           	173A	0000	113
+		_LCD_InDong    		CODE           	0221	0000	81
+		_Dat_Ngay      		CODE           	0F97	0000	51
+		_Dat_Dong_Ho   		CODE           	0F55	0000	41
+		_Bao           		CODE           	0677	0000	9
+		_Bcd2Bin       		CODE           	1636	0000	10
+		_Ve_DemNguoc   		CODE           	1047	0000	49
+		_Xu_Ly_Phim    		CODE           	1354	0000	285
+		_Ve_Chinh      		CODE           	0C93	0000	186
+		_Do_1_Lan      		CODE           	1EE2	0000	79
+		_Cam_Bien_Dong_Bo		CODE           	14D1	0000	68
+		_Dieu_Khien_Quat		CODE           	059E	0000	217
+		_Dat_Gio       		CODE           	0EF0	0000	101
+		_RTC_Dat_Chan  		CODE           	1191	0000	48
+		_DS_Ghi        		CODE           	0C21	0000	13
+		_Dong_Giua     		CODE           	0DE3	0000	24
+		_DS_Ket_Thuc   		CODE           	1640	0000	33
+		_Doi_Quat      		CODE           	0584	0000	26
+		_Do_Khoang_Cach		CODE           	1E8A	0000	88
+		_DHT_Cho       		CODE           	1E75	0000	21
+		_Quet_Cong_Nghe		CODE           	0949	0000	80
+		_RTC_Doc       		CODE           	155A	0000	160
+		_Xet_Nguoi_Gan 		CODE           	0520	0000	46
+		_RTC_Cap_Nhat  		CODE           	1078	0000	184
+		_Dat_Che_Do    		CODE           	14A2	0000	47
+		_Dat_Chuoi     		CODE           	0487	0000	38
+		_Dat_Giua      		CODE           	0E7F	0000	43
+		_PWM_Init      		CODE           	1D06	0000	12
+		_Ap_Dung       		CODE           	0B4F	0000	177
+		_PWM_Map       		CODE           	0680	0000	32
+		_Vao_Nhap      		CODE           	17AB	0000	77
+		_LCD_Ve        		CODE           	1003	0000	68
+		_Tick_1s       		CODE           	054E	0000	54
+
+newmain.c estimated size: 6371
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+		___lbdiv       		CODE           	06A0	0000	28
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c estimated size: 28
+
+shared
+		PL12           		CODE           	17F8	0000	8
+		PL8            		CODE           	0B22	0000	8
+		_TIEU_DE       		STRCODE        	1906	0000	96
+		PL22           		CODE           	050B	0000	8
+		PL32           		CODE           	1FF9	0000	7
+		PL42           		CODE           	051A	0000	6
+		PL14           		CODE           	0FEC	0000	7
+		PL24           		CODE           	0999	0000	7
+		__stringtab    		STRCODE        	1800	0000	18
+		PL34           		CODE           	1137	0000	7
+		PL44           		CODE           	1D98	0000	6
+		PL16           		CODE           	07F5	0000	7
+		PL26           		CODE           	09A0	0000	8
+		_KD_STAGE      		STRCODE        	1966	0000	80
+		PL36           		CODE           	134D	0000	7
+		_symbol        		STRCODE        	1812	0000	64
+		PL18           		CODE           	1130	0000	7
+		PL28           		CODE           	09A8	0000	8
+		PL38           		CODE           	0513	0000	7
+		_CF_MIN        		STRCODE        	187E	0000	6
+		_CF_MAX        		STRCODE        	1878	0000	6
+		_MAT_KHAU      		STRCODE        	1884	0000	4
+		__initialization		CODE           	000F	0000	26
+		_DS_PERM       		STRCODE        	1852	0000	18
+		_CF_MD         		STRCODE        	186C	0000	6
+		_TEN           		STRCODE        	1888	0000	126
+		PL2            		CODE           	1FF0	0000	9
+		PL10           		CODE           	0FE5	0000	7
+		PL4            		CODE           	1F31	0000	13
+		_buoc_gio      		STRCODE        	1864	0000	8
+		PL20           		CODE           	0FF3	0000	8
+		_CF_BUOC       		STRCODE        	1872	0000	6
+		PL30           		CODE           	1D91	0000	7
+		PL6            		CODE           	1205	0000	9
+		PL40           		CODE           	0FFB	0000	5
+
+shared estimated size: 630
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+		___lwmod       		CODE           	0E5A	0000	37
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c estimated size: 37
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+		___awmod       		CODE           	080A	0000	62
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c estimated size: 62
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+		___wmul        		CODE           	0F7E	0000	25
+
+C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c estimated size: 25
+

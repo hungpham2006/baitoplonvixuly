@@ -1,0 +1,2766 @@
+%CMF
+# %PSECTS Section
+# For each object file, details of its psects are enumerated here.
+# The begining of the section is indicated by %PSECTS.  The first
+# line indicates the name of the first object file, e.g.
+#    $foo.obj
+# Each line that follows describes a psect in that object file, until
+# the next object file.  The lines that describe a psect have the
+# format:
+#    <psect name> <class name> <space> <link address> <load addresses> <length> <delta> <reloc>
+# All addresses and the length are given in unqualified hexadecimal
+# in delta units.  Any other numeric values are decimal.
+%PSECTS
+$C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+reset_vec CODE 0 0 0 3 2 1
+end_init CODE 0 C C 3 2 1
+config CONFIG 4 2007 2007 1 2 1
+$dist/default/production\mach1lopcode.X.production.o
+cinit CODE 0 F F 1E 2 1
+text1 CODE 0 1354 1354 4AC 2 1
+text3 CODE 0 120E 120E 146 2 1
+text8 CODE 0 B2A B2A 4D6 2 1
+text12 CODE 0 520 520 1C8 2 1
+text16 CODE 0 113E 113E D0 2 1
+text20 CODE 0 1D62 1D62 3C 2 1
+text22 CODE 0 1078 1078 C6 2 1
+text29 CODE 0 1D06 1D06 C 2 1
+text30 CODE 0 1003 1003 75 2 1
+text31 CODE 0 2D 2D 4F3 2 1
+text33 CODE 0 7CC 7CC 30 2 1
+text52 CODE 0 6E8 6E8 E4 2 1
+text55 CODE 0 80A 80A 3E 2 1
+text58 CODE 0 848 848 168 2 1
+text72 CODE 0 1F3E 1F3E C2 2 1
+text74 CODE 0 1DDB 1DDB AF 2 1
+text77 CODE 0 1E8A 1E8A B4 2 1
+text80 CODE 0 1D12 1D12 22 2 1
+text81 CODE 0 1D9E 1D9E 3D 2 1
+text82 CODE 0 1D34 1D34 2E 2 1
+maintext CODE 0 9B0 9B0 17A 2 1
+cstackCOMMON COMMON 1 70 70 A 1 1
+cstackBANK0 BANK0 1 4A 4A 26 1 1
+cstackBANK1 BANK1 1 DD DD 2 1 1
+intentry CODE 0 4 4 8 2 1
+bssBANK0 BANK0 1 20 20 2A 1 1
+bssBANK1 BANK1 1 A0 A0 3D 1 1
+bssBANK3 BANK3 1 190 190 20 1 1
+stringtext STRCODE 0 1800 1800 307 2 256
+clrtext CODE 0 802 802 8 2 1
+bssCOMMON COMMON 1 7A 7A 2 1 1
+config CONFIG 4 2007 2007 1 2 1
+# %UNUSED Section
+# This section enumerates the unused ranges of each CLASS. Each entry
+# is described on a single line as follows:
+#    <class name> <range> <delta>
+# Addresses given in the range are in hexadecimal and units of delta.
+%UNUSED
+RAM DF-EF 1
+RAM 110-16F 1
+RAM 1B0-1EF 1
+BANK1 DF-EF 1
+BANK2 110-16F 1
+BANK3 1B0-1EF 1
+CONST 3-3 2
+CONST 7FC-801 2
+CONST 1000-1002 2
+CONST 1B07-1D05 2
+ENTRY 3-3 2
+ENTRY 7FC-801 2
+ENTRY 1000-1002 2
+ENTRY 1B07-1D05 2
+IDLOC 2000-2003 2
+CODE 3-3 2
+CODE 7FC-801 2
+CODE 1000-1002 2
+CODE 1B07-1D05 2
+SFR0 0-1F 1
+SFR1 80-9F 1
+SFR2 100-10F 1
+SFR3 180-18F 1
+COMMON 7C-7D 1
+EEDATA 2100-21FF 2
+STRCODE 3-3 2
+STRCODE 7FC-801 2
+STRCODE 1000-1002 2
+STRCODE 1B07-1D05 2
+STRING 3-3 2
+STRING 7FC-801 2
+STRING 1000-1002 2
+STRING 1B07-1D05 2
+# %LINETAB Section
+# This section enumerates the file/line to address mappings.
+# The beginning of the section is indicated by %LINETAB.
+# The first line indicates the name of the first object file, e.g.
+#   $foo.obj
+# Each line that follows describes a single mapping until the next
+# object file.  Mappings have the following format:
+#    <address> <psect name> <class name> ><line number>:<file name>
+# The address is absolute and given given in unqualified hex 
+# in delta units of the psect. All mappings within an object file
+# are in ascending order of addresses.
+# All other numeric values are in decimal.
+%LINETAB
+$dist/default/production\mach1lopcode.X.production.o
+F cinit CODE >1669:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+F cinit CODE >1672:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+F cinit CODE >1927:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+10 cinit CODE >1928:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+11 cinit CODE >1931:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+12 cinit CODE >1932:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+13 cinit CODE >1933:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+14 cinit CODE >1934:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+15 cinit CODE >1935:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+1A cinit CODE >1938:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+1B cinit CODE >1939:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+1C cinit CODE >1940:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+1D cinit CODE >1941:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+22 cinit CODE >1944:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+23 cinit CODE >1945:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+24 cinit CODE >1946:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+25 cinit CODE >1947:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+26 cinit CODE >1948:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+29 cinit CODE >1954:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+29 cinit CODE >1956:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+2A cinit CODE >1957:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+4 intentry CODE >437:D:\codepic\mach1lopcode.X\newmain.c
+1D34 text82 CODE >437:D:\codepic\mach1lopcode.X\newmain.c
+1D34 text82 CODE >439:D:\codepic\mach1lopcode.X\newmain.c
+1D38 text82 CODE >441:D:\codepic\mach1lopcode.X\newmain.c
+1D39 text82 CODE >443:D:\codepic\mach1lopcode.X\newmain.c
+1D3A text82 CODE >443:D:\codepic\mach1lopcode.X\newmain.c
+1D3C text82 CODE >446:D:\codepic\mach1lopcode.X\newmain.c
+1D3E text82 CODE >448:D:\codepic\mach1lopcode.X\newmain.c
+1D40 text82 CODE >448:D:\codepic\mach1lopcode.X\newmain.c
+1D42 text82 CODE >451:D:\codepic\mach1lopcode.X\newmain.c
+1D43 text82 CODE >450:D:\codepic\mach1lopcode.X\newmain.c
+1D44 text82 CODE >451:D:\codepic\mach1lopcode.X\newmain.c
+1D47 text82 CODE >452:D:\codepic\mach1lopcode.X\newmain.c
+1D4B text82 CODE >456:D:\codepic\mach1lopcode.X\newmain.c
+1D4C text82 CODE >458:D:\codepic\mach1lopcode.X\newmain.c
+1D4E text82 CODE >458:D:\codepic\mach1lopcode.X\newmain.c
+1D50 text82 CODE >459:D:\codepic\mach1lopcode.X\newmain.c
+1D53 text82 CODE >459:D:\codepic\mach1lopcode.X\newmain.c
+1D55 text82 CODE >459:D:\codepic\mach1lopcode.X\newmain.c
+1D57 text82 CODE >462:D:\codepic\mach1lopcode.X\newmain.c
+1D58 text82 CODE >461:D:\codepic\mach1lopcode.X\newmain.c
+1D5A text82 CODE >462:D:\codepic\mach1lopcode.X\newmain.c
+1D5B text82 CODE >465:D:\codepic\mach1lopcode.X\newmain.c
+1D9E text81 CODE >2537:D:\codepic\mach1lopcode.X\newmain.c
+1D9E text81 CODE >2539:D:\codepic\mach1lopcode.X\newmain.c
+1D9F text81 CODE >2541:D:\codepic\mach1lopcode.X\newmain.c
+1DA7 text81 CODE >2541:D:\codepic\mach1lopcode.X\newmain.c
+1DA9 text81 CODE >2542:D:\codepic\mach1lopcode.X\newmain.c
+1DAB text81 CODE >2544:D:\codepic\mach1lopcode.X\newmain.c
+1DAF text81 CODE >2547:D:\codepic\mach1lopcode.X\newmain.c
+1DB0 text81 CODE >2546:D:\codepic\mach1lopcode.X\newmain.c
+1DB1 text81 CODE >2547:D:\codepic\mach1lopcode.X\newmain.c
+1DB2 text81 CODE >2550:D:\codepic\mach1lopcode.X\newmain.c
+1DB5 text81 CODE >2553:D:\codepic\mach1lopcode.X\newmain.c
+1DB6 text81 CODE >2552:D:\codepic\mach1lopcode.X\newmain.c
+1DB7 text81 CODE >2553:D:\codepic\mach1lopcode.X\newmain.c
+1DB8 text81 CODE >2554:D:\codepic\mach1lopcode.X\newmain.c
+1DB8 text81 CODE >2556:D:\codepic\mach1lopcode.X\newmain.c
+1DB9 text81 CODE >2557:D:\codepic\mach1lopcode.X\newmain.c
+1DBA text81 CODE >2556:D:\codepic\mach1lopcode.X\newmain.c
+1DBB text81 CODE >2557:D:\codepic\mach1lopcode.X\newmain.c
+1DBC text81 CODE >2557:D:\codepic\mach1lopcode.X\newmain.c
+1DBD text81 CODE >2558:D:\codepic\mach1lopcode.X\newmain.c
+1DBE text81 CODE >2560:D:\codepic\mach1lopcode.X\newmain.c
+1DC2 text81 CODE >2562:D:\codepic\mach1lopcode.X\newmain.c
+1DC3 text81 CODE >2563:D:\codepic\mach1lopcode.X\newmain.c
+1DC5 text81 CODE >2564:D:\codepic\mach1lopcode.X\newmain.c
+1DC6 text81 CODE >2566:D:\codepic\mach1lopcode.X\newmain.c
+1DCD text81 CODE >2566:D:\codepic\mach1lopcode.X\newmain.c
+1DDA text81 CODE >2567:D:\codepic\mach1lopcode.X\newmain.c
+1D12 text80 CODE >2573:D:\codepic\mach1lopcode.X\newmain.c
+1D12 text80 CODE >2575:D:\codepic\mach1lopcode.X\newmain.c
+1D1B text80 CODE >2575:D:\codepic\mach1lopcode.X\newmain.c
+1D28 text80 CODE >2576:D:\codepic\mach1lopcode.X\newmain.c
+1D33 text80 CODE >2577:D:\codepic\mach1lopcode.X\newmain.c
+1E8A text77 CODE >1557:D:\codepic\mach1lopcode.X\newmain.c
+1E8A text77 CODE >1561:D:\codepic\mach1lopcode.X\newmain.c
+1E91 text77 CODE >1562:D:\codepic\mach1lopcode.X\newmain.c
+1E9C text77 CODE >1563:D:\codepic\mach1lopcode.X\newmain.c
+1EA3 text77 CODE >1564:D:\codepic\mach1lopcode.X\newmain.c
+1EAE text77 CODE >1565:D:\codepic\mach1lopcode.X\newmain.c
+1EB5 text77 CODE >1568:D:\codepic\mach1lopcode.X\newmain.c
+1EB7 text77 CODE >1568:D:\codepic\mach1lopcode.X\newmain.c
+1EBB text77 CODE >1568:D:\codepic\mach1lopcode.X\newmain.c
+1EC0 text77 CODE >1569:D:\codepic\mach1lopcode.X\newmain.c
+1EC2 text77 CODE >1569:D:\codepic\mach1lopcode.X\newmain.c
+1EC6 text77 CODE >1569:D:\codepic\mach1lopcode.X\newmain.c
+1ED4 text77 CODE >1570:D:\codepic\mach1lopcode.X\newmain.c
+1ED6 text77 CODE >1570:D:\codepic\mach1lopcode.X\newmain.c
+1EDA text77 CODE >1570:D:\codepic\mach1lopcode.X\newmain.c
+1EDD text77 CODE >1572:D:\codepic\mach1lopcode.X\newmain.c
+1EE1 text77 CODE >1573:D:\codepic\mach1lopcode.X\newmain.c
+1EE2 text77 CODE >1510:D:\codepic\mach1lopcode.X\newmain.c
+1EE2 text77 CODE >1514:D:\codepic\mach1lopcode.X\newmain.c
+1EE5 text77 CODE >1515:D:\codepic\mach1lopcode.X\newmain.c
+1EE6 text77 CODE >1516:D:\codepic\mach1lopcode.X\newmain.c
+1EE7 text77 CODE >1518:D:\codepic\mach1lopcode.X\newmain.c
+1EE8 text77 CODE >1519:D:\codepic\mach1lopcode.X\newmain.c
+1EED text77 CODE >1520:D:\codepic\mach1lopcode.X\newmain.c
+1EF0 text77 CODE >1522:D:\codepic\mach1lopcode.X\newmain.c
+1EF1 text77 CODE >1523:D:\codepic\mach1lopcode.X\newmain.c
+1EF1 text77 CODE >1530:D:\codepic\mach1lopcode.X\newmain.c
+1EF3 text77 CODE >1525:D:\codepic\mach1lopcode.X\newmain.c
+1EF5 text77 CODE >1525:D:\codepic\mach1lopcode.X\newmain.c
+1EF7 text77 CODE >1527:D:\codepic\mach1lopcode.X\newmain.c
+1EF8 text77 CODE >1528:D:\codepic\mach1lopcode.X\newmain.c
+1EFD text77 CODE >1523:D:\codepic\mach1lopcode.X\newmain.c
+1EFD text77 CODE >1532:D:\codepic\mach1lopcode.X\newmain.c
+1EFE text77 CODE >1533:D:\codepic\mach1lopcode.X\newmain.c
+1EFF text77 CODE >1534:D:\codepic\mach1lopcode.X\newmain.c
+1F00 text77 CODE >1535:D:\codepic\mach1lopcode.X\newmain.c
+1F01 text77 CODE >1537:D:\codepic\mach1lopcode.X\newmain.c
+1F01 text77 CODE >1544:D:\codepic\mach1lopcode.X\newmain.c
+1F03 text77 CODE >1539:D:\codepic\mach1lopcode.X\newmain.c
+1F05 text77 CODE >1539:D:\codepic\mach1lopcode.X\newmain.c
+1F08 text77 CODE >1537:D:\codepic\mach1lopcode.X\newmain.c
+1F08 text77 CODE >1546:D:\codepic\mach1lopcode.X\newmain.c
+1F09 text77 CODE >1548:D:\codepic\mach1lopcode.X\newmain.c
+1F0E text77 CODE >1549:D:\codepic\mach1lopcode.X\newmain.c
+1F1E text77 CODE >1551:D:\codepic\mach1lopcode.X\newmain.c
+1F21 text77 CODE >1551:D:\codepic\mach1lopcode.X\newmain.c
+1F23 text77 CODE >1551:D:\codepic\mach1lopcode.X\newmain.c
+1F28 text77 CODE >1551:D:\codepic\mach1lopcode.X\newmain.c
+1F2A text77 CODE >1551:D:\codepic\mach1lopcode.X\newmain.c
+1F2C text77 CODE >1554:D:\codepic\mach1lopcode.X\newmain.c
+1F30 text77 CODE >1555:D:\codepic\mach1lopcode.X\newmain.c
+1DDB text74 CODE >1321:D:\codepic\mach1lopcode.X\newmain.c
+1DDB text74 CODE >1323:D:\codepic\mach1lopcode.X\newmain.c
+1DDF text74 CODE >1323:D:\codepic\mach1lopcode.X\newmain.c
+1DE1 text74 CODE >1325:D:\codepic\mach1lopcode.X\newmain.c
+1DE5 text74 CODE >1326:D:\codepic\mach1lopcode.X\newmain.c
+1DE8 text74 CODE >1328:D:\codepic\mach1lopcode.X\newmain.c
+1DE9 text74 CODE >1327:D:\codepic\mach1lopcode.X\newmain.c
+1DEA text74 CODE >1328:D:\codepic\mach1lopcode.X\newmain.c
+1DEB text74 CODE >1329:D:\codepic\mach1lopcode.X\newmain.c
+1DEC text74 CODE >1332:D:\codepic\mach1lopcode.X\newmain.c
+1DEF text74 CODE >1332:D:\codepic\mach1lopcode.X\newmain.c
+1DF0 text74 CODE >1333:D:\codepic\mach1lopcode.X\newmain.c
+1DF1 text74 CODE >1334:D:\codepic\mach1lopcode.X\newmain.c
+1DF3 text74 CODE >1334:D:\codepic\mach1lopcode.X\newmain.c
+1DF5 text74 CODE >1336:D:\codepic\mach1lopcode.X\newmain.c
+1DF6 text74 CODE >1337:D:\codepic\mach1lopcode.X\newmain.c
+1DF8 text74 CODE >1339:D:\codepic\mach1lopcode.X\newmain.c
+1DFB text74 CODE >1341:D:\codepic\mach1lopcode.X\newmain.c
+1DFC text74 CODE >1270:D:\codepic\mach1lopcode.X\newmain.c
+1DFC text74 CODE >1274:D:\codepic\mach1lopcode.X\newmain.c
+1DFE text74 CODE >1275:D:\codepic\mach1lopcode.X\newmain.c
+1E00 text74 CODE >1276:D:\codepic\mach1lopcode.X\newmain.c
+1E09 text74 CODE >1278:D:\codepic\mach1lopcode.X\newmain.c
+1E0C text74 CODE >1279:D:\codepic\mach1lopcode.X\newmain.c
+1E0F text74 CODE >1281:D:\codepic\mach1lopcode.X\newmain.c
+1E10 text74 CODE >1282:D:\codepic\mach1lopcode.X\newmain.c
+1E11 text74 CODE >1281:D:\codepic\mach1lopcode.X\newmain.c
+1E12 text74 CODE >1282:D:\codepic\mach1lopcode.X\newmain.c
+1E16 text74 CODE >1282:D:\codepic\mach1lopcode.X\newmain.c
+1E1D text74 CODE >1282:D:\codepic\mach1lopcode.X\newmain.c
+1E24 text74 CODE >1282:D:\codepic\mach1lopcode.X\newmain.c
+1E26 text74 CODE >1284:D:\codepic\mach1lopcode.X\newmain.c
+1E2A text74 CODE >1285:D:\codepic\mach1lopcode.X\newmain.c
+1E2C text74 CODE >1287:D:\codepic\mach1lopcode.X\newmain.c
+1E2D text74 CODE >1288:D:\codepic\mach1lopcode.X\newmain.c
+1E2E text74 CODE >1290:D:\codepic\mach1lopcode.X\newmain.c
+1E33 text74 CODE >1290:D:\codepic\mach1lopcode.X\newmain.c
+1E35 text74 CODE >1292:D:\codepic\mach1lopcode.X\newmain.c
+1E38 text74 CODE >1293:D:\codepic\mach1lopcode.X\newmain.c
+1E39 text74 CODE >1295:D:\codepic\mach1lopcode.X\newmain.c
+1E3E text74 CODE >1296:D:\codepic\mach1lopcode.X\newmain.c
+1E42 text74 CODE >1297:D:\codepic\mach1lopcode.X\newmain.c
+1E43 text74 CODE >1298:D:\codepic\mach1lopcode.X\newmain.c
+1E44 text74 CODE >1299:D:\codepic\mach1lopcode.X\newmain.c
+1E49 text74 CODE >1299:D:\codepic\mach1lopcode.X\newmain.c
+1E4B text74 CODE >1288:D:\codepic\mach1lopcode.X\newmain.c
+1E50 text74 CODE >1288:D:\codepic\mach1lopcode.X\newmain.c
+1E52 text74 CODE >1305:D:\codepic\mach1lopcode.X\newmain.c
+1E58 text74 CODE >1285:D:\codepic\mach1lopcode.X\newmain.c
+1E5B text74 CODE >1285:D:\codepic\mach1lopcode.X\newmain.c
+1E60 text74 CODE >1307:D:\codepic\mach1lopcode.X\newmain.c
+1E60 text74 CODE >1309:D:\codepic\mach1lopcode.X\newmain.c
+1E61 text74 CODE >1311:D:\codepic\mach1lopcode.X\newmain.c
+1E6F text74 CODE >1311:D:\codepic\mach1lopcode.X\newmain.c
+1E71 text74 CODE >1313:D:\codepic\mach1lopcode.X\newmain.c
+1E74 text74 CODE >1314:D:\codepic\mach1lopcode.X\newmain.c
+1E75 text74 CODE >1255:D:\codepic\mach1lopcode.X\newmain.c
+1E75 text74 CODE >1257:D:\codepic\mach1lopcode.X\newmain.c
+1E76 text74 CODE >1259:D:\codepic\mach1lopcode.X\newmain.c
+1E77 text74 CODE >1257:D:\codepic\mach1lopcode.X\newmain.c
+1E78 text74 CODE >1259:D:\codepic\mach1lopcode.X\newmain.c
+1E7D text74 CODE >1259:D:\codepic\mach1lopcode.X\newmain.c
+1E7F text74 CODE >1261:D:\codepic\mach1lopcode.X\newmain.c
+1E83 text74 CODE >1263:D:\codepic\mach1lopcode.X\newmain.c
+1E84 text74 CODE >1262:D:\codepic\mach1lopcode.X\newmain.c
+1E85 text74 CODE >1263:D:\codepic\mach1lopcode.X\newmain.c
+1E86 text74 CODE >1264:D:\codepic\mach1lopcode.X\newmain.c
+1E87 text74 CODE >1263:D:\codepic\mach1lopcode.X\newmain.c
+1E88 text74 CODE >1264:D:\codepic\mach1lopcode.X\newmain.c
+1E89 text74 CODE >1263:D:\codepic\mach1lopcode.X\newmain.c
+1F3E text72 CODE >1363:D:\codepic\mach1lopcode.X\newmain.c
+1F3E text72 CODE >1373:D:\codepic\mach1lopcode.X\newmain.c
+1F43 text72 CODE >1374:D:\codepic\mach1lopcode.X\newmain.c
+1F48 text72 CODE >1374:D:\codepic\mach1lopcode.X\newmain.c
+1F4F text72 CODE >1374:D:\codepic\mach1lopcode.X\newmain.c
+1F51 text72 CODE >1374:D:\codepic\mach1lopcode.X\newmain.c
+1F52 text72 CODE >1380:D:\codepic\mach1lopcode.X\newmain.c
+1F53 text72 CODE >1374:D:\codepic\mach1lopcode.X\newmain.c
+1F54 text72 CODE >1383:D:\codepic\mach1lopcode.X\newmain.c
+1F57 text72 CODE >1385:D:\codepic\mach1lopcode.X\newmain.c
+1F5C text72 CODE >1387:D:\codepic\mach1lopcode.X\newmain.c
+1F5E text72 CODE >1392:D:\codepic\mach1lopcode.X\newmain.c
+1F61 text72 CODE >1392:D:\codepic\mach1lopcode.X\newmain.c
+1F63 text72 CODE >1394:D:\codepic\mach1lopcode.X\newmain.c
+1F66 text72 CODE >1396:D:\codepic\mach1lopcode.X\newmain.c
+1F68 text72 CODE >1398:D:\codepic\mach1lopcode.X\newmain.c
+1F69 text72 CODE >1400:D:\codepic\mach1lopcode.X\newmain.c
+1F6C text72 CODE >1402:D:\codepic\mach1lopcode.X\newmain.c
+1F73 text72 CODE >1402:D:\codepic\mach1lopcode.X\newmain.c
+1F75 text72 CODE >1402:D:\codepic\mach1lopcode.X\newmain.c
+1F77 text72 CODE >1404:D:\codepic\mach1lopcode.X\newmain.c
+1F79 text72 CODE >1405:D:\codepic\mach1lopcode.X\newmain.c
+1F7D text72 CODE >1406:D:\codepic\mach1lopcode.X\newmain.c
+1F7E text72 CODE >1407:D:\codepic\mach1lopcode.X\newmain.c
+1F81 text72 CODE >1412:D:\codepic\mach1lopcode.X\newmain.c
+1F84 text72 CODE >1414:D:\codepic\mach1lopcode.X\newmain.c
+1F88 text72 CODE >1415:D:\codepic\mach1lopcode.X\newmain.c
+1F8A text72 CODE >1417:D:\codepic\mach1lopcode.X\newmain.c
+1F8D text72 CODE >1417:D:\codepic\mach1lopcode.X\newmain.c
+1F97 text72 CODE >1419:D:\codepic\mach1lopcode.X\newmain.c
+1F9B text72 CODE >1421:D:\codepic\mach1lopcode.X\newmain.c
+1FA1 text72 CODE >1421:D:\codepic\mach1lopcode.X\newmain.c
+1FA3 text72 CODE >1421:D:\codepic\mach1lopcode.X\newmain.c
+1FA5 text72 CODE >1423:D:\codepic\mach1lopcode.X\newmain.c
+1FA7 text72 CODE >1424:D:\codepic\mach1lopcode.X\newmain.c
+1FAB text72 CODE >1425:D:\codepic\mach1lopcode.X\newmain.c
+1FAE text72 CODE >1428:D:\codepic\mach1lopcode.X\newmain.c
+1FB4 text72 CODE >1428:D:\codepic\mach1lopcode.X\newmain.c
+1FB6 text72 CODE >1428:D:\codepic\mach1lopcode.X\newmain.c
+1FB9 text72 CODE >1437:D:\codepic\mach1lopcode.X\newmain.c
+1FBC text72 CODE >1438:D:\codepic\mach1lopcode.X\newmain.c
+1FBF text72 CODE >1439:D:\codepic\mach1lopcode.X\newmain.c
+1FC5 text72 CODE >1439:D:\codepic\mach1lopcode.X\newmain.c
+1FC7 text72 CODE >1439:D:\codepic\mach1lopcode.X\newmain.c
+1FC8 text72 CODE >1375:D:\codepic\mach1lopcode.X\newmain.c
+1FC9 text72 CODE >1439:D:\codepic\mach1lopcode.X\newmain.c
+1FCA text72 CODE >1376:D:\codepic\mach1lopcode.X\newmain.c
+1FCE text72 CODE >1378:D:\codepic\mach1lopcode.X\newmain.c
+1FD2 text72 CODE >1380:D:\codepic\mach1lopcode.X\newmain.c
+1FD5 text72 CODE >1380:D:\codepic\mach1lopcode.X\newmain.c
+1FD8 text72 CODE >1380:D:\codepic\mach1lopcode.X\newmain.c
+1FDB text72 CODE >1380:D:\codepic\mach1lopcode.X\newmain.c
+1FDE text72 CODE >1380:D:\codepic\mach1lopcode.X\newmain.c
+1FE1 text72 CODE >1449:D:\codepic\mach1lopcode.X\newmain.c
+1FE2 text72 CODE >1346:D:\codepic\mach1lopcode.X\newmain.c
+1FE2 text72 CODE >1348:D:\codepic\mach1lopcode.X\newmain.c
+1FE5 text72 CODE >1349:D:\codepic\mach1lopcode.X\newmain.c
+1FE7 text72 CODE >1350:D:\codepic\mach1lopcode.X\newmain.c
+1FE9 text72 CODE >1351:D:\codepic\mach1lopcode.X\newmain.c
+1FEB text72 CODE >1352:D:\codepic\mach1lopcode.X\newmain.c
+1FED text72 CODE >1353:D:\codepic\mach1lopcode.X\newmain.c
+1FEF text72 CODE >1355:D:\codepic\mach1lopcode.X\newmain.c
+848 text58 CODE >677:D:\codepic\mach1lopcode.X\newmain.c
+848 text58 CODE >683:D:\codepic\mach1lopcode.X\newmain.c
+84E text58 CODE >684:D:\codepic\mach1lopcode.X\newmain.c
+851 text58 CODE >686:D:\codepic\mach1lopcode.X\newmain.c
+855 text58 CODE >687:D:\codepic\mach1lopcode.X\newmain.c
+857 text58 CODE >691:D:\codepic\mach1lopcode.X\newmain.c
+85B text58 CODE >692:D:\codepic\mach1lopcode.X\newmain.c
+85D text58 CODE >695:D:\codepic\mach1lopcode.X\newmain.c
+861 text58 CODE >698:D:\codepic\mach1lopcode.X\newmain.c
+869 text58 CODE >698:D:\codepic\mach1lopcode.X\newmain.c
+86B text58 CODE >700:D:\codepic\mach1lopcode.X\newmain.c
+879 text58 CODE >701:D:\codepic\mach1lopcode.X\newmain.c
+87E text58 CODE >703:D:\codepic\mach1lopcode.X\newmain.c
+882 text58 CODE >704:D:\codepic\mach1lopcode.X\newmain.c
+887 text58 CODE >706:D:\codepic\mach1lopcode.X\newmain.c
+887 text58 CODE >708:D:\codepic\mach1lopcode.X\newmain.c
+889 text58 CODE >709:D:\codepic\mach1lopcode.X\newmain.c
+88B text58 CODE >711:D:\codepic\mach1lopcode.X\newmain.c
+892 text58 CODE >712:D:\codepic\mach1lopcode.X\newmain.c
+898 text58 CODE >713:D:\codepic\mach1lopcode.X\newmain.c
+8A2 text58 CODE >698:D:\codepic\mach1lopcode.X\newmain.c
+8A6 text58 CODE >717:D:\codepic\mach1lopcode.X\newmain.c
+8AE text58 CODE >717:D:\codepic\mach1lopcode.X\newmain.c
+8B0 text58 CODE >719:D:\codepic\mach1lopcode.X\newmain.c
+8BE text58 CODE >720:D:\codepic\mach1lopcode.X\newmain.c
+8C8 text58 CODE >717:D:\codepic\mach1lopcode.X\newmain.c
+8CC text58 CODE >724:D:\codepic\mach1lopcode.X\newmain.c
+8CD text58 CODE >726:D:\codepic\mach1lopcode.X\newmain.c
+8D0 text58 CODE >728:D:\codepic\mach1lopcode.X\newmain.c
+8D4 text58 CODE >729:D:\codepic\mach1lopcode.X\newmain.c
+8D5 text58 CODE >730:D:\codepic\mach1lopcode.X\newmain.c
+8DD text58 CODE >733:D:\codepic\mach1lopcode.X\newmain.c
+8DD text58 CODE >735:D:\codepic\mach1lopcode.X\newmain.c
+8E5 text58 CODE >736:D:\codepic\mach1lopcode.X\newmain.c
+8ED text58 CODE >737:D:\codepic\mach1lopcode.X\newmain.c
+8F5 text58 CODE >738:D:\codepic\mach1lopcode.X\newmain.c
+8F6 text58 CODE >740:D:\codepic\mach1lopcode.X\newmain.c
+8FD text58 CODE >741:D:\codepic\mach1lopcode.X\newmain.c
+903 text58 CODE >742:D:\codepic\mach1lopcode.X\newmain.c
+90C text58 CODE >743:D:\codepic\mach1lopcode.X\newmain.c
+916 text58 CODE >744:D:\codepic\mach1lopcode.X\newmain.c
+925 text58 CODE >724:D:\codepic\mach1lopcode.X\newmain.c
+92A text58 CODE >724:D:\codepic\mach1lopcode.X\newmain.c
+92C text58 CODE >747:D:\codepic\mach1lopcode.X\newmain.c
+92F text58 CODE >546:D:\codepic\mach1lopcode.X\newmain.c
+92F text58 CODE >548:D:\codepic\mach1lopcode.X\newmain.c
+941 text58 CODE >549:D:\codepic\mach1lopcode.X\newmain.c
+949 text58 CODE >567:D:\codepic\mach1lopcode.X\newmain.c
+949 text58 CODE >571:D:\codepic\mach1lopcode.X\newmain.c
+94C text58 CODE >573:D:\codepic\mach1lopcode.X\newmain.c
+94E text58 CODE >573:D:\codepic\mach1lopcode.X\newmain.c
+950 text58 CODE >575:D:\codepic\mach1lopcode.X\newmain.c
+958 text58 CODE >576:D:\codepic\mach1lopcode.X\newmain.c
+963 text58 CODE >578:D:\codepic\mach1lopcode.X\newmain.c
+967 text58 CODE >578:D:\codepic\mach1lopcode.X\newmain.c
+969 text58 CODE >580:D:\codepic\mach1lopcode.X\newmain.c
+972 text58 CODE >581:D:\codepic\mach1lopcode.X\newmain.c
+97D text58 CODE >583:D:\codepic\mach1lopcode.X\newmain.c
+982 text58 CODE >583:D:\codepic\mach1lopcode.X\newmain.c
+984 text58 CODE >584:D:\codepic\mach1lopcode.X\newmain.c
+98F text58 CODE >583:D:\codepic\mach1lopcode.X\newmain.c
+993 text58 CODE >571:D:\codepic\mach1lopcode.X\newmain.c
+996 text58 CODE >571:D:\codepic\mach1lopcode.X\newmain.c
+80A text55 CODE >5:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+80A text55 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+80B text55 CODE >13:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+80D text55 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+810 text55 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+812 text55 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+814 text55 CODE >17:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+816 text55 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+819 text55 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+81B text55 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+81F text55 CODE >20:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+821 text55 CODE >21:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+823 text55 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+826 text55 CODE >23:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+827 text55 CODE >21:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+828 text55 CODE >26:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+82A text55 CODE >26:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+82E text55 CODE >26:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+830 text55 CODE >27:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+833 text55 CODE >27:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+836 text55 CODE >28:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+839 text55 CODE >29:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+83B text55 CODE >31:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+83E text55 CODE >32:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+841 text55 CODE >32:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+843 text55 CODE >33:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+847 text55 CODE >34:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awmod.c
+6E8 text52 CODE >505:D:\codepic\mach1lopcode.X\newmain.c
+6E8 text52 CODE >509:D:\codepic\mach1lopcode.X\newmain.c
+6E9 text52 CODE >510:D:\codepic\mach1lopcode.X\newmain.c
+6EA text52 CODE >511:D:\codepic\mach1lopcode.X\newmain.c
+6EB text52 CODE >513:D:\codepic\mach1lopcode.X\newmain.c
+6F9 text52 CODE >515:D:\codepic\mach1lopcode.X\newmain.c
+6FD text52 CODE >516:D:\codepic\mach1lopcode.X\newmain.c
+708 text52 CODE >517:D:\codepic\mach1lopcode.X\newmain.c
+70C text52 CODE >518:D:\codepic\mach1lopcode.X\newmain.c
+712 text52 CODE >519:D:\codepic\mach1lopcode.X\newmain.c
+716 text52 CODE >520:D:\codepic\mach1lopcode.X\newmain.c
+71C text52 CODE >521:D:\codepic\mach1lopcode.X\newmain.c
+720 text52 CODE >522:D:\codepic\mach1lopcode.X\newmain.c
+726 text52 CODE >524:D:\codepic\mach1lopcode.X\newmain.c
+72D text52 CODE >525:D:\codepic\mach1lopcode.X\newmain.c
+734 text52 CODE >526:D:\codepic\mach1lopcode.X\newmain.c
+73B text52 CODE >527:D:\codepic\mach1lopcode.X\newmain.c
+745 text52 CODE >528:D:\codepic\mach1lopcode.X\newmain.c
+74C text52 CODE >530:D:\codepic\mach1lopcode.X\newmain.c
+753 text52 CODE >531:D:\codepic\mach1lopcode.X\newmain.c
+756 text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+75A text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+75C text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+75E text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+762 text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+764 text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+766 text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+76B text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+773 text52 CODE >532:D:\codepic\mach1lopcode.X\newmain.c
+780 text52 CODE >531:D:\codepic\mach1lopcode.X\newmain.c
+785 text52 CODE >531:D:\codepic\mach1lopcode.X\newmain.c
+787 text52 CODE >534:D:\codepic\mach1lopcode.X\newmain.c
+788 text52 CODE >471:D:\codepic\mach1lopcode.X\newmain.c
+788 text52 CODE >473:D:\codepic\mach1lopcode.X\newmain.c
+792 text52 CODE >474:D:\codepic\mach1lopcode.X\newmain.c
+79B text52 CODE >475:D:\codepic\mach1lopcode.X\newmain.c
+7A4 text52 CODE >476:D:\codepic\mach1lopcode.X\newmain.c
+7AD text52 CODE >478:D:\codepic\mach1lopcode.X\newmain.c
+7AE text52 CODE >479:D:\codepic\mach1lopcode.X\newmain.c
+7B2 text52 CODE >480:D:\codepic\mach1lopcode.X\newmain.c
+7B5 text52 CODE >481:D:\codepic\mach1lopcode.X\newmain.c
+7B9 text52 CODE >482:D:\codepic\mach1lopcode.X\newmain.c
+7BA text52 CODE >494:D:\codepic\mach1lopcode.X\newmain.c
+7BA text52 CODE >498:D:\codepic\mach1lopcode.X\newmain.c
+7BB text52 CODE >500:D:\codepic\mach1lopcode.X\newmain.c
+7C1 text52 CODE >501:D:\codepic\mach1lopcode.X\newmain.c
+7C6 text52 CODE >498:D:\codepic\mach1lopcode.X\newmain.c
+7C9 text52 CODE >498:D:\codepic\mach1lopcode.X\newmain.c
+7CC text33 CODE >877:D:\codepic\mach1lopcode.X\newmain.c
+7CC text33 CODE >881:D:\codepic\mach1lopcode.X\newmain.c
+7D0 text33 CODE >881:D:\codepic\mach1lopcode.X\newmain.c
+7D2 text33 CODE >883:D:\codepic\mach1lopcode.X\newmain.c
+7D4 text33 CODE >883:D:\codepic\mach1lopcode.X\newmain.c
+7D6 text33 CODE >885:D:\codepic\mach1lopcode.X\newmain.c
+7DD text33 CODE >886:D:\codepic\mach1lopcode.X\newmain.c
+7DF text33 CODE >887:D:\codepic\mach1lopcode.X\newmain.c
+7E0 text33 CODE >888:D:\codepic\mach1lopcode.X\newmain.c
+7E1 text33 CODE >890:D:\codepic\mach1lopcode.X\newmain.c
+7E2 text33 CODE >888:D:\codepic\mach1lopcode.X\newmain.c
+7E4 text33 CODE >890:D:\codepic\mach1lopcode.X\newmain.c
+7EB text33 CODE >891:D:\codepic\mach1lopcode.X\newmain.c
+7EC text33 CODE >892:D:\codepic\mach1lopcode.X\newmain.c
+7ED text33 CODE >894:D:\codepic\mach1lopcode.X\newmain.c
+7F3 text33 CODE >881:D:\codepic\mach1lopcode.X\newmain.c
+2D text31 CODE >1838:D:\codepic\mach1lopcode.X\newmain.c
+2D text31 CODE >1842:D:\codepic\mach1lopcode.X\newmain.c
+31 text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+33 text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+36 text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+39 text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+3C text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+3F text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+42 text31 CODE >1844:D:\codepic\mach1lopcode.X\newmain.c
+45 text31 CODE >1848:D:\codepic\mach1lopcode.X\newmain.c
+51 text31 CODE >1849:D:\codepic\mach1lopcode.X\newmain.c
+66 text31 CODE >1854:D:\codepic\mach1lopcode.X\newmain.c
+69 text31 CODE >1856:D:\codepic\mach1lopcode.X\newmain.c
+6A text31 CODE >1855:D:\codepic\mach1lopcode.X\newmain.c
+6B text31 CODE >1856:D:\codepic\mach1lopcode.X\newmain.c
+71 text31 CODE >1857:D:\codepic\mach1lopcode.X\newmain.c
+7C text31 CODE >1858:D:\codepic\mach1lopcode.X\newmain.c
+7F text31 CODE >1859:D:\codepic\mach1lopcode.X\newmain.c
+81 text31 CODE >1860:D:\codepic\mach1lopcode.X\newmain.c
+85 text31 CODE >1862:D:\codepic\mach1lopcode.X\newmain.c
+88 text31 CODE >1863:D:\codepic\mach1lopcode.X\newmain.c
+9D text31 CODE >1865:D:\codepic\mach1lopcode.X\newmain.c
+9F text31 CODE >1869:D:\codepic\mach1lopcode.X\newmain.c
+AB text31 CODE >1870:D:\codepic\mach1lopcode.X\newmain.c
+B5 text31 CODE >1874:D:\codepic\mach1lopcode.X\newmain.c
+C1 text31 CODE >1876:D:\codepic\mach1lopcode.X\newmain.c
+C4 text31 CODE >1877:D:\codepic\mach1lopcode.X\newmain.c
+C7 text31 CODE >1879:D:\codepic\mach1lopcode.X\newmain.c
+CA text31 CODE >1880:D:\codepic\mach1lopcode.X\newmain.c
+CB text31 CODE >1882:D:\codepic\mach1lopcode.X\newmain.c
+D4 text31 CODE >1883:D:\codepic\mach1lopcode.X\newmain.c
+DB text31 CODE >1884:D:\codepic\mach1lopcode.X\newmain.c
+DE text31 CODE >1885:D:\codepic\mach1lopcode.X\newmain.c
+E0 text31 CODE >1886:D:\codepic\mach1lopcode.X\newmain.c
+E2 text31 CODE >1892:D:\codepic\mach1lopcode.X\newmain.c
+E3 text31 CODE >1710:D:\codepic\mach1lopcode.X\newmain.c
+E3 text31 CODE >1715:D:\codepic\mach1lopcode.X\newmain.c
+EB text31 CODE >1717:D:\codepic\mach1lopcode.X\newmain.c
+EE text31 CODE >1718:D:\codepic\mach1lopcode.X\newmain.c
+102 text31 CODE >1719:D:\codepic\mach1lopcode.X\newmain.c
+10C text31 CODE >1720:D:\codepic\mach1lopcode.X\newmain.c
+110 text31 CODE >1722:D:\codepic\mach1lopcode.X\newmain.c
+113 text31 CODE >1723:D:\codepic\mach1lopcode.X\newmain.c
+117 text31 CODE >1723:D:\codepic\mach1lopcode.X\newmain.c
+11C text31 CODE >1724:D:\codepic\mach1lopcode.X\newmain.c
+120 text31 CODE >1725:D:\codepic\mach1lopcode.X\newmain.c
+122 text31 CODE >1729:D:\codepic\mach1lopcode.X\newmain.c
+126 text31 CODE >1731:D:\codepic\mach1lopcode.X\newmain.c
+129 text31 CODE >1732:D:\codepic\mach1lopcode.X\newmain.c
+130 text31 CODE >1733:D:\codepic\mach1lopcode.X\newmain.c
+138 text31 CODE >1734:D:\codepic\mach1lopcode.X\newmain.c
+13B text31 CODE >1735:D:\codepic\mach1lopcode.X\newmain.c
+144 text31 CODE >1736:D:\codepic\mach1lopcode.X\newmain.c
+147 text31 CODE >1737:D:\codepic\mach1lopcode.X\newmain.c
+149 text31 CODE >1738:D:\codepic\mach1lopcode.X\newmain.c
+14B text31 CODE >1739:D:\codepic\mach1lopcode.X\newmain.c
+154 text31 CODE >1740:D:\codepic\mach1lopcode.X\newmain.c
+158 text31 CODE >1742:D:\codepic\mach1lopcode.X\newmain.c
+15B text31 CODE >1743:D:\codepic\mach1lopcode.X\newmain.c
+15F text31 CODE >1745:D:\codepic\mach1lopcode.X\newmain.c
+162 text31 CODE >1746:D:\codepic\mach1lopcode.X\newmain.c
+163 text31 CODE >1747:D:\codepic\mach1lopcode.X\newmain.c
+164 text31 CODE >1748:D:\codepic\mach1lopcode.X\newmain.c
+166 text31 CODE >1750:D:\codepic\mach1lopcode.X\newmain.c
+169 text31 CODE >1751:D:\codepic\mach1lopcode.X\newmain.c
+16A text31 CODE >1752:D:\codepic\mach1lopcode.X\newmain.c
+16B text31 CODE >1753:D:\codepic\mach1lopcode.X\newmain.c
+16B text31 CODE >1755:D:\codepic\mach1lopcode.X\newmain.c
+16E text31 CODE >1756:D:\codepic\mach1lopcode.X\newmain.c
+16F text31 CODE >1758:D:\codepic\mach1lopcode.X\newmain.c
+171 text31 CODE >1762:D:\codepic\mach1lopcode.X\newmain.c
+174 text31 CODE >1763:D:\codepic\mach1lopcode.X\newmain.c
+17C text31 CODE >1763:D:\codepic\mach1lopcode.X\newmain.c
+182 text31 CODE >1764:D:\codepic\mach1lopcode.X\newmain.c
+186 text31 CODE >1766:D:\codepic\mach1lopcode.X\newmain.c
+187 text31 CODE >1767:D:\codepic\mach1lopcode.X\newmain.c
+194 text31 CODE >1769:D:\codepic\mach1lopcode.X\newmain.c
+196 text31 CODE >1770:D:\codepic\mach1lopcode.X\newmain.c
+19A text31 CODE >1771:D:\codepic\mach1lopcode.X\newmain.c
+19E text31 CODE >1772:D:\codepic\mach1lopcode.X\newmain.c
+1A7 text31 CODE >1773:D:\codepic\mach1lopcode.X\newmain.c
+1A7 text31 CODE >1775:D:\codepic\mach1lopcode.X\newmain.c
+1AA text31 CODE >1776:D:\codepic\mach1lopcode.X\newmain.c
+1AC text31 CODE >1779:D:\codepic\mach1lopcode.X\newmain.c
+1B0 text31 CODE >1779:D:\codepic\mach1lopcode.X\newmain.c
+1BB text31 CODE >1780:D:\codepic\mach1lopcode.X\newmain.c
+1C8 text31 CODE >1781:D:\codepic\mach1lopcode.X\newmain.c
+1CC text31 CODE >1782:D:\codepic\mach1lopcode.X\newmain.c
+1CE text31 CODE >1782:D:\codepic\mach1lopcode.X\newmain.c
+1D2 text31 CODE >1782:D:\codepic\mach1lopcode.X\newmain.c
+1D8 text31 CODE >1783:D:\codepic\mach1lopcode.X\newmain.c
+1DA text31 CODE >1783:D:\codepic\mach1lopcode.X\newmain.c
+1DE text31 CODE >1783:D:\codepic\mach1lopcode.X\newmain.c
+1E4 text31 CODE >1784:D:\codepic\mach1lopcode.X\newmain.c
+1ED text31 CODE >1784:D:\codepic\mach1lopcode.X\newmain.c
+1F7 text31 CODE >1784:D:\codepic\mach1lopcode.X\newmain.c
+210 text31 CODE >1785:D:\codepic\mach1lopcode.X\newmain.c
+212 text31 CODE >777:D:\codepic\mach1lopcode.X\newmain.c
+212 text31 CODE >781:D:\codepic\mach1lopcode.X\newmain.c
+213 text31 CODE >782:D:\codepic\mach1lopcode.X\newmain.c
+219 text31 CODE >781:D:\codepic\mach1lopcode.X\newmain.c
+21C text31 CODE >781:D:\codepic\mach1lopcode.X\newmain.c
+21E text31 CODE >783:D:\codepic\mach1lopcode.X\newmain.c
+220 text31 CODE >784:D:\codepic\mach1lopcode.X\newmain.c
+221 text31 CODE >899:D:\codepic\mach1lopcode.X\newmain.c
+221 text31 CODE >902:D:\codepic\mach1lopcode.X\newmain.c
+225 text31 CODE >904:D:\codepic\mach1lopcode.X\newmain.c
+226 text31 CODE >906:D:\codepic\mach1lopcode.X\newmain.c
+23A text31 CODE >906:D:\codepic\mach1lopcode.X\newmain.c
+23C text31 CODE >908:D:\codepic\mach1lopcode.X\newmain.c
+23E text31 CODE >908:D:\codepic\mach1lopcode.X\newmain.c
+240 text31 CODE >909:D:\codepic\mach1lopcode.X\newmain.c
+24F text31 CODE >911:D:\codepic\mach1lopcode.X\newmain.c
+257 text31 CODE >912:D:\codepic\mach1lopcode.X\newmain.c
+269 text31 CODE >913:D:\codepic\mach1lopcode.X\newmain.c
+26C text31 CODE >904:D:\codepic\mach1lopcode.X\newmain.c
+26F text31 CODE >904:D:\codepic\mach1lopcode.X\newmain.c
+272 text31 CODE >596:D:\codepic\mach1lopcode.X\newmain.c
+272 text31 CODE >601:D:\codepic\mach1lopcode.X\newmain.c
+278 text31 CODE >604:D:\codepic\mach1lopcode.X\newmain.c
+280 text31 CODE >605:D:\codepic\mach1lopcode.X\newmain.c
+281 text31 CODE >607:D:\codepic\mach1lopcode.X\newmain.c
+28C text31 CODE >608:D:\codepic\mach1lopcode.X\newmain.c
+29A text31 CODE >605:D:\codepic\mach1lopcode.X\newmain.c
+29F text31 CODE >605:D:\codepic\mach1lopcode.X\newmain.c
+2A1 text31 CODE >610:D:\codepic\mach1lopcode.X\newmain.c
+2AF text31 CODE >611:D:\codepic\mach1lopcode.X\newmain.c
+2BA text31 CODE >614:D:\codepic\mach1lopcode.X\newmain.c
+2BC text31 CODE >615:D:\codepic\mach1lopcode.X\newmain.c
+2BE text31 CODE >617:D:\codepic\mach1lopcode.X\newmain.c
+2C0 text31 CODE >617:D:\codepic\mach1lopcode.X\newmain.c
+2C7 text31 CODE >617:D:\codepic\mach1lopcode.X\newmain.c
+2D7 text31 CODE >618:D:\codepic\mach1lopcode.X\newmain.c
+2D8 text31 CODE >618:D:\codepic\mach1lopcode.X\newmain.c
+2DA text31 CODE >620:D:\codepic\mach1lopcode.X\newmain.c
+2DC text31 CODE >621:D:\codepic\mach1lopcode.X\newmain.c
+2E3 text31 CODE >621:D:\codepic\mach1lopcode.X\newmain.c
+2E8 text31 CODE >624:D:\codepic\mach1lopcode.X\newmain.c
+2FE text31 CODE >625:D:\codepic\mach1lopcode.X\newmain.c
+301 text31 CODE >627:D:\codepic\mach1lopcode.X\newmain.c
+306 text31 CODE >627:D:\codepic\mach1lopcode.X\newmain.c
+312 text31 CODE >628:D:\codepic\mach1lopcode.X\newmain.c
+317 text31 CODE >628:D:\codepic\mach1lopcode.X\newmain.c
+324 text31 CODE >629:D:\codepic\mach1lopcode.X\newmain.c
+326 text31 CODE >629:D:\codepic\mach1lopcode.X\newmain.c
+32D text31 CODE >629:D:\codepic\mach1lopcode.X\newmain.c
+33D text31 CODE >632:D:\codepic\mach1lopcode.X\newmain.c
+342 text31 CODE >633:D:\codepic\mach1lopcode.X\newmain.c
+346 text31 CODE >633:D:\codepic\mach1lopcode.X\newmain.c
+352 text31 CODE >634:D:\codepic\mach1lopcode.X\newmain.c
+356 text31 CODE >634:D:\codepic\mach1lopcode.X\newmain.c
+36C text31 CODE >634:D:\codepic\mach1lopcode.X\newmain.c
+374 text31 CODE >635:D:\codepic\mach1lopcode.X\newmain.c
+382 text31 CODE >636:D:\codepic\mach1lopcode.X\newmain.c
+388 text31 CODE >638:D:\codepic\mach1lopcode.X\newmain.c
+38C text31 CODE >638:D:\codepic\mach1lopcode.X\newmain.c
+395 text31 CODE >638:D:\codepic\mach1lopcode.X\newmain.c
+397 text31 CODE >639:D:\codepic\mach1lopcode.X\newmain.c
+3AA text31 CODE >641:D:\codepic\mach1lopcode.X\newmain.c
+3B5 text31 CODE >642:D:\codepic\mach1lopcode.X\newmain.c
+3BE text31 CODE >642:D:\codepic\mach1lopcode.X\newmain.c
+3C0 text31 CODE >643:D:\codepic\mach1lopcode.X\newmain.c
+3CE text31 CODE >615:D:\codepic\mach1lopcode.X\newmain.c
+3D3 text31 CODE >615:D:\codepic\mach1lopcode.X\newmain.c
+3D5 text31 CODE >645:D:\codepic\mach1lopcode.X\newmain.c
+3DF text31 CODE >646:D:\codepic\mach1lopcode.X\newmain.c
+3ED text31 CODE >649:D:\codepic\mach1lopcode.X\newmain.c
+3F0 text31 CODE >650:D:\codepic\mach1lopcode.X\newmain.c
+3FF text31 CODE >651:D:\codepic\mach1lopcode.X\newmain.c
+402 text31 CODE >652:D:\codepic\mach1lopcode.X\newmain.c
+411 text31 CODE >653:D:\codepic\mach1lopcode.X\newmain.c
+414 text31 CODE >654:D:\codepic\mach1lopcode.X\newmain.c
+423 text31 CODE >655:D:\codepic\mach1lopcode.X\newmain.c
+426 text31 CODE >657:D:\codepic\mach1lopcode.X\newmain.c
+427 text31 CODE >659:D:\codepic\mach1lopcode.X\newmain.c
+42C text31 CODE >660:D:\codepic\mach1lopcode.X\newmain.c
+43B text31 CODE >661:D:\codepic\mach1lopcode.X\newmain.c
+440 text31 CODE >662:D:\codepic\mach1lopcode.X\newmain.c
+44E text31 CODE >657:D:\codepic\mach1lopcode.X\newmain.c
+453 text31 CODE >657:D:\codepic\mach1lopcode.X\newmain.c
+455 text31 CODE >664:D:\codepic\mach1lopcode.X\newmain.c
+463 text31 CODE >665:D:\codepic\mach1lopcode.X\newmain.c
+464 text31 CODE >484:D:\codepic\mach1lopcode.X\newmain.c
+464 text31 CODE >486:D:\codepic\mach1lopcode.X\newmain.c
+471 text31 CODE >487:D:\codepic\mach1lopcode.X\newmain.c
+472 text31 CODE >488:D:\codepic\mach1lopcode.X\newmain.c
+478 text31 CODE >489:D:\codepic\mach1lopcode.X\newmain.c
+481 text31 CODE >490:D:\codepic\mach1lopcode.X\newmain.c
+486 text31 CODE >491:D:\codepic\mach1lopcode.X\newmain.c
+487 text31 CODE >786:D:\codepic\mach1lopcode.X\newmain.c
+488 text31 CODE >788:D:\codepic\mach1lopcode.X\newmain.c
+492 text31 CODE >788:D:\codepic\mach1lopcode.X\newmain.c
+496 text31 CODE >788:D:\codepic\mach1lopcode.X\newmain.c
+498 text31 CODE >790:D:\codepic\mach1lopcode.X\newmain.c
+4A8 text31 CODE >791:D:\codepic\mach1lopcode.X\newmain.c
+4A9 text31 CODE >792:D:\codepic\mach1lopcode.X\newmain.c
+4AA text31 CODE >792:D:\codepic\mach1lopcode.X\newmain.c
+4AC text31 CODE >788:D:\codepic\mach1lopcode.X\newmain.c
+4AD text31 CODE >4:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4AD text31 CODE >9:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4B0 text31 CODE >10:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4B1 text31 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4B4 text31 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4B7 text31 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4B8 text31 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4BD text31 CODE >13:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4BF text31 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4C1 text31 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4C3 text31 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4C5 text31 CODE >16:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4C7 text31 CODE >17:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4C8 text31 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbmod.c
+4C9 text31 CODE >553:D:\codepic\mach1lopcode.X\newmain.c
+4C9 text31 CODE >555:D:\codepic\mach1lopcode.X\newmain.c
+4D7 text31 CODE >556:D:\codepic\mach1lopcode.X\newmain.c
+4E3 text31 CODE >556:D:\codepic\mach1lopcode.X\newmain.c
+4E5 text31 CODE >558:D:\codepic\mach1lopcode.X\newmain.c
+4F3 text31 CODE >559:D:\codepic\mach1lopcode.X\newmain.c
+4F6 text31 CODE >559:D:\codepic\mach1lopcode.X\newmain.c
+4F8 text31 CODE >556:D:\codepic\mach1lopcode.X\newmain.c
+4F9 text31 CODE >538:D:\codepic\mach1lopcode.X\newmain.c
+4F9 text31 CODE >540:D:\codepic\mach1lopcode.X\newmain.c
+4FE text31 CODE >541:D:\codepic\mach1lopcode.X\newmain.c
+508 text31 CODE >542:D:\codepic\mach1lopcode.X\newmain.c
+1003 text30 CODE >1910:D:\codepic\mach1lopcode.X\newmain.c
+1003 text30 CODE >1914:D:\codepic\mach1lopcode.X\newmain.c
+100B text30 CODE >1916:D:\codepic\mach1lopcode.X\newmain.c
+1016 text30 CODE >1916:D:\codepic\mach1lopcode.X\newmain.c
+1018 text30 CODE >1916:D:\codepic\mach1lopcode.X\newmain.c
+101A text30 CODE >1918:D:\codepic\mach1lopcode.X\newmain.c
+101B text30 CODE >1922:D:\codepic\mach1lopcode.X\newmain.c
+101E text30 CODE >1924:D:\codepic\mach1lopcode.X\newmain.c
+1021 text30 CODE >1931:D:\codepic\mach1lopcode.X\newmain.c
+1024 text30 CODE >1935:D:\codepic\mach1lopcode.X\newmain.c
+1027 text30 CODE >1936:D:\codepic\mach1lopcode.X\newmain.c
+102A text30 CODE >1937:D:\codepic\mach1lopcode.X\newmain.c
+102D text30 CODE >1938:D:\codepic\mach1lopcode.X\newmain.c
+102F text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+1031 text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+1034 text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+1037 text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+103A text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+103D text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+1040 text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+1043 text30 CODE >1929:D:\codepic\mach1lopcode.X\newmain.c
+1046 text30 CODE >1940:D:\codepic\mach1lopcode.X\newmain.c
+1047 text30 CODE >1895:D:\codepic\mach1lopcode.X\newmain.c
+1047 text30 CODE >1899:D:\codepic\mach1lopcode.X\newmain.c
+104B text30 CODE >1901:D:\codepic\mach1lopcode.X\newmain.c
+1057 text30 CODE >1903:D:\codepic\mach1lopcode.X\newmain.c
+105C text30 CODE >1904:D:\codepic\mach1lopcode.X\newmain.c
+1067 text30 CODE >1905:D:\codepic\mach1lopcode.X\newmain.c
+106B text30 CODE >1906:D:\codepic\mach1lopcode.X\newmain.c
+1074 text30 CODE >1907:D:\codepic\mach1lopcode.X\newmain.c
+1D06 text29 CODE >1458:D:\codepic\mach1lopcode.X\newmain.c
+1D06 text29 CODE >1460:D:\codepic\mach1lopcode.X\newmain.c
+1D07 text29 CODE >1461:D:\codepic\mach1lopcode.X\newmain.c
+1D09 text29 CODE >1462:D:\codepic\mach1lopcode.X\newmain.c
+1D0C text29 CODE >1463:D:\codepic\mach1lopcode.X\newmain.c
+1D0E text29 CODE >1464:D:\codepic\mach1lopcode.X\newmain.c
+1D0F text29 CODE >1465:D:\codepic\mach1lopcode.X\newmain.c
+1D11 text29 CODE >1466:D:\codepic\mach1lopcode.X\newmain.c
+1078 text22 CODE >1174:D:\codepic\mach1lopcode.X\newmain.c
+1078 text22 CODE >1180:D:\codepic\mach1lopcode.X\newmain.c
+107B text22 CODE >1181:D:\codepic\mach1lopcode.X\newmain.c
+107D text22 CODE >1182:D:\codepic\mach1lopcode.X\newmain.c
+107F text22 CODE >1183:D:\codepic\mach1lopcode.X\newmain.c
+1081 text22 CODE >1184:D:\codepic\mach1lopcode.X\newmain.c
+1083 text22 CODE >1185:D:\codepic\mach1lopcode.X\newmain.c
+1085 text22 CODE >1186:D:\codepic\mach1lopcode.X\newmain.c
+1087 text22 CODE >1187:D:\codepic\mach1lopcode.X\newmain.c
+1089 text22 CODE >1188:D:\codepic\mach1lopcode.X\newmain.c
+109B text22 CODE >1188:D:\codepic\mach1lopcode.X\newmain.c
+109D text22 CODE >1190:D:\codepic\mach1lopcode.X\newmain.c
+10A2 text22 CODE >1192:D:\codepic\mach1lopcode.X\newmain.c
+10A5 text22 CODE >1195:D:\codepic\mach1lopcode.X\newmain.c
+10A8 text22 CODE >1197:D:\codepic\mach1lopcode.X\newmain.c
+10AC text22 CODE >1198:D:\codepic\mach1lopcode.X\newmain.c
+10AE text22 CODE >1198:D:\codepic\mach1lopcode.X\newmain.c
+10B0 text22 CODE >1199:D:\codepic\mach1lopcode.X\newmain.c
+10B2 text22 CODE >1201:D:\codepic\mach1lopcode.X\newmain.c
+10BF text22 CODE >1201:D:\codepic\mach1lopcode.X\newmain.c
+10C1 text22 CODE >1202:D:\codepic\mach1lopcode.X\newmain.c
+10C8 text22 CODE >1202:D:\codepic\mach1lopcode.X\newmain.c
+10CD text22 CODE >1202:D:\codepic\mach1lopcode.X\newmain.c
+10DE text22 CODE >1204:D:\codepic\mach1lopcode.X\newmain.c
+10E0 text22 CODE >1204:D:\codepic\mach1lopcode.X\newmain.c
+10E5 text22 CODE >1204:D:\codepic\mach1lopcode.X\newmain.c
+10E7 text22 CODE >1204:D:\codepic\mach1lopcode.X\newmain.c
+10E9 text22 CODE >1206:D:\codepic\mach1lopcode.X\newmain.c
+10EB text22 CODE >1207:D:\codepic\mach1lopcode.X\newmain.c
+10ED text22 CODE >1208:D:\codepic\mach1lopcode.X\newmain.c
+10EF text22 CODE >1209:D:\codepic\mach1lopcode.X\newmain.c
+10F2 text22 CODE >1212:D:\codepic\mach1lopcode.X\newmain.c
+10F4 text22 CODE >1214:D:\codepic\mach1lopcode.X\newmain.c
+10F5 text22 CODE >1215:D:\codepic\mach1lopcode.X\newmain.c
+10F6 text22 CODE >1214:D:\codepic\mach1lopcode.X\newmain.c
+10F7 text22 CODE >1215:D:\codepic\mach1lopcode.X\newmain.c
+10F8 text22 CODE >1215:D:\codepic\mach1lopcode.X\newmain.c
+10FA text22 CODE >1217:D:\codepic\mach1lopcode.X\newmain.c
+10FB text22 CODE >1218:D:\codepic\mach1lopcode.X\newmain.c
+10FE text22 CODE >1223:D:\codepic\mach1lopcode.X\newmain.c
+1100 text22 CODE >1226:D:\codepic\mach1lopcode.X\newmain.c
+1106 text22 CODE >1226:D:\codepic\mach1lopcode.X\newmain.c
+110A text22 CODE >1226:D:\codepic\mach1lopcode.X\newmain.c
+110E text22 CODE >1226:D:\codepic\mach1lopcode.X\newmain.c
+1112 text22 CODE >1226:D:\codepic\mach1lopcode.X\newmain.c
+1116 text22 CODE >1226:D:\codepic\mach1lopcode.X\newmain.c
+1118 text22 CODE >1229:D:\codepic\mach1lopcode.X\newmain.c
+111B text22 CODE >1234:D:\codepic\mach1lopcode.X\newmain.c
+111E text22 CODE >1236:D:\codepic\mach1lopcode.X\newmain.c
+1126 text22 CODE >1236:D:\codepic\mach1lopcode.X\newmain.c
+1128 text22 CODE >1236:D:\codepic\mach1lopcode.X\newmain.c
+112A text22 CODE >1237:D:\codepic\mach1lopcode.X\newmain.c
+112D text22 CODE >1239:D:\codepic\mach1lopcode.X\newmain.c
+112F text22 CODE >1244:D:\codepic\mach1lopcode.X\newmain.c
+1D62 text20 CODE >990:D:\codepic\mach1lopcode.X\newmain.c
+1D62 text20 CODE >994:D:\codepic\mach1lopcode.X\newmain.c
+1D66 text20 CODE >995:D:\codepic\mach1lopcode.X\newmain.c
+1D67 text20 CODE >997:D:\codepic\mach1lopcode.X\newmain.c
+1D6E text20 CODE >998:D:\codepic\mach1lopcode.X\newmain.c
+1D72 text20 CODE >999:D:\codepic\mach1lopcode.X\newmain.c
+1D78 text20 CODE >1000:D:\codepic\mach1lopcode.X\newmain.c
+1D7C text20 CODE >1001:D:\codepic\mach1lopcode.X\newmain.c
+1D85 text20 CODE >1002:D:\codepic\mach1lopcode.X\newmain.c
+1D89 text20 CODE >995:D:\codepic\mach1lopcode.X\newmain.c
+1D8A text20 CODE >1003:D:\codepic\mach1lopcode.X\newmain.c
+1D8C text20 CODE >995:D:\codepic\mach1lopcode.X\newmain.c
+1D8E text20 CODE >995:D:\codepic\mach1lopcode.X\newmain.c
+113E text16 CODE >1126:D:\codepic\mach1lopcode.X\newmain.c
+113E text16 CODE >1130:D:\codepic\mach1lopcode.X\newmain.c
+1142 text16 CODE >1131:D:\codepic\mach1lopcode.X\newmain.c
+1144 text16 CODE >1132:D:\codepic\mach1lopcode.X\newmain.c
+1146 text16 CODE >1134:D:\codepic\mach1lopcode.X\newmain.c
+1147 text16 CODE >1135:D:\codepic\mach1lopcode.X\newmain.c
+1149 text16 CODE >1137:D:\codepic\mach1lopcode.X\newmain.c
+114C text16 CODE >1138:D:\codepic\mach1lopcode.X\newmain.c
+1156 text16 CODE >1140:D:\codepic\mach1lopcode.X\newmain.c
+1159 text16 CODE >1142:D:\codepic\mach1lopcode.X\newmain.c
+115B text16 CODE >1143:D:\codepic\mach1lopcode.X\newmain.c
+1160 text16 CODE >1144:D:\codepic\mach1lopcode.X\newmain.c
+1163 text16 CODE >1146:D:\codepic\mach1lopcode.X\newmain.c
+1165 text16 CODE >1147:D:\codepic\mach1lopcode.X\newmain.c
+1166 text16 CODE >1140:D:\codepic\mach1lopcode.X\newmain.c
+1169 text16 CODE >1140:D:\codepic\mach1lopcode.X\newmain.c
+116B text16 CODE >1135:D:\codepic\mach1lopcode.X\newmain.c
+116F text16 CODE >1135:D:\codepic\mach1lopcode.X\newmain.c
+1173 text16 CODE >1152:D:\codepic\mach1lopcode.X\newmain.c
+1176 text16 CODE >1154:D:\codepic\mach1lopcode.X\newmain.c
+1177 text16 CODE >1156:D:\codepic\mach1lopcode.X\newmain.c
+117B text16 CODE >1157:D:\codepic\mach1lopcode.X\newmain.c
+117F text16 CODE >1157:D:\codepic\mach1lopcode.X\newmain.c
+1181 text16 CODE >1159:D:\codepic\mach1lopcode.X\newmain.c
+1183 text16 CODE >1160:D:\codepic\mach1lopcode.X\newmain.c
+1184 text16 CODE >1154:D:\codepic\mach1lopcode.X\newmain.c
+1187 text16 CODE >1154:D:\codepic\mach1lopcode.X\newmain.c
+1189 text16 CODE >1163:D:\codepic\mach1lopcode.X\newmain.c
+118C text16 CODE >1164:D:\codepic\mach1lopcode.X\newmain.c
+118E text16 CODE >1165:D:\codepic\mach1lopcode.X\newmain.c
+1191 text16 CODE >1102:D:\codepic\mach1lopcode.X\newmain.c
+1191 text16 CODE >1104:D:\codepic\mach1lopcode.X\newmain.c
+11A1 text16 CODE >1105:D:\codepic\mach1lopcode.X\newmain.c
+11B1 text16 CODE >1106:D:\codepic\mach1lopcode.X\newmain.c
+11C0 text16 CODE >1107:D:\codepic\mach1lopcode.X\newmain.c
+11C1 text16 CODE >1110:D:\codepic\mach1lopcode.X\newmain.c
+11C1 text16 CODE >1114:D:\codepic\mach1lopcode.X\newmain.c
+11C9 text16 CODE >1115:D:\codepic\mach1lopcode.X\newmain.c
+11D3 text16 CODE >1116:D:\codepic\mach1lopcode.X\newmain.c
+11D8 text16 CODE >1117:D:\codepic\mach1lopcode.X\newmain.c
+11E0 text16 CODE >1118:D:\codepic\mach1lopcode.X\newmain.c
+11E7 text16 CODE >1119:D:\codepic\mach1lopcode.X\newmain.c
+11F3 text16 CODE >1120:D:\codepic\mach1lopcode.X\newmain.c
+11F4 text16 CODE >1035:D:\codepic\mach1lopcode.X\newmain.c
+11F4 text16 CODE >1039:D:\codepic\mach1lopcode.X\newmain.c
+11FA text16 CODE >1040:D:\codepic\mach1lopcode.X\newmain.c
+1200 text16 CODE >1041:D:\codepic\mach1lopcode.X\newmain.c
+1203 text16 CODE >1042:D:\codepic\mach1lopcode.X\newmain.c
+1204 text16 CODE >1043:D:\codepic\mach1lopcode.X\newmain.c
+520 text12 CODE >2513:D:\codepic\mach1lopcode.X\newmain.c
+520 text12 CODE >2515:D:\codepic\mach1lopcode.X\newmain.c
+527 text12 CODE >2515:D:\codepic\mach1lopcode.X\newmain.c
+52B text12 CODE >2515:D:\codepic\mach1lopcode.X\newmain.c
+52D text12 CODE >2517:D:\codepic\mach1lopcode.X\newmain.c
+531 text12 CODE >2519:D:\codepic\mach1lopcode.X\newmain.c
+533 text12 CODE >2520:D:\codepic\mach1lopcode.X\newmain.c
+535 text12 CODE >2521:D:\codepic\mach1lopcode.X\newmain.c
+537 text12 CODE >2522:D:\codepic\mach1lopcode.X\newmain.c
+53B text12 CODE >2525:D:\codepic\mach1lopcode.X\newmain.c
+540 text12 CODE >2525:D:\codepic\mach1lopcode.X\newmain.c
+545 text12 CODE >2525:D:\codepic\mach1lopcode.X\newmain.c
+549 text12 CODE >2525:D:\codepic\mach1lopcode.X\newmain.c
+54B text12 CODE >2527:D:\codepic\mach1lopcode.X\newmain.c
+54D text12 CODE >2529:D:\codepic\mach1lopcode.X\newmain.c
+54E text12 CODE >2582:D:\codepic\mach1lopcode.X\newmain.c
+54E text12 CODE >2585:D:\codepic\mach1lopcode.X\newmain.c
+551 text12 CODE >2588:D:\codepic\mach1lopcode.X\newmain.c
+552 text12 CODE >2587:D:\codepic\mach1lopcode.X\newmain.c
+553 text12 CODE >2588:D:\codepic\mach1lopcode.X\newmain.c
+556 text12 CODE >2589:D:\codepic\mach1lopcode.X\newmain.c
+559 text12 CODE >2592:D:\codepic\mach1lopcode.X\newmain.c
+55D text12 CODE >2594:D:\codepic\mach1lopcode.X\newmain.c
+561 text12 CODE >2595:D:\codepic\mach1lopcode.X\newmain.c
+564 text12 CODE >2595:D:\codepic\mach1lopcode.X\newmain.c
+567 text12 CODE >2597:D:\codepic\mach1lopcode.X\newmain.c
+56B text12 CODE >2600:D:\codepic\mach1lopcode.X\newmain.c
+56C text12 CODE >2599:D:\codepic\mach1lopcode.X\newmain.c
+56D text12 CODE >2600:D:\codepic\mach1lopcode.X\newmain.c
+573 text12 CODE >2601:D:\codepic\mach1lopcode.X\newmain.c
+575 text12 CODE >2602:D:\codepic\mach1lopcode.X\newmain.c
+577 text12 CODE >2604:D:\codepic\mach1lopcode.X\newmain.c
+57A text12 CODE >2604:D:\codepic\mach1lopcode.X\newmain.c
+57C text12 CODE >2604:D:\codepic\mach1lopcode.X\newmain.c
+57E text12 CODE >2606:D:\codepic\mach1lopcode.X\newmain.c
+581 text12 CODE >2607:D:\codepic\mach1lopcode.X\newmain.c
+583 text12 CODE >2610:D:\codepic\mach1lopcode.X\newmain.c
+584 text12 CODE >2485:D:\codepic\mach1lopcode.X\newmain.c
+584 text12 CODE >2487:D:\codepic\mach1lopcode.X\newmain.c
+588 text12 CODE >2490:D:\codepic\mach1lopcode.X\newmain.c
+58B text12 CODE >2492:D:\codepic\mach1lopcode.X\newmain.c
+58E text12 CODE >2493:D:\codepic\mach1lopcode.X\newmain.c
+590 text12 CODE >2495:D:\codepic\mach1lopcode.X\newmain.c
+590 text12 CODE >2497:D:\codepic\mach1lopcode.X\newmain.c
+593 text12 CODE >2498:D:\codepic\mach1lopcode.X\newmain.c
+595 text12 CODE >2498:D:\codepic\mach1lopcode.X\newmain.c
+597 text12 CODE >2499:D:\codepic\mach1lopcode.X\newmain.c
+599 text12 CODE >2500:D:\codepic\mach1lopcode.X\newmain.c
+59D text12 CODE >2503:D:\codepic\mach1lopcode.X\newmain.c
+59E text12 CODE >2405:D:\codepic\mach1lopcode.X\newmain.c
+59E text12 CODE >2407:D:\codepic\mach1lopcode.X\newmain.c
+5A0 text12 CODE >2410:D:\codepic\mach1lopcode.X\newmain.c
+5A2 text12 CODE >2412:D:\codepic\mach1lopcode.X\newmain.c
+5AE text12 CODE >2413:D:\codepic\mach1lopcode.X\newmain.c
+5AF text12 CODE >2414:D:\codepic\mach1lopcode.X\newmain.c
+5B1 text12 CODE >2415:D:\codepic\mach1lopcode.X\newmain.c
+5B2 text12 CODE >2418:D:\codepic\mach1lopcode.X\newmain.c
+5B4 text12 CODE >2420:D:\codepic\mach1lopcode.X\newmain.c
+5B8 text12 CODE >2420:D:\codepic\mach1lopcode.X\newmain.c
+5BA text12 CODE >2422:D:\codepic\mach1lopcode.X\newmain.c
+5BD text12 CODE >2424:D:\codepic\mach1lopcode.X\newmain.c
+5BF text12 CODE >2425:D:\codepic\mach1lopcode.X\newmain.c
+5C2 text12 CODE >2426:D:\codepic\mach1lopcode.X\newmain.c
+5C4 text12 CODE >2429:D:\codepic\mach1lopcode.X\newmain.c
+5CA text12 CODE >2429:D:\codepic\mach1lopcode.X\newmain.c
+5CF text12 CODE >2429:D:\codepic\mach1lopcode.X\newmain.c
+5D3 text12 CODE >2429:D:\codepic\mach1lopcode.X\newmain.c
+5D5 text12 CODE >2431:D:\codepic\mach1lopcode.X\newmain.c
+5DA text12 CODE >2433:D:\codepic\mach1lopcode.X\newmain.c
+5DB text12 CODE >2434:D:\codepic\mach1lopcode.X\newmain.c
+5DE text12 CODE >2435:D:\codepic\mach1lopcode.X\newmain.c
+5E2 text12 CODE >2439:D:\codepic\mach1lopcode.X\newmain.c
+5E6 text12 CODE >2440:D:\codepic\mach1lopcode.X\newmain.c
+5E7 text12 CODE >2439:D:\codepic\mach1lopcode.X\newmain.c
+5E8 text12 CODE >2440:D:\codepic\mach1lopcode.X\newmain.c
+5E9 text12 CODE >2442:D:\codepic\mach1lopcode.X\newmain.c
+5EE text12 CODE >2443:D:\codepic\mach1lopcode.X\newmain.c
+5F1 text12 CODE >2444:D:\codepic\mach1lopcode.X\newmain.c
+5F5 text12 CODE >2447:D:\codepic\mach1lopcode.X\newmain.c
+615 text12 CODE >2447:D:\codepic\mach1lopcode.X\newmain.c
+61B text12 CODE >2447:D:\codepic\mach1lopcode.X\newmain.c
+61D text12 CODE >2448:D:\codepic\mach1lopcode.X\newmain.c
+622 text12 CODE >2448:D:\codepic\mach1lopcode.X\newmain.c
+626 text12 CODE >2448:D:\codepic\mach1lopcode.X\newmain.c
+62D text12 CODE >2449:D:\codepic\mach1lopcode.X\newmain.c
+634 text12 CODE >2449:D:\codepic\mach1lopcode.X\newmain.c
+638 text12 CODE >2449:D:\codepic\mach1lopcode.X\newmain.c
+63F text12 CODE >2450:D:\codepic\mach1lopcode.X\newmain.c
+643 text12 CODE >2452:D:\codepic\mach1lopcode.X\newmain.c
+646 text12 CODE >2453:D:\codepic\mach1lopcode.X\newmain.c
+649 text12 CODE >2458:D:\codepic\mach1lopcode.X\newmain.c
+64D text12 CODE >2459:D:\codepic\mach1lopcode.X\newmain.c
+650 text12 CODE >2460:D:\codepic\mach1lopcode.X\newmain.c
+655 text12 CODE >2460:D:\codepic\mach1lopcode.X\newmain.c
+657 text12 CODE >2461:D:\codepic\mach1lopcode.X\newmain.c
+65A text12 CODE >2463:D:\codepic\mach1lopcode.X\newmain.c
+65D text12 CODE >2465:D:\codepic\mach1lopcode.X\newmain.c
+662 text12 CODE >2466:D:\codepic\mach1lopcode.X\newmain.c
+666 text12 CODE >2469:D:\codepic\mach1lopcode.X\newmain.c
+667 text12 CODE >2468:D:\codepic\mach1lopcode.X\newmain.c
+668 text12 CODE >2469:D:\codepic\mach1lopcode.X\newmain.c
+66A text12 CODE >2472:D:\codepic\mach1lopcode.X\newmain.c
+66E text12 CODE >2472:D:\codepic\mach1lopcode.X\newmain.c
+670 text12 CODE >2474:D:\codepic\mach1lopcode.X\newmain.c
+674 text12 CODE >2475:D:\codepic\mach1lopcode.X\newmain.c
+677 text12 CODE >356:D:\codepic\mach1lopcode.X\newmain.c
+677 text12 CODE >358:D:\codepic\mach1lopcode.X\newmain.c
+67A text12 CODE >359:D:\codepic\mach1lopcode.X\newmain.c
+67C text12 CODE >360:D:\codepic\mach1lopcode.X\newmain.c
+67F text12 CODE >361:D:\codepic\mach1lopcode.X\newmain.c
+680 text12 CODE >1492:D:\codepic\mach1lopcode.X\newmain.c
+680 text12 CODE >1494:D:\codepic\mach1lopcode.X\newmain.c
+683 text12 CODE >1495:D:\codepic\mach1lopcode.X\newmain.c
+684 text12 CODE >1496:D:\codepic\mach1lopcode.X\newmain.c
+686 text12 CODE >1496:D:\codepic\mach1lopcode.X\newmain.c
+688 text12 CODE >1497:D:\codepic\mach1lopcode.X\newmain.c
+68A text12 CODE >1497:D:\codepic\mach1lopcode.X\newmain.c
+692 text12 CODE >1499:D:\codepic\mach1lopcode.X\newmain.c
+699 text12 CODE >1500:D:\codepic\mach1lopcode.X\newmain.c
+69C text12 CODE >1501:D:\codepic\mach1lopcode.X\newmain.c
+69E text12 CODE >1502:D:\codepic\mach1lopcode.X\newmain.c
+69F text12 CODE >1503:D:\codepic\mach1lopcode.X\newmain.c
+6A0 text12 CODE >4:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6A0 text12 CODE >9:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6A2 text12 CODE >10:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6A5 text12 CODE >11:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6A7 text12 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6A9 text12 CODE >13:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6AB text12 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6AC text12 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6AD text12 CODE >17:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6AF text12 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6B1 text12 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6B3 text12 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6B5 text12 CODE >20:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6B6 text12 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6B8 text12 CODE >23:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6BA text12 CODE >25:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6BB text12 CODE >26:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lbdiv.c
+6BC text12 CODE >1468:D:\codepic\mach1lopcode.X\newmain.c
+6BC text12 CODE >1472:D:\codepic\mach1lopcode.X\newmain.c
+6C0 text12 CODE >1474:D:\codepic\mach1lopcode.X\newmain.c
+6C1 text12 CODE >1475:D:\codepic\mach1lopcode.X\newmain.c
+6C3 text12 CODE >1479:D:\codepic\mach1lopcode.X\newmain.c
+6C5 text12 CODE >1479:D:\codepic\mach1lopcode.X\newmain.c
+6C7 text12 CODE >1480:D:\codepic\mach1lopcode.X\newmain.c
+6C9 text12 CODE >1482:D:\codepic\mach1lopcode.X\newmain.c
+6D7 text12 CODE >1484:D:\codepic\mach1lopcode.X\newmain.c
+6E3 text12 CODE >1485:D:\codepic\mach1lopcode.X\newmain.c
+6E7 text12 CODE >1486:D:\codepic\mach1lopcode.X\newmain.c
+B2A text8 CODE >1094:D:\codepic\mach1lopcode.X\newmain.c
+B2A text8 CODE >1096:D:\codepic\mach1lopcode.X\newmain.c
+B30 text8 CODE >1097:D:\codepic\mach1lopcode.X\newmain.c
+B3B text8 CODE >1098:D:\codepic\mach1lopcode.X\newmain.c
+B46 text8 CODE >1099:D:\codepic\mach1lopcode.X\newmain.c
+B4F text8 CODE >2087:D:\codepic\mach1lopcode.X\newmain.c
+B4F text8 CODE >2091:D:\codepic\mach1lopcode.X\newmain.c
+B53 text8 CODE >2093:D:\codepic\mach1lopcode.X\newmain.c
+B56 text8 CODE >2093:D:\codepic\mach1lopcode.X\newmain.c
+B58 text8 CODE >2093:D:\codepic\mach1lopcode.X\newmain.c
+B5E text8 CODE >2095:D:\codepic\mach1lopcode.X\newmain.c
+B62 text8 CODE >2097:D:\codepic\mach1lopcode.X\newmain.c
+B63 text8 CODE >2098:D:\codepic\mach1lopcode.X\newmain.c
+B65 text8 CODE >2099:D:\codepic\mach1lopcode.X\newmain.c
+B66 text8 CODE >2102:D:\codepic\mach1lopcode.X\newmain.c
+B6B text8 CODE >2102:D:\codepic\mach1lopcode.X\newmain.c
+B6F text8 CODE >2102:D:\codepic\mach1lopcode.X\newmain.c
+B70 text8 CODE >2105:D:\codepic\mach1lopcode.X\newmain.c
+B71 text8 CODE >2107:D:\codepic\mach1lopcode.X\newmain.c
+B75 text8 CODE >2108:D:\codepic\mach1lopcode.X\newmain.c
+B78 text8 CODE >2111:D:\codepic\mach1lopcode.X\newmain.c
+B7C text8 CODE >2113:D:\codepic\mach1lopcode.X\newmain.c
+B7F text8 CODE >2113:D:\codepic\mach1lopcode.X\newmain.c
+B81 text8 CODE >2113:D:\codepic\mach1lopcode.X\newmain.c
+B87 text8 CODE >2114:D:\codepic\mach1lopcode.X\newmain.c
+BA1 text8 CODE >2119:D:\codepic\mach1lopcode.X\newmain.c
+BA2 text8 CODE >2121:D:\codepic\mach1lopcode.X\newmain.c
+BAB text8 CODE >2122:D:\codepic\mach1lopcode.X\newmain.c
+BAD text8 CODE >2122:D:\codepic\mach1lopcode.X\newmain.c
+BAF text8 CODE >2123:D:\codepic\mach1lopcode.X\newmain.c
+BB1 text8 CODE >2124:D:\codepic\mach1lopcode.X\newmain.c
+BB7 text8 CODE >2115:D:\codepic\mach1lopcode.X\newmain.c
+BBA text8 CODE >2117:D:\codepic\mach1lopcode.X\newmain.c
+BBC text8 CODE >2118:D:\codepic\mach1lopcode.X\newmain.c
+BBD text8 CODE >2119:D:\codepic\mach1lopcode.X\newmain.c
+BC1 text8 CODE >2131:D:\codepic\mach1lopcode.X\newmain.c
+BCC text8 CODE >2131:D:\codepic\mach1lopcode.X\newmain.c
+BD1 text8 CODE >2131:D:\codepic\mach1lopcode.X\newmain.c
+BDB text8 CODE >2132:D:\codepic\mach1lopcode.X\newmain.c
+BE6 text8 CODE >2132:D:\codepic\mach1lopcode.X\newmain.c
+BEB text8 CODE >2132:D:\codepic\mach1lopcode.X\newmain.c
+BF5 text8 CODE >2133:D:\codepic\mach1lopcode.X\newmain.c
+BFB text8 CODE >2135:D:\codepic\mach1lopcode.X\newmain.c
+BFD text8 CODE >2136:D:\codepic\mach1lopcode.X\newmain.c
+C00 text8 CODE >1085:D:\codepic\mach1lopcode.X\newmain.c
+C00 text8 CODE >1087:D:\codepic\mach1lopcode.X\newmain.c
+C06 text8 CODE >1088:D:\codepic\mach1lopcode.X\newmain.c
+C11 text8 CODE >1089:D:\codepic\mach1lopcode.X\newmain.c
+C1C text8 CODE >1090:D:\codepic\mach1lopcode.X\newmain.c
+C21 text8 CODE >1027:D:\codepic\mach1lopcode.X\newmain.c
+C21 text8 CODE >1029:D:\codepic\mach1lopcode.X\newmain.c
+C23 text8 CODE >1030:D:\codepic\mach1lopcode.X\newmain.c
+C2B text8 CODE >1031:D:\codepic\mach1lopcode.X\newmain.c
+C2E text8 CODE >1050:D:\codepic\mach1lopcode.X\newmain.c
+C2E text8 CODE >1052:D:\codepic\mach1lopcode.X\newmain.c
+C42 text8 CODE >1053:D:\codepic\mach1lopcode.X\newmain.c
+C43 text8 CODE >960:D:\codepic\mach1lopcode.X\newmain.c
+C43 text8 CODE >964:D:\codepic\mach1lopcode.X\newmain.c
+C48 text8 CODE >965:D:\codepic\mach1lopcode.X\newmain.c
+C4E text8 CODE >966:D:\codepic\mach1lopcode.X\newmain.c
+C55 text8 CODE >967:D:\codepic\mach1lopcode.X\newmain.c
+C5A text8 CODE >969:D:\codepic\mach1lopcode.X\newmain.c
+C5B text8 CODE >971:D:\codepic\mach1lopcode.X\newmain.c
+C64 text8 CODE >972:D:\codepic\mach1lopcode.X\newmain.c
+C68 text8 CODE >973:D:\codepic\mach1lopcode.X\newmain.c
+C70 text8 CODE >974:D:\codepic\mach1lopcode.X\newmain.c
+C74 text8 CODE >975:D:\codepic\mach1lopcode.X\newmain.c
+C7B text8 CODE >976:D:\codepic\mach1lopcode.X\newmain.c
+C7F text8 CODE >969:D:\codepic\mach1lopcode.X\newmain.c
+C80 text8 CODE >977:D:\codepic\mach1lopcode.X\newmain.c
+C82 text8 CODE >969:D:\codepic\mach1lopcode.X\newmain.c
+C84 text8 CODE >969:D:\codepic\mach1lopcode.X\newmain.c
+C87 text8 CODE >952:D:\codepic\mach1lopcode.X\newmain.c
+C87 text8 CODE >954:D:\codepic\mach1lopcode.X\newmain.c
+C8B text8 CODE >955:D:\codepic\mach1lopcode.X\newmain.c
+C8F text8 CODE >957:D:\codepic\mach1lopcode.X\newmain.c
+C92 text8 CODE >958:D:\codepic\mach1lopcode.X\newmain.c
+C93 text8 CODE >1605:D:\codepic\mach1lopcode.X\newmain.c
+C93 text8 CODE >1610:D:\codepic\mach1lopcode.X\newmain.c
+C98 text8 CODE >1611:D:\codepic\mach1lopcode.X\newmain.c
+C9C text8 CODE >1612:D:\codepic\mach1lopcode.X\newmain.c
+C9E text8 CODE >1613:D:\codepic\mach1lopcode.X\newmain.c
+CA4 text8 CODE >1616:D:\codepic\mach1lopcode.X\newmain.c
+CA9 text8 CODE >1617:D:\codepic\mach1lopcode.X\newmain.c
+CAD text8 CODE >1619:D:\codepic\mach1lopcode.X\newmain.c
+CAF text8 CODE >1619:D:\codepic\mach1lopcode.X\newmain.c
+CBA text8 CODE >1620:D:\codepic\mach1lopcode.X\newmain.c
+CBF text8 CODE >1622:D:\codepic\mach1lopcode.X\newmain.c
+CBF text8 CODE >1623:D:\codepic\mach1lopcode.X\newmain.c
+CC2 text8 CODE >1625:D:\codepic\mach1lopcode.X\newmain.c
+CCC text8 CODE >1626:D:\codepic\mach1lopcode.X\newmain.c
+CCF text8 CODE >1627:D:\codepic\mach1lopcode.X\newmain.c
+CD3 text8 CODE >1628:D:\codepic\mach1lopcode.X\newmain.c
+CD5 text8 CODE >1630:D:\codepic\mach1lopcode.X\newmain.c
+CDF text8 CODE >1632:D:\codepic\mach1lopcode.X\newmain.c
+CE3 text8 CODE >1633:D:\codepic\mach1lopcode.X\newmain.c
+CEE text8 CODE >1636:D:\codepic\mach1lopcode.X\newmain.c
+CF2 text8 CODE >1636:D:\codepic\mach1lopcode.X\newmain.c
+CF5 text8 CODE >1637:D:\codepic\mach1lopcode.X\newmain.c
+CF9 text8 CODE >1639:D:\codepic\mach1lopcode.X\newmain.c
+CFB text8 CODE >1641:D:\codepic\mach1lopcode.X\newmain.c
+CFE text8 CODE >1643:D:\codepic\mach1lopcode.X\newmain.c
+D01 text8 CODE >1643:D:\codepic\mach1lopcode.X\newmain.c
+D09 text8 CODE >1644:D:\codepic\mach1lopcode.X\newmain.c
+D0F text8 CODE >1645:D:\codepic\mach1lopcode.X\newmain.c
+D10 text8 CODE >1647:D:\codepic\mach1lopcode.X\newmain.c
+D1B text8 CODE >1648:D:\codepic\mach1lopcode.X\newmain.c
+D1E text8 CODE >1651:D:\codepic\mach1lopcode.X\newmain.c
+D20 text8 CODE >1653:D:\codepic\mach1lopcode.X\newmain.c
+D21 text8 CODE >1651:D:\codepic\mach1lopcode.X\newmain.c
+D23 text8 CODE >1653:D:\codepic\mach1lopcode.X\newmain.c
+D28 text8 CODE >1654:D:\codepic\mach1lopcode.X\newmain.c
+D2B text8 CODE >1655:D:\codepic\mach1lopcode.X\newmain.c
+D2C text8 CODE >1658:D:\codepic\mach1lopcode.X\newmain.c
+D2E text8 CODE >1658:D:\codepic\mach1lopcode.X\newmain.c
+D30 text8 CODE >1658:D:\codepic\mach1lopcode.X\newmain.c
+D32 text8 CODE >1659:D:\codepic\mach1lopcode.X\newmain.c
+D3D text8 CODE >1661:D:\codepic\mach1lopcode.X\newmain.c
+D44 text8 CODE >1662:D:\codepic\mach1lopcode.X\newmain.c
+D47 text8 CODE >1663:D:\codepic\mach1lopcode.X\newmain.c
+D49 text8 CODE >1664:D:\codepic\mach1lopcode.X\newmain.c
+D49 text8 CODE >1666:D:\codepic\mach1lopcode.X\newmain.c
+D4D text8 CODE >1789:D:\codepic\mach1lopcode.X\newmain.c
+D4D text8 CODE >1794:D:\codepic\mach1lopcode.X\newmain.c
+D51 text8 CODE >1796:D:\codepic\mach1lopcode.X\newmain.c
+D59 text8 CODE >1798:D:\codepic\mach1lopcode.X\newmain.c
+D5E text8 CODE >1799:D:\codepic\mach1lopcode.X\newmain.c
+D69 text8 CODE >1800:D:\codepic\mach1lopcode.X\newmain.c
+D6E text8 CODE >1801:D:\codepic\mach1lopcode.X\newmain.c
+D78 text8 CODE >1802:D:\codepic\mach1lopcode.X\newmain.c
+D7C text8 CODE >1807:D:\codepic\mach1lopcode.X\newmain.c
+D80 text8 CODE >1809:D:\codepic\mach1lopcode.X\newmain.c
+D89 text8 CODE >1811:D:\codepic\mach1lopcode.X\newmain.c
+D8E text8 CODE >1812:D:\codepic\mach1lopcode.X\newmain.c
+D99 text8 CODE >1813:D:\codepic\mach1lopcode.X\newmain.c
+D9D text8 CODE >1814:D:\codepic\mach1lopcode.X\newmain.c
+DA8 text8 CODE >1815:D:\codepic\mach1lopcode.X\newmain.c
+DAC text8 CODE >1820:D:\codepic\mach1lopcode.X\newmain.c
+DB5 text8 CODE >1822:D:\codepic\mach1lopcode.X\newmain.c
+DBA text8 CODE >1823:D:\codepic\mach1lopcode.X\newmain.c
+DBC text8 CODE >1824:D:\codepic\mach1lopcode.X\newmain.c
+DBE text8 CODE >1825:D:\codepic\mach1lopcode.X\newmain.c
+DC0 text8 CODE >1827:D:\codepic\mach1lopcode.X\newmain.c
+DC2 text8 CODE >1827:D:\codepic\mach1lopcode.X\newmain.c
+DC4 text8 CODE >1828:D:\codepic\mach1lopcode.X\newmain.c
+DCA text8 CODE >1829:D:\codepic\mach1lopcode.X\newmain.c
+DCC text8 CODE >1830:D:\codepic\mach1lopcode.X\newmain.c
+DCD text8 CODE >1829:D:\codepic\mach1lopcode.X\newmain.c
+DCF text8 CODE >1830:D:\codepic\mach1lopcode.X\newmain.c
+DD5 text8 CODE >1832:D:\codepic\mach1lopcode.X\newmain.c
+DDA text8 CODE >1825:D:\codepic\mach1lopcode.X\newmain.c
+DDD text8 CODE >1825:D:\codepic\mach1lopcode.X\newmain.c
+DDF text8 CODE >1834:D:\codepic\mach1lopcode.X\newmain.c
+DE3 text8 CODE >919:D:\codepic\mach1lopcode.X\newmain.c
+DE3 text8 CODE >921:D:\codepic\mach1lopcode.X\newmain.c
+DE9 text8 CODE >922:D:\codepic\mach1lopcode.X\newmain.c
+DED text8 CODE >923:D:\codepic\mach1lopcode.X\newmain.c
+DF1 text8 CODE >924:D:\codepic\mach1lopcode.X\newmain.c
+DF7 text8 CODE >925:D:\codepic\mach1lopcode.X\newmain.c
+DFB text8 CODE >810:D:\codepic\mach1lopcode.X\newmain.c
+DFB text8 CODE >814:D:\codepic\mach1lopcode.X\newmain.c
+E01 text8 CODE >816:D:\codepic\mach1lopcode.X\newmain.c
+E07 text8 CODE >816:D:\codepic\mach1lopcode.X\newmain.c
+E09 text8 CODE >817:D:\codepic\mach1lopcode.X\newmain.c
+E19 text8 CODE >819:D:\codepic\mach1lopcode.X\newmain.c
+E1F text8 CODE >820:D:\codepic\mach1lopcode.X\newmain.c
+E2D text8 CODE >814:D:\codepic\mach1lopcode.X\newmain.c
+E2F text8 CODE >5:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E2F text8 CODE >13:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E31 text8 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E35 text8 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E37 text8 CODE >16:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E39 text8 CODE >17:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E3C text8 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E3D text8 CODE >16:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E3E text8 CODE >21:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E41 text8 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E43 text8 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E47 text8 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E49 text8 CODE >23:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E4C text8 CODE >23:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E4F text8 CODE >24:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E50 text8 CODE >26:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E53 text8 CODE >27:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E55 text8 CODE >29:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E59 text8 CODE >30:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwdiv.c
+E5A text8 CODE >5:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E5A text8 CODE >12:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E5E text8 CODE >13:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E60 text8 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E62 text8 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E65 text8 CODE >16:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E66 text8 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E67 text8 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E69 text8 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E6D text8 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E6F text8 CODE >20:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E72 text8 CODE >20:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E75 text8 CODE >21:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E78 text8 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E7A text8 CODE >24:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E7E text8 CODE >25:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\lwmod.c
+E7F text8 CODE >797:D:\codepic\mach1lopcode.X\newmain.c
+E7F text8 CODE >799:D:\codepic\mach1lopcode.X\newmain.c
+E80 text8 CODE >801:D:\codepic\mach1lopcode.X\newmain.c
+E84 text8 CODE >801:D:\codepic\mach1lopcode.X\newmain.c
+E8D text8 CODE >801:D:\codepic\mach1lopcode.X\newmain.c
+E8F text8 CODE >802:D:\codepic\mach1lopcode.X\newmain.c
+E90 text8 CODE >801:D:\codepic\mach1lopcode.X\newmain.c
+E91 text8 CODE >803:D:\codepic\mach1lopcode.X\newmain.c
+E93 text8 CODE >803:D:\codepic\mach1lopcode.X\newmain.c
+E95 text8 CODE >804:D:\codepic\mach1lopcode.X\newmain.c
+E97 text8 CODE >806:D:\codepic\mach1lopcode.X\newmain.c
+EA0 text8 CODE >806:D:\codepic\mach1lopcode.X\newmain.c
+EAA text8 CODE >5:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EAA text8 CODE >13:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EAB text8 CODE >14:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EAD text8 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EB0 text8 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EB2 text8 CODE >16:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EB4 text8 CODE >18:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EB6 text8 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EB9 text8 CODE >19:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EBB text8 CODE >20:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EBD text8 CODE >22:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EBF text8 CODE >23:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EC3 text8 CODE >24:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EC5 text8 CODE >25:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EC7 text8 CODE >26:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ECA text8 CODE >27:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ECB text8 CODE >25:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ECC text8 CODE >30:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ECF text8 CODE >31:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ED1 text8 CODE >31:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ED5 text8 CODE >31:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+ED7 text8 CODE >32:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EDA text8 CODE >32:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EDD text8 CODE >33:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EDE text8 CODE >35:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EE1 text8 CODE >36:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EE3 text8 CODE >38:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EE6 text8 CODE >39:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EE9 text8 CODE >39:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EEB text8 CODE >40:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EEF text8 CODE >41:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\awdiv.c
+EF0 text8 CODE >832:D:\codepic\mach1lopcode.X\newmain.c
+EF0 text8 CODE >836:D:\codepic\mach1lopcode.X\newmain.c
+EFF text8 CODE >837:D:\codepic\mach1lopcode.X\newmain.c
+F0D text8 CODE >839:D:\codepic\mach1lopcode.X\newmain.c
+F1E text8 CODE >840:D:\codepic\mach1lopcode.X\newmain.c
+F2F text8 CODE >841:D:\codepic\mach1lopcode.X\newmain.c
+F34 text8 CODE >842:D:\codepic\mach1lopcode.X\newmain.c
+F45 text8 CODE >843:D:\codepic\mach1lopcode.X\newmain.c
+F54 text8 CODE >844:D:\codepic\mach1lopcode.X\newmain.c
+F55 text8 CODE >847:D:\codepic\mach1lopcode.X\newmain.c
+F55 text8 CODE >849:D:\codepic\mach1lopcode.X\newmain.c
+F59 text8 CODE >851:D:\codepic\mach1lopcode.X\newmain.c
+F68 text8 CODE >851:D:\codepic\mach1lopcode.X\newmain.c
+F6E text8 CODE >852:D:\codepic\mach1lopcode.X\newmain.c
+F70 text8 CODE >853:D:\codepic\mach1lopcode.X\newmain.c
+F76 text8 CODE >856:D:\codepic\mach1lopcode.X\newmain.c
+F7E text8 CODE >15:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F7E text8 CODE >43:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F80 text8 CODE >45:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F82 text8 CODE >46:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F84 text8 CODE >46:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F88 text8 CODE >47:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F8B text8 CODE >48:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F8E text8 CODE >49:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F92 text8 CODE >52:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F96 text8 CODE >53:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul16.c
+F97 text8 CODE >860:D:\codepic\mach1lopcode.X\newmain.c
+F97 text8 CODE >862:D:\codepic\mach1lopcode.X\newmain.c
+F9C text8 CODE >864:D:\codepic\mach1lopcode.X\newmain.c
+FA2 text8 CODE >865:D:\codepic\mach1lopcode.X\newmain.c
+FA7 text8 CODE >866:D:\codepic\mach1lopcode.X\newmain.c
+FAE text8 CODE >867:D:\codepic\mach1lopcode.X\newmain.c
+FB3 text8 CODE >868:D:\codepic\mach1lopcode.X\newmain.c
+FB8 text8 CODE >869:D:\codepic\mach1lopcode.X\newmain.c
+FBD text8 CODE >870:D:\codepic\mach1lopcode.X\newmain.c
+FC2 text8 CODE >873:D:\codepic\mach1lopcode.X\newmain.c
+FCA text8 CODE >825:D:\codepic\mach1lopcode.X\newmain.c
+FCA text8 CODE >827:D:\codepic\mach1lopcode.X\newmain.c
+FD8 text8 CODE >828:D:\codepic\mach1lopcode.X\newmain.c
+FE4 text8 CODE >829:D:\codepic\mach1lopcode.X\newmain.c
+120E text3 CODE >1959:D:\codepic\mach1lopcode.X\newmain.c
+120E text3 CODE >1964:D:\codepic\mach1lopcode.X\newmain.c
+1213 text3 CODE >1966:D:\codepic\mach1lopcode.X\newmain.c
+1216 text3 CODE >1968:D:\codepic\mach1lopcode.X\newmain.c
+121D text3 CODE >1969:D:\codepic\mach1lopcode.X\newmain.c
+1220 text3 CODE >1971:D:\codepic\mach1lopcode.X\newmain.c
+1221 text3 CODE >1972:D:\codepic\mach1lopcode.X\newmain.c
+1223 text3 CODE >1972:D:\codepic\mach1lopcode.X\newmain.c
+1227 text3 CODE >1976:D:\codepic\mach1lopcode.X\newmain.c
+1229 text3 CODE >1976:D:\codepic\mach1lopcode.X\newmain.c
+122E text3 CODE >1977:D:\codepic\mach1lopcode.X\newmain.c
+1230 text3 CODE >1980:D:\codepic\mach1lopcode.X\newmain.c
+1232 text3 CODE >1982:D:\codepic\mach1lopcode.X\newmain.c
+1235 text3 CODE >1985:D:\codepic\mach1lopcode.X\newmain.c
+1236 text3 CODE >1984:D:\codepic\mach1lopcode.X\newmain.c
+1237 text3 CODE >1985:D:\codepic\mach1lopcode.X\newmain.c
+1238 text3 CODE >1985:D:\codepic\mach1lopcode.X\newmain.c
+123C text3 CODE >1989:D:\codepic\mach1lopcode.X\newmain.c
+123E text3 CODE >1989:D:\codepic\mach1lopcode.X\newmain.c
+1243 text3 CODE >1990:D:\codepic\mach1lopcode.X\newmain.c
+1245 text3 CODE >1995:D:\codepic\mach1lopcode.X\newmain.c
+1248 text3 CODE >1998:D:\codepic\mach1lopcode.X\newmain.c
+1249 text3 CODE >1997:D:\codepic\mach1lopcode.X\newmain.c
+124A text3 CODE >1998:D:\codepic\mach1lopcode.X\newmain.c
+124B text3 CODE >1998:D:\codepic\mach1lopcode.X\newmain.c
+124F text3 CODE >2002:D:\codepic\mach1lopcode.X\newmain.c
+1255 text3 CODE >2003:D:\codepic\mach1lopcode.X\newmain.c
+1256 text3 CODE >2007:D:\codepic\mach1lopcode.X\newmain.c
+125D text3 CODE >2008:D:\codepic\mach1lopcode.X\newmain.c
+125F text3 CODE >2008:D:\codepic\mach1lopcode.X\newmain.c
+1261 text3 CODE >2009:D:\codepic\mach1lopcode.X\newmain.c
+1264 text3 CODE >2013:D:\codepic\mach1lopcode.X\newmain.c
+126C text3 CODE >2015:D:\codepic\mach1lopcode.X\newmain.c
+1271 text3 CODE >2015:D:\codepic\mach1lopcode.X\newmain.c
+1280 text3 CODE >2016:D:\codepic\mach1lopcode.X\newmain.c
+128C text3 CODE >2018:D:\codepic\mach1lopcode.X\newmain.c
+128F text3 CODE >2020:D:\codepic\mach1lopcode.X\newmain.c
+1292 text3 CODE >2021:D:\codepic\mach1lopcode.X\newmain.c
+1294 text3 CODE >2021:D:\codepic\mach1lopcode.X\newmain.c
+1298 text3 CODE >2021:D:\codepic\mach1lopcode.X\newmain.c
+129A text3 CODE >2022:D:\codepic\mach1lopcode.X\newmain.c
+129D text3 CODE >2022:D:\codepic\mach1lopcode.X\newmain.c
+12A1 text3 CODE >2026:D:\codepic\mach1lopcode.X\newmain.c
+12A3 text3 CODE >2026:D:\codepic\mach1lopcode.X\newmain.c
+12A7 text3 CODE >2026:D:\codepic\mach1lopcode.X\newmain.c
+12A9 text3 CODE >2027:D:\codepic\mach1lopcode.X\newmain.c
+12AC text3 CODE >2027:D:\codepic\mach1lopcode.X\newmain.c
+12B0 text3 CODE >2029:D:\codepic\mach1lopcode.X\newmain.c
+12B4 text3 CODE >2029:D:\codepic\mach1lopcode.X\newmain.c
+12BC text3 CODE >2029:D:\codepic\mach1lopcode.X\newmain.c
+12C1 text3 CODE >2034:D:\codepic\mach1lopcode.X\newmain.c
+12CE text3 CODE >2035:D:\codepic\mach1lopcode.X\newmain.c
+12DB text3 CODE >2036:D:\codepic\mach1lopcode.X\newmain.c
+12E2 text3 CODE >2036:D:\codepic\mach1lopcode.X\newmain.c
+12EF text3 CODE >2038:D:\codepic\mach1lopcode.X\newmain.c
+12F1 text3 CODE >2038:D:\codepic\mach1lopcode.X\newmain.c
+12F5 text3 CODE >2038:D:\codepic\mach1lopcode.X\newmain.c
+12FB text3 CODE >2039:D:\codepic\mach1lopcode.X\newmain.c
+12FD text3 CODE >2039:D:\codepic\mach1lopcode.X\newmain.c
+1301 text3 CODE >2039:D:\codepic\mach1lopcode.X\newmain.c
+1307 text3 CODE >2041:D:\codepic\mach1lopcode.X\newmain.c
+130A text3 CODE >2043:D:\codepic\mach1lopcode.X\newmain.c
+130D text3 CODE >2044:D:\codepic\mach1lopcode.X\newmain.c
+130F text3 CODE >2044:D:\codepic\mach1lopcode.X\newmain.c
+1313 text3 CODE >2044:D:\codepic\mach1lopcode.X\newmain.c
+131A text3 CODE >2048:D:\codepic\mach1lopcode.X\newmain.c
+131E text3 CODE >2048:D:\codepic\mach1lopcode.X\newmain.c
+1323 text3 CODE >2048:D:\codepic\mach1lopcode.X\newmain.c
+1327 text3 CODE >2048:D:\codepic\mach1lopcode.X\newmain.c
+1329 text3 CODE >2049:D:\codepic\mach1lopcode.X\newmain.c
+132D text3 CODE >2052:D:\codepic\mach1lopcode.X\newmain.c
+132E text3 CODE >1947:D:\codepic\mach1lopcode.X\newmain.c
+132E text3 CODE >1949:D:\codepic\mach1lopcode.X\newmain.c
+1332 text3 CODE >1950:D:\codepic\mach1lopcode.X\newmain.c
+133C text3 CODE >1951:D:\codepic\mach1lopcode.X\newmain.c
+134B text3 CODE >1952:D:\codepic\mach1lopcode.X\newmain.c
+134C text3 CODE >1953:D:\codepic\mach1lopcode.X\newmain.c
+1354 text1 CODE >2238:D:\codepic\mach1lopcode.X\newmain.c
+1354 text1 CODE >2243:D:\codepic\mach1lopcode.X\newmain.c
+1359 text1 CODE >2245:D:\codepic\mach1lopcode.X\newmain.c
+135A text1 CODE >2246:D:\codepic\mach1lopcode.X\newmain.c
+135B text1 CODE >2247:D:\codepic\mach1lopcode.X\newmain.c
+135C text1 CODE >2248:D:\codepic\mach1lopcode.X\newmain.c
+135E text1 CODE >2254:D:\codepic\mach1lopcode.X\newmain.c
+135F text1 CODE >2256:D:\codepic\mach1lopcode.X\newmain.c
+1361 text1 CODE >2257:D:\codepic\mach1lopcode.X\newmain.c
+1363 text1 CODE >2269:D:\codepic\mach1lopcode.X\newmain.c
+1369 text1 CODE >2271:D:\codepic\mach1lopcode.X\newmain.c
+136C text1 CODE >2271:D:\codepic\mach1lopcode.X\newmain.c
+1370 text1 CODE >2272:D:\codepic\mach1lopcode.X\newmain.c
+1372 text1 CODE >2273:D:\codepic\mach1lopcode.X\newmain.c
+1377 text1 CODE >2274:D:\codepic\mach1lopcode.X\newmain.c
+1378 text1 CODE >2275:D:\codepic\mach1lopcode.X\newmain.c
+137E text1 CODE >2277:D:\codepic\mach1lopcode.X\newmain.c
+1382 text1 CODE >2277:D:\codepic\mach1lopcode.X\newmain.c
+1386 text1 CODE >2278:D:\codepic\mach1lopcode.X\newmain.c
+1388 text1 CODE >2281:D:\codepic\mach1lopcode.X\newmain.c
+138C text1 CODE >2283:D:\codepic\mach1lopcode.X\newmain.c
+138F text1 CODE >2284:D:\codepic\mach1lopcode.X\newmain.c
+1396 text1 CODE >2285:D:\codepic\mach1lopcode.X\newmain.c
+1399 text1 CODE >2286:D:\codepic\mach1lopcode.X\newmain.c
+139F text1 CODE >2288:D:\codepic\mach1lopcode.X\newmain.c
+13A6 text1 CODE >2297:D:\codepic\mach1lopcode.X\newmain.c
+13AB text1 CODE >2299:D:\codepic\mach1lopcode.X\newmain.c
+13AF text1 CODE >2301:D:\codepic\mach1lopcode.X\newmain.c
+13B0 text1 CODE >2302:D:\codepic\mach1lopcode.X\newmain.c
+13B2 text1 CODE >2302:D:\codepic\mach1lopcode.X\newmain.c
+13B6 text1 CODE >2304:D:\codepic\mach1lopcode.X\newmain.c
+13BA text1 CODE >2306:D:\codepic\mach1lopcode.X\newmain.c
+13C1 text1 CODE >2307:D:\codepic\mach1lopcode.X\newmain.c
+13C3 text1 CODE >2309:D:\codepic\mach1lopcode.X\newmain.c
+13C7 text1 CODE >2311:D:\codepic\mach1lopcode.X\newmain.c
+13CC text1 CODE >2317:D:\codepic\mach1lopcode.X\newmain.c
+13CF text1 CODE >2319:D:\codepic\mach1lopcode.X\newmain.c
+13D3 text1 CODE >2321:D:\codepic\mach1lopcode.X\newmain.c
+13D5 text1 CODE >2321:D:\codepic\mach1lopcode.X\newmain.c
+13D7 text1 CODE >2322:D:\codepic\mach1lopcode.X\newmain.c
+13D8 text1 CODE >2323:D:\codepic\mach1lopcode.X\newmain.c
+13D9 text1 CODE >2325:D:\codepic\mach1lopcode.X\newmain.c
+13DD text1 CODE >2327:D:\codepic\mach1lopcode.X\newmain.c
+13E3 text1 CODE >2328:D:\codepic\mach1lopcode.X\newmain.c
+13E5 text1 CODE >2331:D:\codepic\mach1lopcode.X\newmain.c
+13E9 text1 CODE >2333:D:\codepic\mach1lopcode.X\newmain.c
+13EB text1 CODE >2333:D:\codepic\mach1lopcode.X\newmain.c
+13ED text1 CODE >2335:D:\codepic\mach1lopcode.X\newmain.c
+13F4 text1 CODE >2336:D:\codepic\mach1lopcode.X\newmain.c
+13F5 text1 CODE >2337:D:\codepic\mach1lopcode.X\newmain.c
+13F6 text1 CODE >2338:D:\codepic\mach1lopcode.X\newmain.c
+13F8 text1 CODE >2341:D:\codepic\mach1lopcode.X\newmain.c
+13FD text1 CODE >2342:D:\codepic\mach1lopcode.X\newmain.c
+1401 text1 CODE >2344:D:\codepic\mach1lopcode.X\newmain.c
+1405 text1 CODE >2346:D:\codepic\mach1lopcode.X\newmain.c
+1408 text1 CODE >2348:D:\codepic\mach1lopcode.X\newmain.c
+1409 text1 CODE >2349:D:\codepic\mach1lopcode.X\newmain.c
+1411 text1 CODE >2357:D:\codepic\mach1lopcode.X\newmain.c
+1415 text1 CODE >2359:D:\codepic\mach1lopcode.X\newmain.c
+141A text1 CODE >2360:D:\codepic\mach1lopcode.X\newmain.c
+141E text1 CODE >2361:D:\codepic\mach1lopcode.X\newmain.c
+1420 text1 CODE >2363:D:\codepic\mach1lopcode.X\newmain.c
+1424 text1 CODE >2365:D:\codepic\mach1lopcode.X\newmain.c
+1428 text1 CODE >2367:D:\codepic\mach1lopcode.X\newmain.c
+142A text1 CODE >2369:D:\codepic\mach1lopcode.X\newmain.c
+142E text1 CODE >2371:D:\codepic\mach1lopcode.X\newmain.c
+1431 text1 CODE >2373:D:\codepic\mach1lopcode.X\newmain.c
+1435 text1 CODE >2375:D:\codepic\mach1lopcode.X\newmain.c
+143D text1 CODE >2377:D:\codepic\mach1lopcode.X\newmain.c
+143F text1 CODE >2377:D:\codepic\mach1lopcode.X\newmain.c
+1443 text1 CODE >2378:D:\codepic\mach1lopcode.X\newmain.c
+1445 text1 CODE >2380:D:\codepic\mach1lopcode.X\newmain.c
+1449 text1 CODE >2382:D:\codepic\mach1lopcode.X\newmain.c
+144B text1 CODE >2386:D:\codepic\mach1lopcode.X\newmain.c
+1451 text1 CODE >2249:D:\codepic\mach1lopcode.X\newmain.c
+1455 text1 CODE >2254:D:\codepic\mach1lopcode.X\newmain.c
+1459 text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+145B text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+145E text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+1461 text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+1464 text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+1467 text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+146A text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+146D text1 CODE >2265:D:\codepic\mach1lopcode.X\newmain.c
+1470 text1 CODE >2396:D:\codepic\mach1lopcode.X\newmain.c
+1471 text1 CODE >754:D:\codepic\mach1lopcode.X\newmain.c
+1471 text1 CODE >758:D:\codepic\mach1lopcode.X\newmain.c
+1473 text1 CODE >758:D:\codepic\mach1lopcode.X\newmain.c
+1479 text1 CODE >761:D:\codepic\mach1lopcode.X\newmain.c
+1480 text1 CODE >762:D:\codepic\mach1lopcode.X\newmain.c
+1487 text1 CODE >764:D:\codepic\mach1lopcode.X\newmain.c
+148D text1 CODE >768:D:\codepic\mach1lopcode.X\newmain.c
+1490 text1 CODE >768:D:\codepic\mach1lopcode.X\newmain.c
+1492 text1 CODE >769:D:\codepic\mach1lopcode.X\newmain.c
+149E text1 CODE >771:D:\codepic\mach1lopcode.X\newmain.c
+14A1 text1 CODE >772:D:\codepic\mach1lopcode.X\newmain.c
+14A2 text1 CODE >407:D:\codepic\mach1lopcode.X\newmain.c
+14A2 text1 CODE >409:D:\codepic\mach1lopcode.X\newmain.c
+14A5 text1 CODE >411:D:\codepic\mach1lopcode.X\newmain.c
+14A9 text1 CODE >412:D:\codepic\mach1lopcode.X\newmain.c
+14B7 text1 CODE >414:D:\codepic\mach1lopcode.X\newmain.c
+14B9 text1 CODE >416:D:\codepic\mach1lopcode.X\newmain.c
+14BC text1 CODE >416:D:\codepic\mach1lopcode.X\newmain.c
+14BE text1 CODE >417:D:\codepic\mach1lopcode.X\newmain.c
+14C1 text1 CODE >421:D:\codepic\mach1lopcode.X\newmain.c
+14C2 text1 CODE >422:D:\codepic\mach1lopcode.X\newmain.c
+14C3 text1 CODE >421:D:\codepic\mach1lopcode.X\newmain.c
+14C4 text1 CODE >422:D:\codepic\mach1lopcode.X\newmain.c
+14C6 text1 CODE >425:D:\codepic\mach1lopcode.X\newmain.c
+14C9 text1 CODE >426:D:\codepic\mach1lopcode.X\newmain.c
+14CA text1 CODE >427:D:\codepic\mach1lopcode.X\newmain.c
+14CD text1 CODE >428:D:\codepic\mach1lopcode.X\newmain.c
+14D0 text1 CODE >429:D:\codepic\mach1lopcode.X\newmain.c
+14D1 text1 CODE >368:D:\codepic\mach1lopcode.X\newmain.c
+14D1 text1 CODE >372:D:\codepic\mach1lopcode.X\newmain.c
+14DC text1 CODE >373:D:\codepic\mach1lopcode.X\newmain.c
+14E7 text1 CODE >375:D:\codepic\mach1lopcode.X\newmain.c
+14E9 text1 CODE >375:D:\codepic\mach1lopcode.X\newmain.c
+14EB text1 CODE >377:D:\codepic\mach1lopcode.X\newmain.c
+14ED text1 CODE >378:D:\codepic\mach1lopcode.X\newmain.c
+14F0 text1 CODE >379:D:\codepic\mach1lopcode.X\newmain.c
+14F3 text1 CODE >382:D:\codepic\mach1lopcode.X\newmain.c
+14F4 text1 CODE >383:D:\codepic\mach1lopcode.X\newmain.c
+14F6 text1 CODE >384:D:\codepic\mach1lopcode.X\newmain.c
+14F7 text1 CODE >388:D:\codepic\mach1lopcode.X\newmain.c
+14FA text1 CODE >388:D:\codepic\mach1lopcode.X\newmain.c
+14FC text1 CODE >390:D:\codepic\mach1lopcode.X\newmain.c
+14FE text1 CODE >391:D:\codepic\mach1lopcode.X\newmain.c
+1501 text1 CODE >392:D:\codepic\mach1lopcode.X\newmain.c
+1504 text1 CODE >395:D:\codepic\mach1lopcode.X\newmain.c
+1509 text1 CODE >396:D:\codepic\mach1lopcode.X\newmain.c
+150B text1 CODE >397:D:\codepic\mach1lopcode.X\newmain.c
+150C text1 CODE >398:D:\codepic\mach1lopcode.X\newmain.c
+1513 text1 CODE >399:D:\codepic\mach1lopcode.X\newmain.c
+1514 text1 CODE >402:D:\codepic\mach1lopcode.X\newmain.c
+1515 text1 CODE >2199:D:\codepic\mach1lopcode.X\newmain.c
+1515 text1 CODE >2203:D:\codepic\mach1lopcode.X\newmain.c
+151D text1 CODE >2204:D:\codepic\mach1lopcode.X\newmain.c
+151F text1 CODE >2206:D:\codepic\mach1lopcode.X\newmain.c
+1523 text1 CODE >2206:D:\codepic\mach1lopcode.X\newmain.c
+1532 text1 CODE >2206:D:\codepic\mach1lopcode.X\newmain.c
+1533 text1 CODE >2207:D:\codepic\mach1lopcode.X\newmain.c
+1534 text1 CODE >2204:D:\codepic\mach1lopcode.X\newmain.c
+1537 text1 CODE >2204:D:\codepic\mach1lopcode.X\newmain.c
+153C text1 CODE >2210:D:\codepic\mach1lopcode.X\newmain.c
+153D text1 CODE >2211:D:\codepic\mach1lopcode.X\newmain.c
+153E text1 CODE >2213:D:\codepic\mach1lopcode.X\newmain.c
+1541 text1 CODE >2215:D:\codepic\mach1lopcode.X\newmain.c
+1542 text1 CODE >2217:D:\codepic\mach1lopcode.X\newmain.c
+1543 text1 CODE >2215:D:\codepic\mach1lopcode.X\newmain.c
+1544 text1 CODE >2216:D:\codepic\mach1lopcode.X\newmain.c
+1545 text1 CODE >2217:D:\codepic\mach1lopcode.X\newmain.c
+1546 text1 CODE >2218:D:\codepic\mach1lopcode.X\newmain.c
+1548 text1 CODE >2219:D:\codepic\mach1lopcode.X\newmain.c
+1549 text1 CODE >2220:D:\codepic\mach1lopcode.X\newmain.c
+1549 text1 CODE >2222:D:\codepic\mach1lopcode.X\newmain.c
+154C text1 CODE >2225:D:\codepic\mach1lopcode.X\newmain.c
+154D text1 CODE >2224:D:\codepic\mach1lopcode.X\newmain.c
+154E text1 CODE >2225:D:\codepic\mach1lopcode.X\newmain.c
+154F text1 CODE >2225:D:\codepic\mach1lopcode.X\newmain.c
+1551 text1 CODE >2229:D:\codepic\mach1lopcode.X\newmain.c
+1552 text1 CODE >2227:D:\codepic\mach1lopcode.X\newmain.c
+1553 text1 CODE >2228:D:\codepic\mach1lopcode.X\newmain.c
+1554 text1 CODE >2229:D:\codepic\mach1lopcode.X\newmain.c
+1556 text1 CODE >2230:D:\codepic\mach1lopcode.X\newmain.c
+1557 text1 CODE >2231:D:\codepic\mach1lopcode.X\newmain.c
+1557 text1 CODE >2233:D:\codepic\mach1lopcode.X\newmain.c
+1559 text1 CODE >2236:D:\codepic\mach1lopcode.X\newmain.c
+155A text1 CODE >1056:D:\codepic\mach1lopcode.X\newmain.c
+155A text1 CODE >1060:D:\codepic\mach1lopcode.X\newmain.c
+1560 text1 CODE >1061:D:\codepic\mach1lopcode.X\newmain.c
+1566 text1 CODE >1062:D:\codepic\mach1lopcode.X\newmain.c
+156C text1 CODE >1063:D:\codepic\mach1lopcode.X\newmain.c
+1572 text1 CODE >1064:D:\codepic\mach1lopcode.X\newmain.c
+1578 text1 CODE >1065:D:\codepic\mach1lopcode.X\newmain.c
+157E text1 CODE >1066:D:\codepic\mach1lopcode.X\newmain.c
+1584 text1 CODE >1067:D:\codepic\mach1lopcode.X\newmain.c
+158A text1 CODE >1068:D:\codepic\mach1lopcode.X\newmain.c
+158D text1 CODE >1070:D:\codepic\mach1lopcode.X\newmain.c
+1598 text1 CODE >1071:D:\codepic\mach1lopcode.X\newmain.c
+15A1 text1 CODE >1072:D:\codepic\mach1lopcode.X\newmain.c
+15A9 text1 CODE >1073:D:\codepic\mach1lopcode.X\newmain.c
+15B1 text1 CODE >1074:D:\codepic\mach1lopcode.X\newmain.c
+15B9 text1 CODE >1075:D:\codepic\mach1lopcode.X\newmain.c
+15C1 text1 CODE >1076:D:\codepic\mach1lopcode.X\newmain.c
+15C8 text1 CODE >1079:D:\codepic\mach1lopcode.X\newmain.c
+15D0 text1 CODE >1079:D:\codepic\mach1lopcode.X\newmain.c
+15D4 text1 CODE >1079:D:\codepic\mach1lopcode.X\newmain.c
+15D8 text1 CODE >1079:D:\codepic\mach1lopcode.X\newmain.c
+15DF text1 CODE >1080:D:\codepic\mach1lopcode.X\newmain.c
+15E8 text1 CODE >1080:D:\codepic\mach1lopcode.X\newmain.c
+15EF text1 CODE >1080:D:\codepic\mach1lopcode.X\newmain.c
+15F3 text1 CODE >1080:D:\codepic\mach1lopcode.X\newmain.c
+15F9 text1 CODE >1082:D:\codepic\mach1lopcode.X\newmain.c
+15FA text1 CODE >1008:D:\codepic\mach1lopcode.X\newmain.c
+15FA text1 CODE >1010:D:\codepic\mach1lopcode.X\newmain.c
+15FB text1 CODE >1012:D:\codepic\mach1lopcode.X\newmain.c
+1600 text1 CODE >1013:D:\codepic\mach1lopcode.X\newmain.c
+1604 text1 CODE >1014:D:\codepic\mach1lopcode.X\newmain.c
+1605 text1 CODE >1016:D:\codepic\mach1lopcode.X\newmain.c
+160B text1 CODE >1017:D:\codepic\mach1lopcode.X\newmain.c
+160F text1 CODE >1017:D:\codepic\mach1lopcode.X\newmain.c
+1612 text1 CODE >1017:D:\codepic\mach1lopcode.X\newmain.c
+1616 text1 CODE >1018:D:\codepic\mach1lopcode.X\newmain.c
+161E text1 CODE >1019:D:\codepic\mach1lopcode.X\newmain.c
+1622 text1 CODE >1020:D:\codepic\mach1lopcode.X\newmain.c
+162B text1 CODE >1021:D:\codepic\mach1lopcode.X\newmain.c
+162F text1 CODE >1014:D:\codepic\mach1lopcode.X\newmain.c
+1632 text1 CODE >1014:D:\codepic\mach1lopcode.X\newmain.c
+1634 text1 CODE >1023:D:\codepic\mach1lopcode.X\newmain.c
+1635 text1 CODE >1024:D:\codepic\mach1lopcode.X\newmain.c
+1636 text1 CODE >1045:D:\codepic\mach1lopcode.X\newmain.c
+1636 text1 CODE >1047:D:\codepic\mach1lopcode.X\newmain.c
+163F text1 CODE >1048:D:\codepic\mach1lopcode.X\newmain.c
+1640 text1 CODE >981:D:\codepic\mach1lopcode.X\newmain.c
+1640 text1 CODE >983:D:\codepic\mach1lopcode.X\newmain.c
+1649 text1 CODE >984:D:\codepic\mach1lopcode.X\newmain.c
+1650 text1 CODE >985:D:\codepic\mach1lopcode.X\newmain.c
+1653 text1 CODE >986:D:\codepic\mach1lopcode.X\newmain.c
+165B text1 CODE >987:D:\codepic\mach1lopcode.X\newmain.c
+1660 text1 CODE >988:D:\codepic\mach1lopcode.X\newmain.c
+1661 text1 CODE >1670:D:\codepic\mach1lopcode.X\newmain.c
+1661 text1 CODE >1674:D:\codepic\mach1lopcode.X\newmain.c
+1666 text1 CODE >1675:D:\codepic\mach1lopcode.X\newmain.c
+1668 text1 CODE >1676:D:\codepic\mach1lopcode.X\newmain.c
+166E text1 CODE >1676:D:\codepic\mach1lopcode.X\newmain.c
+1673 text1 CODE >1678:D:\codepic\mach1lopcode.X\newmain.c
+1674 text1 CODE >1680:D:\codepic\mach1lopcode.X\newmain.c
+1679 text1 CODE >1681:D:\codepic\mach1lopcode.X\newmain.c
+167D text1 CODE >1683:D:\codepic\mach1lopcode.X\newmain.c
+167F text1 CODE >1683:D:\codepic\mach1lopcode.X\newmain.c
+1681 text1 CODE >1685:D:\codepic\mach1lopcode.X\newmain.c
+1683 text1 CODE >1685:D:\codepic\mach1lopcode.X\newmain.c
+168C text1 CODE >1686:D:\codepic\mach1lopcode.X\newmain.c
+169A text1 CODE >1686:D:\codepic\mach1lopcode.X\newmain.c
+16A3 text1 CODE >1686:D:\codepic\mach1lopcode.X\newmain.c
+16AB text1 CODE >1687:D:\codepic\mach1lopcode.X\newmain.c
+16B1 text1 CODE >1687:D:\codepic\mach1lopcode.X\newmain.c
+16B3 text1 CODE >1688:D:\codepic\mach1lopcode.X\newmain.c
+16B6 text1 CODE >1690:D:\codepic\mach1lopcode.X\newmain.c
+16BA text1 CODE >1692:D:\codepic\mach1lopcode.X\newmain.c
+16D0 text1 CODE >1693:D:\codepic\mach1lopcode.X\newmain.c
+16E5 text1 CODE >1697:D:\codepic\mach1lopcode.X\newmain.c
+16E9 text1 CODE >1698:D:\codepic\mach1lopcode.X\newmain.c
+16F0 text1 CODE >1699:D:\codepic\mach1lopcode.X\newmain.c
+16F3 text1 CODE >1701:D:\codepic\mach1lopcode.X\newmain.c
+16F5 text1 CODE >1702:D:\codepic\mach1lopcode.X\newmain.c
+16FA text1 CODE >1703:D:\codepic\mach1lopcode.X\newmain.c
+16FA text1 CODE >1705:D:\codepic\mach1lopcode.X\newmain.c
+1700 text1 CODE >1678:D:\codepic\mach1lopcode.X\newmain.c
+1703 text1 CODE >1678:D:\codepic\mach1lopcode.X\newmain.c
+1706 text1 CODE >4:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1706 text1 CODE >6:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1708 text1 CODE >43:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1708 text1 CODE >44:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1709 text1 CODE >43:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+170A text1 CODE >44:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+170B text1 CODE >45:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+170D text1 CODE >46:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+170F text1 CODE >47:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1712 text1 CODE >50:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1713 text1 CODE >51:C:\Program Files\Microchip\xc8\v4.00\pic\sources\c99\common\Umul8.c
+1714 text1 CODE >1593:D:\codepic\mach1lopcode.X\newmain.c
+1714 text1 CODE >1595:D:\codepic\mach1lopcode.X\newmain.c
+1715 text1 CODE >1597:D:\codepic\mach1lopcode.X\newmain.c
+1716 text1 CODE >1598:D:\codepic\mach1lopcode.X\newmain.c
+1717 text1 CODE >1599:D:\codepic\mach1lopcode.X\newmain.c
+1718 text1 CODE >1600:D:\codepic\mach1lopcode.X\newmain.c
+1719 text1 CODE >1595:D:\codepic\mach1lopcode.X\newmain.c
+171B text1 CODE >1595:D:\codepic\mach1lopcode.X\newmain.c
+171E text1 CODE >1595:D:\codepic\mach1lopcode.X\newmain.c
+1721 text1 CODE >1595:D:\codepic\mach1lopcode.X\newmain.c
+1724 text1 CODE >1602:D:\codepic\mach1lopcode.X\newmain.c
+1725 text1 CODE >1580:D:\codepic\mach1lopcode.X\newmain.c
+1725 text1 CODE >1582:D:\codepic\mach1lopcode.X\newmain.c
+1726 text1 CODE >1584:D:\codepic\mach1lopcode.X\newmain.c
+1727 text1 CODE >1585:D:\codepic\mach1lopcode.X\newmain.c
+1728 text1 CODE >1586:D:\codepic\mach1lopcode.X\newmain.c
+1729 text1 CODE >1587:D:\codepic\mach1lopcode.X\newmain.c
+172A text1 CODE >1588:D:\codepic\mach1lopcode.X\newmain.c
+172B text1 CODE >1582:D:\codepic\mach1lopcode.X\newmain.c
+172D text1 CODE >1582:D:\codepic\mach1lopcode.X\newmain.c
+1730 text1 CODE >1582:D:\codepic\mach1lopcode.X\newmain.c
+1733 text1 CODE >1582:D:\codepic\mach1lopcode.X\newmain.c
+1736 text1 CODE >1582:D:\codepic\mach1lopcode.X\newmain.c
+1739 text1 CODE >1590:D:\codepic\mach1lopcode.X\newmain.c
+173A text1 CODE >2141:D:\codepic\mach1lopcode.X\newmain.c
+173B text1 CODE >2143:D:\codepic\mach1lopcode.X\newmain.c
+173D text1 CODE >2143:D:\codepic\mach1lopcode.X\newmain.c
+1740 text1 CODE >2143:D:\codepic\mach1lopcode.X\newmain.c
+1743 text1 CODE >2143:D:\codepic\mach1lopcode.X\newmain.c
+1746 text1 CODE >2143:D:\codepic\mach1lopcode.X\newmain.c
+1749 text1 CODE >2148:D:\codepic\mach1lopcode.X\newmain.c
+1749 text1 CODE >2149:D:\codepic\mach1lopcode.X\newmain.c
+174B text1 CODE >2150:D:\codepic\mach1lopcode.X\newmain.c
+174D text1 CODE >2151:D:\codepic\mach1lopcode.X\newmain.c
+174E text1 CODE >2152:D:\codepic\mach1lopcode.X\newmain.c
+1752 text1 CODE >2153:D:\codepic\mach1lopcode.X\newmain.c
+1756 text1 CODE >2154:D:\codepic\mach1lopcode.X\newmain.c
+1756 text1 CODE >2155:D:\codepic\mach1lopcode.X\newmain.c
+1758 text1 CODE >2156:D:\codepic\mach1lopcode.X\newmain.c
+1759 text1 CODE >2157:D:\codepic\mach1lopcode.X\newmain.c
+175A text1 CODE >2158:D:\codepic\mach1lopcode.X\newmain.c
+175C text1 CODE >2159:D:\codepic\mach1lopcode.X\newmain.c
+175D text1 CODE >2146:D:\codepic\mach1lopcode.X\newmain.c
+175F text1 CODE >2146:D:\codepic\mach1lopcode.X\newmain.c
+1762 text1 CODE >2146:D:\codepic\mach1lopcode.X\newmain.c
+1765 text1 CODE >2146:D:\codepic\mach1lopcode.X\newmain.c
+1768 text1 CODE >2146:D:\codepic\mach1lopcode.X\newmain.c
+176B text1 CODE >2165:D:\codepic\mach1lopcode.X\newmain.c
+1771 text1 CODE >2166:D:\codepic\mach1lopcode.X\newmain.c
+1774 text1 CODE >2168:D:\codepic\mach1lopcode.X\newmain.c
+1776 text1 CODE >2169:D:\codepic\mach1lopcode.X\newmain.c
+1778 text1 CODE >2174:D:\codepic\mach1lopcode.X\newmain.c
+177B text1 CODE >2175:D:\codepic\mach1lopcode.X\newmain.c
+1783 text1 CODE >2176:D:\codepic\mach1lopcode.X\newmain.c
+1785 text1 CODE >2177:D:\codepic\mach1lopcode.X\newmain.c
+178D text1 CODE >2179:D:\codepic\mach1lopcode.X\newmain.c
+1794 text1 CODE >2180:D:\codepic\mach1lopcode.X\newmain.c
+1795 text1 CODE >2181:D:\codepic\mach1lopcode.X\newmain.c
+1798 text1 CODE >2185:D:\codepic\mach1lopcode.X\newmain.c
+179A text1 CODE >2186:D:\codepic\mach1lopcode.X\newmain.c
+179B text1 CODE >2185:D:\codepic\mach1lopcode.X\newmain.c
+179D text1 CODE >2186:D:\codepic\mach1lopcode.X\newmain.c
+17A1 text1 CODE >2187:D:\codepic\mach1lopcode.X\newmain.c
+17A2 text1 CODE >2188:D:\codepic\mach1lopcode.X\newmain.c
+17A4 text1 CODE >2187:D:\codepic\mach1lopcode.X\newmain.c
+17A6 text1 CODE >2188:D:\codepic\mach1lopcode.X\newmain.c
+17A8 text1 CODE >2190:D:\codepic\mach1lopcode.X\newmain.c
+17AA text1 CODE >2196:D:\codepic\mach1lopcode.X\newmain.c
+17AB text1 CODE >2055:D:\codepic\mach1lopcode.X\newmain.c
+17AB text1 CODE >2057:D:\codepic\mach1lopcode.X\newmain.c
+17AD text1 CODE >2058:D:\codepic\mach1lopcode.X\newmain.c
+17B0 text1 CODE >2059:D:\codepic\mach1lopcode.X\newmain.c
+17B1 text1 CODE >2061:D:\codepic\mach1lopcode.X\newmain.c
+17B2 text1 CODE >2059:D:\codepic\mach1lopcode.X\newmain.c
+17B3 text1 CODE >2061:D:\codepic\mach1lopcode.X\newmain.c
+17B6 text1 CODE >2062:D:\codepic\mach1lopcode.X\newmain.c
+17C0 text1 CODE >2063:D:\codepic\mach1lopcode.X\newmain.c
+17C4 text1 CODE >2064:D:\codepic\mach1lopcode.X\newmain.c
+17D8 text1 CODE >2064:D:\codepic\mach1lopcode.X\newmain.c
+17DB text1 CODE >2065:D:\codepic\mach1lopcode.X\newmain.c
+17DF text1 CODE >2067:D:\codepic\mach1lopcode.X\newmain.c
+17E2 text1 CODE >2069:D:\codepic\mach1lopcode.X\newmain.c
+17E4 text1 CODE >2070:D:\codepic\mach1lopcode.X\newmain.c
+17E6 text1 CODE >2071:D:\codepic\mach1lopcode.X\newmain.c
+17E8 text1 CODE >2073:D:\codepic\mach1lopcode.X\newmain.c
+17E8 text1 CODE >2075:D:\codepic\mach1lopcode.X\newmain.c
+17EA text1 CODE >2076:D:\codepic\mach1lopcode.X\newmain.c
+17EB text1 CODE >2077:D:\codepic\mach1lopcode.X\newmain.c
+17EE text1 CODE >2081:D:\codepic\mach1lopcode.X\newmain.c
+17F5 text1 CODE >2083:D:\codepic\mach1lopcode.X\newmain.c
+17F7 text1 CODE >2084:D:\codepic\mach1lopcode.X\newmain.c
+9B0 maintext CODE >2615:D:\codepic\mach1lopcode.X\newmain.c
+9B0 maintext CODE >2619:D:\codepic\mach1lopcode.X\newmain.c
+9B3 maintext CODE >2620:D:\codepic\mach1lopcode.X\newmain.c
+9B5 maintext CODE >2621:D:\codepic\mach1lopcode.X\newmain.c
+9B7 maintext CODE >2623:D:\codepic\mach1lopcode.X\newmain.c
+9BA maintext CODE >2624:D:\codepic\mach1lopcode.X\newmain.c
+9BC maintext CODE >2625:D:\codepic\mach1lopcode.X\newmain.c
+9BD maintext CODE >2626:D:\codepic\mach1lopcode.X\newmain.c
+9BF maintext CODE >2627:D:\codepic\mach1lopcode.X\newmain.c
+9C1 maintext CODE >2629:D:\codepic\mach1lopcode.X\newmain.c
+9C3 maintext CODE >2630:D:\codepic\mach1lopcode.X\newmain.c
+9C4 maintext CODE >2631:D:\codepic\mach1lopcode.X\newmain.c
+9C6 maintext CODE >2632:D:\codepic\mach1lopcode.X\newmain.c
+9C7 maintext CODE >2633:D:\codepic\mach1lopcode.X\newmain.c
+9C8 maintext CODE >2635:D:\codepic\mach1lopcode.X\newmain.c
+9CA maintext CODE >2638:D:\codepic\mach1lopcode.X\newmain.c
+9CC maintext CODE >2639:D:\codepic\mach1lopcode.X\newmain.c
+9D0 maintext CODE >2639:D:\codepic\mach1lopcode.X\newmain.c
+9E2 maintext CODE >2638:D:\codepic\mach1lopcode.X\newmain.c
+9E6 maintext CODE >2638:D:\codepic\mach1lopcode.X\newmain.c
+9E8 maintext CODE >2640:D:\codepic\mach1lopcode.X\newmain.c
+9ED maintext CODE >2643:D:\codepic\mach1lopcode.X\newmain.c
+9EE maintext CODE >2641:D:\codepic\mach1lopcode.X\newmain.c
+9EF maintext CODE >2642:D:\codepic\mach1lopcode.X\newmain.c
+9F0 maintext CODE >2643:D:\codepic\mach1lopcode.X\newmain.c
+9F1 maintext CODE >2644:D:\codepic\mach1lopcode.X\newmain.c
+9F2 maintext CODE >2645:D:\codepic\mach1lopcode.X\newmain.c
+9F4 maintext CODE >2646:D:\codepic\mach1lopcode.X\newmain.c
+9F6 maintext CODE >2647:D:\codepic\mach1lopcode.X\newmain.c
+9F8 maintext CODE >2648:D:\codepic\mach1lopcode.X\newmain.c
+9FA maintext CODE >2649:D:\codepic\mach1lopcode.X\newmain.c
+9FB maintext CODE >2650:D:\codepic\mach1lopcode.X\newmain.c
+9FD maintext CODE >2651:D:\codepic\mach1lopcode.X\newmain.c
+9FE maintext CODE >2653:D:\codepic\mach1lopcode.X\newmain.c
+A03 maintext CODE >2654:D:\codepic\mach1lopcode.X\newmain.c
+A08 maintext CODE >2656:D:\codepic\mach1lopcode.X\newmain.c
+A0B maintext CODE >2657:D:\codepic\mach1lopcode.X\newmain.c
+A0D maintext CODE >2658:D:\codepic\mach1lopcode.X\newmain.c
+A0E maintext CODE >2659:D:\codepic\mach1lopcode.X\newmain.c
+A0F maintext CODE >2662:D:\codepic\mach1lopcode.X\newmain.c
+A14 maintext CODE >2664:D:\codepic\mach1lopcode.X\newmain.c
+A19 maintext CODE >2667:D:\codepic\mach1lopcode.X\newmain.c
+A1E maintext CODE >2668:D:\codepic\mach1lopcode.X\newmain.c
+A27 maintext CODE >2669:D:\codepic\mach1lopcode.X\newmain.c
+A2A maintext CODE >2670:D:\codepic\mach1lopcode.X\newmain.c
+A2F maintext CODE >2672:D:\codepic\mach1lopcode.X\newmain.c
+A31 maintext CODE >2673:D:\codepic\mach1lopcode.X\newmain.c
+A33 maintext CODE >2674:D:\codepic\mach1lopcode.X\newmain.c
+A35 maintext CODE >2675:D:\codepic\mach1lopcode.X\newmain.c
+A37 maintext CODE >2676:D:\codepic\mach1lopcode.X\newmain.c
+A38 maintext CODE >2678:D:\codepic\mach1lopcode.X\newmain.c
+A3D maintext CODE >2679:D:\codepic\mach1lopcode.X\newmain.c
+A42 maintext CODE >2683:D:\codepic\mach1lopcode.X\newmain.c
+A43 maintext CODE >2681:D:\codepic\mach1lopcode.X\newmain.c
+A44 maintext CODE >2682:D:\codepic\mach1lopcode.X\newmain.c
+A45 maintext CODE >2683:D:\codepic\mach1lopcode.X\newmain.c
+A47 maintext CODE >2688:D:\codepic\mach1lopcode.X\newmain.c
+A4E maintext CODE >2689:D:\codepic\mach1lopcode.X\newmain.c
+A51 maintext CODE >2692:D:\codepic\mach1lopcode.X\newmain.c
+A5D maintext CODE >2695:D:\codepic\mach1lopcode.X\newmain.c
+A5E maintext CODE >2694:D:\codepic\mach1lopcode.X\newmain.c
+A5F maintext CODE >2695:D:\codepic\mach1lopcode.X\newmain.c
+A61 maintext CODE >2696:D:\codepic\mach1lopcode.X\newmain.c
+A62 maintext CODE >2698:D:\codepic\mach1lopcode.X\newmain.c
+A69 maintext CODE >2702:D:\codepic\mach1lopcode.X\newmain.c
+A6C maintext CODE >2704:D:\codepic\mach1lopcode.X\newmain.c
+A77 maintext CODE >2705:D:\codepic\mach1lopcode.X\newmain.c
+A7A maintext CODE >2706:D:\codepic\mach1lopcode.X\newmain.c
+A7B maintext CODE >2707:D:\codepic\mach1lopcode.X\newmain.c
+A7C maintext CODE >2708:D:\codepic\mach1lopcode.X\newmain.c
+A7E maintext CODE >2709:D:\codepic\mach1lopcode.X\newmain.c
+A80 maintext CODE >2710:D:\codepic\mach1lopcode.X\newmain.c
+A85 maintext CODE >2714:D:\codepic\mach1lopcode.X\newmain.c
+A89 maintext CODE >2716:D:\codepic\mach1lopcode.X\newmain.c
+A8A maintext CODE >2717:D:\codepic\mach1lopcode.X\newmain.c
+A95 maintext CODE >2717:D:\codepic\mach1lopcode.X\newmain.c
+A9D maintext CODE >2717:D:\codepic\mach1lopcode.X\newmain.c
+A9F maintext CODE >2717:D:\codepic\mach1lopcode.X\newmain.c
+AA1 maintext CODE >2719:D:\codepic\mach1lopcode.X\newmain.c
+AA2 maintext CODE >2720:D:\codepic\mach1lopcode.X\newmain.c
+AA7 maintext CODE >2725:D:\codepic\mach1lopcode.X\newmain.c
+AAB maintext CODE >2727:D:\codepic\mach1lopcode.X\newmain.c
+AAC maintext CODE >2729:D:\codepic\mach1lopcode.X\newmain.c
+AAF maintext CODE >2730:D:\codepic\mach1lopcode.X\newmain.c
+AB0 maintext CODE >2733:D:\codepic\mach1lopcode.X\newmain.c
+AB3 maintext CODE >2735:D:\codepic\mach1lopcode.X\newmain.c
+AB7 maintext CODE >2736:D:\codepic\mach1lopcode.X\newmain.c
+AB9 maintext CODE >2738:D:\codepic\mach1lopcode.X\newmain.c
+ABE maintext CODE >2742:D:\codepic\mach1lopcode.X\newmain.c
+AC2 maintext CODE >2744:D:\codepic\mach1lopcode.X\newmain.c
+AC5 maintext CODE >2745:D:\codepic\mach1lopcode.X\newmain.c
+AC7 maintext CODE >2746:D:\codepic\mach1lopcode.X\newmain.c
+AC7 maintext CODE >2748:D:\codepic\mach1lopcode.X\newmain.c
+AC9 maintext CODE >2749:D:\codepic\mach1lopcode.X\newmain.c
+AD2 maintext CODE >2750:D:\codepic\mach1lopcode.X\newmain.c
+AD7 maintext CODE >2752:D:\codepic\mach1lopcode.X\newmain.c
+AD7 maintext CODE >2754:D:\codepic\mach1lopcode.X\newmain.c
+ADC maintext CODE >2756:D:\codepic\mach1lopcode.X\newmain.c
+AE1 maintext CODE >2757:D:\codepic\mach1lopcode.X\newmain.c
+AE6 maintext CODE >2758:D:\codepic\mach1lopcode.X\newmain.c
+AEB maintext CODE >2760:D:\codepic\mach1lopcode.X\newmain.c
+AEE maintext CODE >2763:D:\codepic\mach1lopcode.X\newmain.c
+AEF maintext CODE >2762:D:\codepic\mach1lopcode.X\newmain.c
+AF0 maintext CODE >2763:D:\codepic\mach1lopcode.X\newmain.c
+AF2 maintext CODE >2766:D:\codepic\mach1lopcode.X\newmain.c
+AF6 maintext CODE >2769:D:\codepic\mach1lopcode.X\newmain.c
+AF7 maintext CODE >2768:D:\codepic\mach1lopcode.X\newmain.c
+AF8 maintext CODE >2769:D:\codepic\mach1lopcode.X\newmain.c
+AF9 maintext CODE >2773:D:\codepic\mach1lopcode.X\newmain.c
+B01 maintext CODE >2778:D:\codepic\mach1lopcode.X\newmain.c
+B05 maintext CODE >2780:D:\codepic\mach1lopcode.X\newmain.c
+B06 maintext CODE >2781:D:\codepic\mach1lopcode.X\newmain.c
+B0B maintext CODE >2783:D:\codepic\mach1lopcode.X\newmain.c
+B13 maintext CODE >2774:D:\codepic\mach1lopcode.X\newmain.c
+B16 maintext CODE >2778:D:\codepic\mach1lopcode.X\newmain.c
+B17 maintext CODE >2788:D:\codepic\mach1lopcode.X\newmain.c
+B1B maintext CODE >2790:D:\codepic\mach1lopcode.X\newmain.c
+B1C maintext CODE >2791:D:\codepic\mach1lopcode.X\newmain.c
+802 clrtext CODE >1914:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+802 clrtext CODE >1915:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+803 clrtext CODE >1916:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+803 clrtext CODE >1917:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+804 clrtext CODE >1918:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+805 clrtext CODE >1919:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+806 clrtext CODE >1920:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+807 clrtext CODE >1921:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+808 clrtext CODE >1922:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+809 clrtext CODE >1923:C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_1.s
+# %SYMTAB Section
+# An enumeration of all symbols in the program.
+# The beginning of the section is indicated by %SYMTAB.
+# Each line describes a single symbol as follows:
+#    <label> <value> [-]<load-adj> <class> <space> <psect> <file-name>
+# The value and load-adj are both in unqualified hexadecimal.
+# All other numeric values are in decimal.  The load-adj is the
+# quantity one needs to add to the symbol value in order to obtain the load
+# address of the symbol.  This value may be signed. If the symbol
+# was defined in a psect then <psect> will be "-". File-name
+# is the name of the object file in which the symbol was defined.
+%SYMTAB
+___latbits 2 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+___awdiv@counter 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+___lwmod@counter 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+LCD_InDong@dong 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Cam_Bien_Dong_Bo$167 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_Cam_Bien_Dong_Bo$168 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of_Cam_Bien_Dong_Bo 2A2A 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__Hspace_0 2000 0 ABS 0 - -
+__Hspace_1 1B0 0 ABS 0 - -
+__Hspace_2 0 0 ABS 0 - -
+__Hspace_3 0 0 ABS 0 - -
+__Hspace_4 400F 0 ABS 0 - -
+__end_of_Dat_Che_Do 29A2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+DS_Doc_Byte@d 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+DS_Doc_Byte@i 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_LCD_Chuoi$201 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Ghi_Ngay@d 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Ghi_Ngay@y 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_PERM 30C8 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_PWM_Map D00 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+Kiem_Tra_MK@i 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Heeprom_data 0 0 EEDATA 3 eeprom_data -
+__end_of_Tick_1s B08 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_Ve 208E 0 CODE 0 text30 dist/default/production\mach1lopcode.X.production.o
+PL2 3FE0 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+PL4 3E62 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+PL6 240A 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+PL8 1644 0 CODE 0 maintext dist/default/production\mach1lopcode.X.production.o
+_ms 26 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__L__absolute__ 0 0 ABS 0 __absolute__ -
+_Ngay_Max 265C 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+__Lstringtext 0 0 ABS 0 stringtext -
+Dieu_Khien_Quat@out 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DS_Ghi@reg 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+main@i DE 0 BANK1 1 cstackBANK1 dist/default/production\mach1lopcode.X.production.o
+main@k DD 0 BANK1 1 cstackBANK1 dist/default/production\mach1lopcode.X.production.o
+__Hstrings 0 0 ABS 0 strings -
+Doc_Phim@lap C3 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+Doc_Phim@now 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Do_Khoang_Cach@a0 5D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Do_Khoang_Cach@a1 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Do_Khoang_Cach@a2 59 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ve_MatKhau@i 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_NGAT 3A68 0 CODE 0 text82 dist/default/production\mach1lopcode.X.production.o
+_PEIE 5E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+___sp 0 0 STACK 2 stack C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+_dich 7A 0 COMMON 1 bssCOMMON dist/default/production\mach1lopcode.X.production.o
+_main 1360 0 CODE 0 maintext dist/default/production\mach1lopcode.X.production.o
+_spin D8 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+btemp 7E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+___stack_hi 0 0 STACK 2 stack C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+___stack_lo 0 0 STACK 2 stack C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+Chon_Muc@idx 60 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+start 18 0 CODE 0 init C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+Dat_Gio@tong 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__HbssCOMMON 0 0 ABS 0 bssCOMMON -
+__end_of_Ngay_Max 269A 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dong_Giua 1BF6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+DS_Dat@m 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+DS_Dat@v 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+DS_Ghi@d 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+?___wmul 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Do_1_Lan@t 53 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+LCD_Send@rs 78 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Ngay_Max@y 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_TIEU_DE 320C 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+Ve_DemNguoc@ic 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ap_Dung@n 58 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_LCD_4Bit F10 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+_LCD_Init DD0 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+_LCD_Send 8C8 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__Hpowerup 0 0 CODE 0 powerup -
+RTC_Cap_Nhat@diff 61 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@t_cu 5A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Ve_Danh_Sach 2E0C 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_LCD_InDong 442 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+___awmod@sign 77 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of_So_Muc 2E74 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+DS_Doc_Ram@v 78 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_Dong_Giua 1BC6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_4Bit F74 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_Init F10 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+intlevel0 0 0 ENTRY 0 functab C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+intlevel1 0 0 ENTRY 0 functab C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+intlevel2 0 0 ENTRY 0 functab C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+intlevel3 0 0 ENTRY 0 functab C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+intlevel4 0 0 ENTRY 0 functab C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+intlevel5 0 0 ENTRY 0 functab C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+__end_of_LCD_Send 90E 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__LbssCOMMON 0 0 ABS 0 bssCOMMON -
+___bmul@multiplicand 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Dat_Chuoi@vt 4D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_DS_Ket_Thuc 2C80 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+wtemp0 7E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+__Hfunctab 0 0 ENTRY 0 functab -
+__end_of_PWM_Set_Duty DD0 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_Kiem_Tra_MK 2A2A 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_Do_Nhiet_Do 3BB6 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_2So 1FCA 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_Bar FEA 0 CODE 0 text33 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_Gio 1EAA 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Dat_2So@v 78 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+___awdiv@sign 77 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Hclrtext 0 0 ABS 0 clrtext -
+Dat_Bar@i 54 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Gio@p 53 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Gio@s 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@lim 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@nho 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Dat_So@vt 54 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_dem_100 C1 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_Dat_Giua 1CFE 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_Dat_Ngay 1F2E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+LCD_InDong@i 56 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Do_1_Lan 3DC4 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+___wmul@multiplicand 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@i 6D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@l 6C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@r 6A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_ADCON0 1F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_ADCON1 9F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+Xu_Ly_Phim@k 62 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Xu_Ly_Phim@n 61 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___awdiv@dividend 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_RTC_Doc$335 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_RTC_Doc$337 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_RTC_Doc$338 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Canh_Bao 3B3C 0 CODE 0 text81 dist/default/production\mach1lopcode.X.production.o
+_dht_loi D6 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_nhap_mo 2D 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_Giua 1D54 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_Ngay 1F94 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_CCPR2L 1B 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_CF_MAX 30F0 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_CF_MIN 30FC 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of_Hieu_Ung_Che_Do 125E 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__end_of_Do_1_Lan 3E62 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+__Hpa_nodes0 0 0 ABS 0 pa_nodes0 -
+__end_of___bmul 2E28 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__end_of___wmul 1F2E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_DS_Dat 190E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_DS_Ghi 1842 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_Dat_So 1BF6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Khoi_Dong@stg 66 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Khoi_Dong@sub 65 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_quat_on 3D 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Canh_Bao 3BB6 0 CODE 0 text81 dist/default/production\mach1lopcode.X.production.o
+_Doc_Phim 3E7C 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+___lbdiv@dividend 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of_RTC_Doc 2BF4 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__end_of_RTC_Ghi 1842 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_Chuyen_Che_Do 28E2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+___lbmod@divisor 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Lmaintext 0 0 ABS 0 maintext -
+Chuyen_Che_Do@moi_auto 5E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___bmul@multiplier 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_InDong 4E4 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+___awdiv@divisor 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_LCD_XoaBuf F74 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+___lwmod@divisor 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of___awdiv 1DE0 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of___awmod 1090 0 CODE 0 text55 dist/default/production\mach1lopcode.X.production.o
+_DS_Ghi_Byte 3AC4 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+_Dieu_Khien_Quat$532 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of___lbdiv D78 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__end_of___lbmod 992 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__end_of___lwdiv 1CB4 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of___lwmod 1CFE 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@c2 63 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@d1 6B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@d2 64 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@t1 65 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Che_Do@t2 67 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Doc_Phim 3FC4 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+_OPTION_REG 81 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+___stackhi 0 0 ABS 0 - C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+___stacklo 0 0 ABS 0 - C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+Hieu_Ung_Che_Do@tu_dong 69 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_DemNguoc 208E 0 CODE 0 text30 dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_Xoa A16 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+Ngay_Max@mo 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Lpa_nodes0 0 0 ABS 0 pa_nodes0 -
+_DHT_Cho 3CEA 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+_DHT_Doc 3BF8 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+_Doi_Quat B08 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_Do_Khoang_Cach 3D14 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+___lwdiv@quotient 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+PWM_Set_Duty@v 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_LCD_Ve 2006 0 CODE 0 text30 dist/default/production\mach1lopcode.X.production.o
+__end_of_Xoa_Buf 442 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Khoi_Dong@i 68 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Nhap$450 59 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Nhap$451 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___lwmod@dividend 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+LCD_Chuoi@s 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+start_initialization 1E 0 CODE 0 cinit dist/default/production\mach1lopcode.X.production.o
+__end_of_Doi_Quat B3C 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_Chon_Muc 2E74 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+Ve_Chinh@t 59 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Che_Do 1090 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+_Xet_Nguoi_Gan A40 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_PWM_Map$403 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of_Chon_Muc 2F56 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL2 3FF2 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL4 3E7C 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL6 241C 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL8 1654 0 CODE 0 maintext dist/default/production\mach1lopcode.X.production.o
+_quat_kick CF 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+clear_ram0 1004 0 CODE 0 clrtext dist/default/production\mach1lopcode.X.production.o
+__pcstackBANK0 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__pcstackBANK1 DD 0 BANK1 1 cstackBANK1 dist/default/production\mach1lopcode.X.production.o
+_DS_Thu_Chan 2382 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+_TMR1ON 80 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TMR2IE 461 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TMR2IF 61 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_So_Muc 2E4A 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@bc 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@mn 4C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@mx 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_TRISA0 428 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TRISC1 439 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+__end_of_Ve_ThongBao 1C6 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_Den_Canh_Bao$542 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_co_hen_gio 35 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Hieu_Ung_Khoi_Dong 8C8 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_hen_gio 22 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_RTC_Ghi_Ngay 1654 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_XoaBuf F98 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+__end_of_Ap_Dung 1800 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_DS_PERM 30A4 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_Chuyen_Che_Do$247 5C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___lbdiv@counter 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_quat_tu_dong 39 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+DS_Doc_Ram@lenh_doc 77 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__end_of_LCD_Chuoi 9F2 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_Tick_1s A9C 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+___int_sp 0 0 STACK 2 stack C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+__end_of_LCD_Ky_Tu 1292 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+DS_Bat_Dau@i 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Hbank0 0 0 ABS 0 bank0 -
+__Hbank1 0 0 ABS 0 bank1 -
+__Hbank2 0 0 ABS 0 bank2 -
+__Hbank3 0 0 ABS 0 bank3 -
+__Hcinit 5A 0 CODE 0 cinit -
+__end_of_Do_Khoang_Cach 3DC4 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Khoi_Dong$219 5C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Khoi_Dong$220 61 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Khoi_Dong$221 5E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Khoi_Dong$222 63 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_symbol 30A4 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_DS_Doc_Ram 23E8 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__Hstack 0 0 STACK 2 stack -
+__stringbase 3024 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+LCD_Chuoi@col 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+LCD_Chuoi@row 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___lwdiv@counter 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Dat_Dong_Ho 1EAA 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_LCD_InDong$287 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DS_Ghi_Byte@d 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+DS_Ghi_Byte@i 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Ve_Danh_Sach@st 5C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Hmaintext 0 0 ABS 0 maintext -
+Dieu_Khien_Quat@d 53 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Quet_Cong_Nghe 1292 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+_auto_ep D1 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+Dat_Bar@cells 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Hcommon 0 0 ABS 0 common -
+__Hconfig 4010 0 CONFIG 4 config -
+Bin2Bcd@v 4D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Bar@steps 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+?_Do_Khoang_Cach 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Lbank0 0 0 ABS 0 bank0 -
+__Lbank1 0 0 ABS 0 bank1 -
+__Lbank2 0 0 ABS 0 bank2 -
+__Lbank3 0 0 ABS 0 bank3 -
+__Lcinit 1E 0 CODE 0 cinit -
+?_Do_1_Lan 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Chuyen_Che_Do@m 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Chuyen_Che_Do@q 5A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Lstack 0 0 STACK 2 stack -
+Dong_Giua@d 5A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dong_Giua@s 57 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Vao_Nhap@d 79 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_LCD_Chuoi 992 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_LCD_Ky_Tu 125E 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+Dat_Chuoi@s 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ve_ThongBao@ic 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Khoi_Dong 4E4 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__Habs1 0 0 ABS 0 abs1 -
+__Hcode 0 0 ABS 0 code -
+__Hheap 0 0 HEAP 7 heap -
+__Hinit 18 0 CODE 0 init -
+__Hsfr0 0 0 ABS 0 sfr0 -
+__Hsfr1 0 0 ABS 0 sfr1 -
+__Hsfr2 0 0 ABS 0 sfr2 -
+__Hsfr3 0 0 ABS 0 sfr3 -
+__Hsivt 18 0 CODE 0 sivt -
+__Htext 0 0 ABS 0 text -
+_Ve_MatKhau 1A9A 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__Labs1 0 0 ABS 0 abs1 -
+__Lcode 0 0 ABS 0 code -
+__Lheap 0 0 HEAP 7 heap -
+__Linit 18 0 CODE 0 init -
+__Lsfr0 0 0 ABS 0 sfr0 -
+__Lsfr1 0 0 ABS 0 sfr1 -
+__Lsfr2 0 0 ABS 0 sfr2 -
+__Lsfr3 0 0 ABS 0 sfr3 -
+__Lsivt 18 0 CODE 0 sivt -
+__Ltext 0 0 ABS 0 text -
+___bmul 2E0C 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+___wmul 1EFC 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Vao_Nhap@cha 78 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__LcstackBANK0 0 0 ABS 0 cstackBANK0 -
+__LcstackBANK1 0 0 ABS 0 cstackBANK1 -
+DHT_Cho@t 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+DHT_Doc@b 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DHT_Doc@d 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DHT_Doc@i 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DHT_Doc@j 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Xoa_Buf@i 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Doc_Phim@k 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__HcstackCOMMON 0 0 ABS 0 cstackCOMMON -
+_Dat_Che_Do$172 57 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_duty_hien_tai 37 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+PL10 1FCA 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+PL12 2FF0 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+PL14 1FD8 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+PL16 FEA 0 CODE 0 text33 dist/default/production\mach1lopcode.X.production.o
+PL18 2260 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+PL20 1FE6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+PL22 A16 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+PL24 1332 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+PL26 1340 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+PL28 1350 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+PL30 3B22 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+PL32 3FF2 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+PL34 226E 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+PL36 269A 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+PL38 A26 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+PL40 1FF6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+PL42 A34 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+PL44 3B30 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+_Bao CEE 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_GIE 5F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_PR2 92 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RA0 28 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RA1 29 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RA2 2A 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RA3 2B 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RA4 2C 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RA5 2D 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RB1 31 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RC0 38 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RC1 39 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RC3 3B 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RC5 3D 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RC6 3E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RC7 3F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD1 41 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD2 42 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD3 43 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD4 44 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD5 45 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD6 46 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RD7 47 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_RE0 48 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TEN 3110 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__S0 2000 0 ABS 0 - -
+__S1 1B0 0 ABS 0 - -
+__S3 0 0 ABS 0 - -
+_buf A0 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_cfg B1 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+Dat_Dong_Ho@vt 58 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_So@i 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_So@v 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_So@w 53 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Den_Canh_Bao 3A24 0 CODE 0 text80 dist/default/production\mach1lopcode.X.production.o
+_LCD_Ky_Tu$196 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_ngay_ok 40 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+Doc_Phim@k_cur 28 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+PWM_Set_Duty@duty 4C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DHT_Cho@muc 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Khoi_Dong@stg_cu 60 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Init@lan 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_bz_cnt 36 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_bz_hen CE 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_Ve_Chinh$418 5A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Chinh$420 5C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Chinh$422 5E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_can_ve C7 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+saved_w 7E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_che_do 3E 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Chuyen_Che_Do 2944 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+Dat_2So@vt 79 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_dem_kc D3 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_dem_nd D4 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_Dat_2So 1F94 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_Dat_Bar F98 0 CODE 0 text33 dist/default/production\mach1lopcode.X.production.o
+_Dat_Gio 1DE0 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_rtc_bad DA 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_rtc_err D9 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_dht_ok D7 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_ds_clk 29 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_ds_rst C5 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_flag_100ms DC 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_DS_Doc_Byte 2BF4 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+Doc_Phim@t_scan BB 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_Dieu_Chinh 241C 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+_fc_dem 49 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Quet_Cong_Nghe 1332 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_Ket_Thuc 2CC2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL10 1FD8 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL12 3000 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL14 1FE6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL16 FF8 0 CODE 0 text33 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL18 226E 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL20 1FF6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL22 A26 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL24 1340 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL26 1350 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL28 1360 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL30 3B30 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL32 4000 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL34 227C 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL36 26A8 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL38 A34 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL40 2000 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL42 A40 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__end_ofPL44 3B3C 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+__end_of_Bao D00 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__end_of_TEN 320C 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+Hieu_Ung_Khoi_Dong@cell 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_Doc_Ram 240A 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__end_of_RTC_Ghi_Ngay 169E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_Kiem_Tra_MK 2AB4 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__Lintentry 8 0 CODE 0 intentry -
+__end_of_Do_Nhiet_Do 3BF8 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__stringtab 3000 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+reset_vec 0 0 CODE 0 reset_vec C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+__end_of_Bcd2Bin 2C80 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_MAT_KHAU 3108 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+ltemp0a 80 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+LCD_XoaBuf@i 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__LbssBANK0 0 0 ABS 0 bssBANK0 -
+__LbssBANK1 0 0 ABS 0 bssBANK1 -
+__LbssBANK3 0 0 ABS 0 bssBANK3 -
+Canh_Bao@cb 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Bao@loai 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Ve_Nhap@v 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___awmod@counter 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_RTC_Doc 2AB4 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_RTC_Ghi 1800 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_MAT_KHAU 3110 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of_Ve_Nhap 424 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__end_of_Ve_MatKhau 1BC6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+_mk_buf B7 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_mk_cur 31 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_mk_len 32 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_mk_loi C9 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_mk_sai CA 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+__end_of_CF_BUOC 30F0 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of_Xet_Nguoi_Gan A9C 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext10 185C 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext11 265C 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+__ptext12 A40 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext13 A9C 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext14 2944 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext15 29A2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext16 227C 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__ptext17 2322 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__ptext18 2382 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__ptext19 1842 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext20 3AC4 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+__ptext21 23E8 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__ptext22 20F0 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+__ptext23 2AB4 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext24 2C80 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext25 2BF4 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext26 1886 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext27 190E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext28 2C6C 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext29 3A0C 0 CODE 0 text29 dist/default/production\mach1lopcode.X.production.o
+__ptext30 2006 0 CODE 0 text30 dist/default/production\mach1lopcode.X.production.o
+__ptext31 5A 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext32 1C6 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext33 F98 0 CODE 0 text33 dist/default/production\mach1lopcode.X.production.o
+__ptext34 1A9A 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext35 208E 0 CODE 0 text30 dist/default/production\mach1lopcode.X.production.o
+__ptext36 1BC6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext37 1CFE 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext38 2CC2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext39 2E0C 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext40 2E4A 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext41 2E28 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext42 1926 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext43 424 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext44 442 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext45 1BF6 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext46 1F2E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext47 1F94 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext48 1EAA 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext49 1DE0 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext50 1CB4 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext51 90E 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext52 DD0 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+__ptext53 4E4 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext54 95A 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext55 1014 0 CODE 0 text55 dist/default/production\mach1lopcode.X.production.o
+__ptext56 1D54 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext57 992 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext58 1090 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__ptext59 1292 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__ptext60 125E 0 CODE 0 text58 dist/default/production\mach1lopcode.X.production.o
+__ptext61 9F2 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext62 F74 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+__ptext63 8C8 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+__ptext64 F10 0 CODE 0 text52 dist/default/production\mach1lopcode.X.production.o
+__ptext65 B08 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext66 B3C 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext67 D78 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext68 1EFC 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext69 D00 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext70 D40 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext71 CEE 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+__ptext72 3E7C 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+__ptext73 3FC4 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+__ptext74 3BB6 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__ptext75 3BF8 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__ptext76 3CEA 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__ptext77 3D14 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+__ptext78 3DC4 0 CODE 0 text77 dist/default/production\mach1lopcode.X.production.o
+__ptext79 1C5E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext80 3A24 0 CODE 0 text80 dist/default/production\mach1lopcode.X.production.o
+__ptext81 3B3C 0 CODE 0 text81 dist/default/production\mach1lopcode.X.production.o
+__ptext82 3A68 0 CODE 0 text82 dist/default/production\mach1lopcode.X.production.o
+_RTC_Dat_Chan 2322 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+_nhap_d 2E 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_nhap_y 2C 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+___awdiv 1D54 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+___awmod 1014 0 CODE 0 text55 dist/default/production\mach1lopcode.X.production.o
+___lbdiv D40 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+___lbmod 95A 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+___lwdiv 1C5E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+___lwmod 1CB4 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__pmaintext 1360 0 CODE 0 maintext dist/default/production\mach1lopcode.X.production.o
+__end_of_Bin2Bcd 1886 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Ve_Nhap@mn 61 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ve_Nhap@mx 5D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Lcommon 0 0 ABS 0 common -
+__Lconfig 0 0 CONFIG 4 config -
+_LCD_Xoa 9F2 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+___wmul@multiplier 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_DS_Thu_Chan$354 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___lbdiv@divisor 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Dieu_Khien_Quat@duty 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_RTC_Cap_Nhat 20F0 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+_rtc_mo 43 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_ok 41 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_Ghi_Byte 3B22 0 CODE 0 text20 dist/default/production\mach1lopcode.X.production.o
+__end_of_Den_Canh_Bao 3A68 0 CODE 0 text80 dist/default/production\mach1lopcode.X.production.o
+_Xoa_Buf 424 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+___lwdiv@divisor 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@ok_cu 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@t_moi 5C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_symbol 3024 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of_PWM_Map D40 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_tb_cnt 33 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_tg_pos 2B 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Bar@vt 53 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dieu_Chinh 265C 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+__end_of_Ve_DemNguoc 20F0 0 CODE 0 text30 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@n 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Che_Do$237 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Che_Do$238 5D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Che_Do$239 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Hieu_Ung_Che_Do$240 61 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+PWM_Map@d 78 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_DS_Bat_Dau 1886 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of__stringtab 3024 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_Xu_Ly_Phim 26A8 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@mo0 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DS_Thu_Chan@a 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+DS_Thu_Chan@b 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Lspace_0 0 0 ABS 0 - -
+__Lspace_1 0 0 ABS 0 - -
+__Lspace_2 0 0 ABS 0 - -
+__Lspace_3 0 0 ABS 0 - -
+__Lspace_4 0 0 ABS 0 - -
+Hieu_Ung_Khoi_Dong@pc 69 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__pbssCOMMON 7A 0 COMMON 1 bssCOMMON dist/default/production\mach1lopcode.X.production.o
+LCD_Send@data 4D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+LCD_4Bit@n 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__HcstackBANK0 0 0 ABS 0 cstackBANK0 -
+__HcstackBANK1 0 0 ABS 0 cstackBANK1 -
+Ve_Nhap@col 58 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Canh_Bao$540 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Lend_init 18 0 CODE 0 end_init -
+Dat_Gio@vt 57 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Giua@n 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Giua@s 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Chuyen_Che_Do@cu_auto 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__LcstackCOMMON 0 0 ABS 0 cstackCOMMON -
+_KD_STAGE 32CC 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+end_of_initialization 52 0 CODE 0 cinit dist/default/production\mach1lopcode.X.production.o
+_duty_pwm D0 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+__Hintentry 18 0 CODE 0 intentry -
+__end_of_TIEU_DE 32CC 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__Lstrings 0 0 ABS 0 strings -
+_RTC_Init 227C 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+___awdiv@quotient 78 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+?___awdiv 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+?___awmod 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+___lwdiv@dividend 4C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Vao_Nhap 2F56 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+?___lwdiv 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+?___lwmod 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_Ap_Dung 169E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Ve_Danh_Sach@idx 69 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ve_Danh_Sach@top 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Ngay@vt 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ve_Danh_Sach@base 5A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_KD_STAGE 336C 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__Hreset_vec 6 0 CODE 0 reset_vec -
+__end_of_DS_Thu_Chan 23E8 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__HbssBANK0 0 0 ABS 0 bssBANK0 -
+__HbssBANK1 0 0 ABS 0 bssBANK1 -
+__HbssBANK3 0 0 ABS 0 bssBANK3 -
+___awmod@dividend 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Ve_Danh_Sach@n 67 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Ve_Danh_Sach@r 68 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_RTC_Dat_Chan 2382 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+Dieu_Chinh@tang 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Do_Khoang_Cach@tmp 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_RTC_Init 2322 0 CODE 0 text16 dist/default/production\mach1lopcode.X.production.o
+__end_of_Vao_Nhap 2FF0 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+RTC_Doc@mo 4C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__ptext1 26A8 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext2 2A2A 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext3 241C 0 CODE 0 text3 dist/default/production\mach1lopcode.X.production.o
+__ptext4 2E74 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext5 2F56 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext6 28E2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__ptext7 169E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext8 1654 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__ptext9 1800 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@d0 5E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@dm 53 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@h0 59 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@m0 58 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@s0 57 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Cap_Nhat@y0 60 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Ghi_Ngay@mo 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+___lbdiv@quotient 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+DHT_Doc@ok 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ngay_Max$496 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Dong_Giua@ic 59 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Chinh 1926 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+___lbmod@dividend 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Lpowerup 0 0 CODE 0 powerup -
+__Leeprom_data 0 0 EEDATA 3 eeprom_data -
+__pstringtext 3000 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+Quet_Cong_Nghe@i 57 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Quet_Cong_Nghe@j 56 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__H__absolute__ 0 0 ABS 0 __absolute__ -
+__end_of_RTC_Cap_Nhat 2260 0 CODE 0 text22 dist/default/production\mach1lopcode.X.production.o
+RTC_Doc@d 4B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Doc@h 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Doc@m 4A 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Doc@s 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Doc@y 4D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_Dong_Ho 1EFC 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+RTC_Ghi@h 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+RTC_Ghi@m 51 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dieu_Khien_Quat CEE 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_Ve_ThongBao$471 5B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_ThongBao$476 5D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__Lreset_vec 0 0 CODE 0 reset_vec -
+__end_of_DS_Bat_Dau 190E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+RTC_Init@p 57 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Ve_Chinh 1A9A 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_Xu_Ly_Phim 28E2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+___heap_hi 0 0 ABS 0 - C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+___heap_lo 0 0 ABS 0 - C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+RTC_Cap_Nhat@ngay_cu 56 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Cam_Bien_Dong_Bo 29A2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_buoc_gio 30C8 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of__initialization 52 0 CODE 0 cinit dist/default/production\mach1lopcode.X.production.o
+___awmod@divisor 72 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+RTC_Dat_Chan@p 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Lfunctab 0 0 ENTRY 0 functab -
+_man_cha C8 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+Kiem_Tra_MK@dung 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Doc_Phim@t0 BD 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+Doc_Phim@st C4 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+DS_Bat_Dau@lenh 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+__Lclrtext 0 0 ABS 0 clrtext -
+__end_of_buoc_gio 30D8 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+LCD_Ky_Tu@c 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_dong_lcd 190 0 BANK3 1 bssBANK3 dist/default/production\mach1lopcode.X.production.o
+_nhap_val 20 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_Chuoi 95A 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_Dat_Che_Do 2944 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+Dieu_Khien_Quat@cu 4F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__pcstackCOMMON 70 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+wtemp0a 7F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+LCD_Ky_Tu@col 4E 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+LCD_Ky_Tu@row 50 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Bcd2Bin@b 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_PWM_Init 3A0C 0 CODE 0 text29 dist/default/production\mach1lopcode.X.production.o
+__Hend_init 1E 0 CODE 0 end_init -
+___lbmod@rem 4C 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_cb_kc_on 3C 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_cb_nd_on 3B 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+Quet_Cong_Nghe@cham 55 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_NGAT 3AC4 0 CODE 0 text82 dist/default/production\mach1lopcode.X.production.o
+__end_of_main 1644 0 CODE 0 maintext dist/default/production\mach1lopcode.X.production.o
+__end_of_CF_MD 30E4 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of_Co_So 2E4A 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+LCD_Init@i 52 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_CF_MD 30D8 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_Co_So 2E28 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_PORTA 5 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_PORTB 6 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_PORTC 7 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_PORTD 8 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_PORTE 9 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_T1CON 10 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_T2CON 12 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TMR1H F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TMR1L E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TRISA 85 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TRISB 86 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TRISC 87 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TRISD 88 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_TRISE 89 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_T_cho 48 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_PWM_Init 3A24 0 CODE 0 text29 dist/default/production\mach1lopcode.X.production.o
+__end_of_DHT_Cho 3D14 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__end_of_DHT_Doc 3CEA 0 CODE 0 text74 dist/default/production\mach1lopcode.X.production.o
+__Hram 0 0 ABS 0 ram -
+__Lram 0 0 ABS 0 ram -
+Hieu_Ung_Khoi_Dong@steps 67 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_bz_kc CD 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_bz_mk CC 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+interrupt_function 8 0 CODE 0 intentry dist/default/production\mach1lopcode.X.production.o
+_dht_t D5 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_ds_io 2A 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_hu_cm C6 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_kc_en D2 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_kc_vp CB 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_nd_en 3A 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_d 44 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_h 47 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_m 46 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_s 45 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_rtc_y 42 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_Dieu_Khien_Quat B3C 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+_t_vay BF 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+_tb_im 38 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_Bcd2Bin 2C6C 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_Doc_Byte 2C6C 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+_mk_khoa 30 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_Dat_Chuoi 90E 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_CCP2CON 1D 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+__pintentry 8 0 CODE 0 intentry dist/default/production\mach1lopcode.X.production.o
+__end_of_Quet_Phim 3FE0 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+Cam_Bien_Dong_Bo@kc 75 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+Cam_Bien_Dong_Bo@nd 74 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_nhiet_do 3F 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+LCD_InDong@kt 54 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Danh_Sach 2CC2 0 CODE 0 text1 dist/default/production\mach1lopcode.X.production.o
+__initialization 1E 0 CODE 0 cinit dist/default/production\mach1lopcode.X.production.o
+___bmul@product 73 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+btemp0 7E 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+btemp1 7F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+_tb_loai 34 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_CF_MAX 30FC 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__end_of_CF_MIN 3108 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+__pbssBANK0 20 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+__pbssBANK1 A0 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+__pbssBANK3 190 0 BANK3 1 bssBANK3 dist/default/production\mach1lopcode.X.production.o
+_khoang_cach 24 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_man_hinh 7B 0 COMMON 1 bssCOMMON dist/default/production\mach1lopcode.X.production.o
+_Ve_Nhap 1C6 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+_co_ngat DB 0 BANK1 1 bssBANK1 dist/default/production\mach1lopcode.X.production.o
+__Hstringtext 0 0 ABS 0 stringtext -
+_CF_BUOC 30E4 0 STRCODE 0 stringtext dist/default/production\mach1lopcode.X.production.o
+_con_tro 2F 0 BANK0 1 bssBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Danh_Sach$434 5D 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Danh_Sach$435 5F 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Danh_Sach$436 61 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Danh_Sach$437 63 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Ve_Danh_Sach$441 65 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_Dat 1926 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+__end_of_DS_Ghi 185C 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+___wmul@product 76 0 COMMON 1 cstackCOMMON dist/default/production\mach1lopcode.X.production.o
+_Ve_ThongBao 5A 0 CODE 0 text31 dist/default/production\mach1lopcode.X.production.o
+RTC_Init@found 56 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+__end_of_Dat_So 1C5E 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+ttemp0a 7F 0 ABS 0 - dist/default/production\mach1lopcode.X.production.o
+___lbmod@counter 4B 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_Bin2Bcd 185C 0 CODE 0 text8 dist/default/production\mach1lopcode.X.production.o
+Dat_Che_Do@m 59 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+Dat_Che_Do@q 56 0 BANK0 1 cstackBANK0 dist/default/production\mach1lopcode.X.production.o
+_PWM_Set_Duty D78 0 CODE 0 text12 dist/default/production\mach1lopcode.X.production.o
+___int_stack_hi 0 0 STACK 2 stack C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+___int_stack_lo 0 0 STACK 2 stack C:\Users\ASUS\AppData\Local\Temp\xcAsj0s.0\driver_tmp_10.o
+_Quet_Phim 3FC4 0 CODE 0 text72 dist/default/production\mach1lopcode.X.production.o
+# %SPLITSTAB Section
+# This section enumerates all the psect splits performed by the assembler.
+# The beginning of the section is indicated by %SPLITSTAB.
+# Each line is a record a particular split, where the parent psect is on
+# the left and the child on the right.  Note that a child psect is always
+# split form the top of the parent psect. All splits from a given parent
+# are listed in the order in which they occurred.
+%SPLITSTAB
+# %DABS Section
+# This section contains a table of all usuage of the assember
+# directive DABS in the program. Each line has the following format:
+#   <name> <space> <address> <size>
+# If the DABS was originally labelled then that shall be <name>,
+# otherwise name will be "-".  The <space> number is in decimal.
+# <address> and <size> are in byte units as unqaulified hexadecimal
+%DABS
+- 1 7E 2
+# %SEGMENTS Section
+# This sections enumerates the segments of the program.  Each segment
+# is described on a single line as follows:
+#    <name> <space> <link address> <file address> <size> <delta>
+# Addresses and size are in unqualified hexadecimal.  The link address
+# and size are in units of delta. The file address is in units of bytes.
+# All other numeric quantities are in decimal.
+%SEGMENTS
+text1 0 1354 26A8 4AC 2
+text3 0 120E 241C 146 2
+text8 0 B2A 1654 4D6 2
+text16 0 113E 227C D0 2
+text20 0 1D62 3AC4 3C 2
+text22 0 1078 20F0 C6 2
+text29 0 1D06 3A0C C 2
+text30 0 1003 2006 75 2
+text55 0 80A 1014 3E 2
+text58 0 848 1090 168 2
+text72 0 1F3E 3E7C C2 2
+text74 0 1DDB 3BB6 AF 2
+text77 0 1E8A 3D14 B4 2
+text80 0 1D12 3A24 22 2
+text81 0 1D9E 3B3C 3D 2
+text82 0 1D34 3A68 2E 2
+maintext 0 9B0 1360 17A 2
+cstackCOMMON 1 70 70 C 1
+intentry 0 4 8 7F8 2
+reset_vec 0 0 0 3 2
+bssBANK0 1 20 20 50 1
+bssBANK1 1 A0 A0 3F 1
+bssBANK3 1 190 190 20 1
+stringtext 0 1800 3000 307 2
+clrtext 0 802 1004 8 2
+# %NOTES Section
+# This section contains data of all the note-psects.  The beginning of the section
+# is indicated by %NOTES. The first line indicates the name and decimal
+# byte-length of the first note-psect, e.g.
+#   $codecov_info_hdr 16
+# Each line that follows contains the byte-data of the psect in hexadecimal as a
+# space-separated list. These lines are limited to 16 bytes of data.
+%NOTES
