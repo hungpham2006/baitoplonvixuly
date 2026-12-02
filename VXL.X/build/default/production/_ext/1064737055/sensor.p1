@@ -1,0 +1,1776 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"200 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 200: extern volatile unsigned char PORTB __attribute__((address(0x006)));
+[v _PORTB `Vuc ~T0 @X0 0 e@6 ]
+"1359
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1359: extern volatile unsigned char TRISB __attribute__((address(0x086)));
+[v _TRISB `Vuc ~T0 @X0 0 e@134 ]
+[v F164 `(v ~T0 @X0 1 tf1`ul ]
+"20 C:\Program Files\Microchip\xc8\v4.00\pic\include/builtins.h
+[v __delay `JF164 ~T0 @X0 0 e ]
+[p i __delay ]
+"133 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 133: extern unsigned char rtc_bad;
+[v _rtc_bad `uc ~T0 @X0 0 e ]
+"129
+[; ;C:/Users/ASUS/Downloads/main.h: 129: extern unsigned char rtc_h, rtc_m, rtc_s;
+[v _rtc_s `uc ~T0 @X0 0 e ]
+[v _rtc_m `uc ~T0 @X0 0 e ]
+[v _rtc_h `uc ~T0 @X0 0 e ]
+"130
+[; ;C:/Users/ASUS/Downloads/main.h: 130: extern unsigned char rtc_d, rtc_mo, rtc_y;
+[v _rtc_d `uc ~T0 @X0 0 e ]
+[v _rtc_mo `uc ~T0 @X0 0 e ]
+[v _rtc_y `uc ~T0 @X0 0 e ]
+"131
+[; ;C:/Users/ASUS/Downloads/main.h: 131: extern unsigned char rtc_ok;
+[v _rtc_ok `uc ~T0 @X0 0 e ]
+"132
+[; ;C:/Users/ASUS/Downloads/main.h: 132: extern unsigned char rtc_ngay_ok;
+[v _rtc_ngay_ok `uc ~T0 @X0 0 e ]
+"134
+[; ;C:/Users/ASUS/Downloads/main.h: 134: extern unsigned char rtc_s_cu;
+[v _rtc_s_cu `uc ~T0 @X0 0 e ]
+"135
+[; ;C:/Users/ASUS/Downloads/main.h: 135: extern unsigned char rtc_err;
+[v _rtc_err `uc ~T0 @X0 0 e ]
+"126
+[; ;C:/Users/ASUS/Downloads/main.h: 126: extern unsigned char T_cho;
+[v _T_cho `uc ~T0 @X0 0 e ]
+"2644 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2644: extern volatile __bit RA0 __attribute__((address(0x28)));
+[v _RA0 `Vb ~T0 @X0 0 e@40 ]
+"2905
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2905: extern volatile __bit TRISA0 __attribute__((address(0x428)));
+[v _TRISA0 `Vb ~T0 @X0 0 e@1064 ]
+"2557
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2557: extern volatile __bit GIE __attribute__((address(0x5F)));
+[v _GIE `Vb ~T0 @X0 0 e@95 ]
+"144 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 144: extern unsigned char dht_t;
+[v _dht_t `uc ~T0 @X0 0 e ]
+"141
+[; ;C:/Users/ASUS/Downloads/main.h: 141: extern unsigned char nhiet_do;
+[v _nhiet_do `uc ~T0 @X0 0 e ]
+"142
+[; ;C:/Users/ASUS/Downloads/main.h: 142: extern unsigned char dht_ok;
+[v _dht_ok `uc ~T0 @X0 0 e ]
+"143
+[; ;C:/Users/ASUS/Downloads/main.h: 143: extern unsigned char dht_loi;
+[v _dht_loi `uc ~T0 @X0 0 e ]
+"145
+[; ;C:/Users/ASUS/Downloads/main.h: 145: extern unsigned char dem_nd;
+[v _dem_nd `uc ~T0 @X0 0 e ]
+"2881 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2881: extern volatile __bit TMR1ON __attribute__((address(0x80)));
+[v _TMR1ON `Vb ~T0 @X0 0 e@128 ]
+"632
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 632: extern volatile unsigned char TMR1H __attribute__((address(0x00F)));
+[v _TMR1H `Vuc ~T0 @X0 0 e@15 ]
+"625
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 625: extern volatile unsigned char TMR1L __attribute__((address(0x00E)));
+[v _TMR1L `Vuc ~T0 @X0 0 e@14 ]
+"2746
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2746: extern volatile __bit RD3 __attribute__((address(0x43)));
+[v _RD3 `Vb ~T0 @X0 0 e@67 ]
+"2743
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2743: extern volatile __bit RD2 __attribute__((address(0x42)));
+[v _RD2 `Vb ~T0 @X0 0 e@66 ]
+"123 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 123: extern unsigned char co_ngat;
+[v _co_ngat `uc ~T0 @X0 0 e ]
+"125
+[; ;C:/Users/ASUS/Downloads/main.h: 125: extern unsigned int ms;
+[v _ms `ui ~T0 @X0 0 e ]
+"175
+[; ;C:/Users/ASUS/Downloads/main.h: 175: extern unsigned int t_vay;
+[v _t_vay `ui ~T0 @X0 0 e ]
+"38 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 38: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"45
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 45: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"52
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 52: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"59
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 59: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"145
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 145: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"152
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 152: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"202
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 202: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"264
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 264: __asm("PORTC equ 07h");
+[; <" PORTC equ 07h ;# ">
+"326
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 326: __asm("PORTD equ 08h");
+[; <" PORTD equ 08h ;# ">
+"388
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 388: __asm("PORTE equ 09h");
+[; <" PORTE equ 09h ;# ">
+"420
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 420: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"440
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 440: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"518
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 518: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"580
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 580: __asm("PIR2 equ 0Dh");
+[; <" PIR2 equ 0Dh ;# ">
+"620
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 620: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"627
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 627: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"634
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 634: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"641
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 641: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"716
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 716: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"723
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 723: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"794
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 794: __asm("SSPBUF equ 013h");
+[; <" SSPBUF equ 013h ;# ">
+"801
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 801: __asm("SSPCON equ 014h");
+[; <" SSPCON equ 014h ;# ">
+"871
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 871: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"878
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 878: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"885
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 885: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"892
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 892: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"950
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 950: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"1045
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1045: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"1052
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1052: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"1059
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1059: __asm("CCPR2 equ 01Bh");
+[; <" CCPR2 equ 01Bh ;# ">
+"1066
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1066: __asm("CCPR2L equ 01Bh");
+[; <" CCPR2L equ 01Bh ;# ">
+"1073
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1073: __asm("CCPR2H equ 01Ch");
+[; <" CCPR2H equ 01Ch ;# ">
+"1080
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1080: __asm("CCP2CON equ 01Dh");
+[; <" CCP2CON equ 01Dh ;# ">
+"1138
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1138: __asm("ADRESH equ 01Eh");
+[; <" ADRESH equ 01Eh ;# ">
+"1145
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1145: __asm("ADCON0 equ 01Fh");
+[; <" ADCON0 equ 01Fh ;# ">
+"1241
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1241: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"1311
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1311: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"1361
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1361: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1423
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1423: __asm("TRISC equ 087h");
+[; <" TRISC equ 087h ;# ">
+"1485
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1485: __asm("TRISD equ 088h");
+[; <" TRISD equ 088h ;# ">
+"1547
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1547: __asm("TRISE equ 089h");
+[; <" TRISE equ 089h ;# ">
+"1604
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1604: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1666
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1666: __asm("PIE2 equ 08Dh");
+[; <" PIE2 equ 08Dh ;# ">
+"1706
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1706: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1740
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1740: __asm("SSPCON2 equ 091h");
+[; <" SSPCON2 equ 091h ;# ">
+"1802
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1802: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1809
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1809: __asm("SSPADD equ 093h");
+[; <" SSPADD equ 093h ;# ">
+"1816
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1816: __asm("SSPSTAT equ 094h");
+[; <" SSPSTAT equ 094h ;# ">
+"1985
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1985: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"2066
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2066: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"2073
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2073: __asm("CMCON equ 09Ch");
+[; <" CMCON equ 09Ch ;# ">
+"2143
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2143: __asm("CVRCON equ 09Dh");
+[; <" CVRCON equ 09Dh ;# ">
+"2208
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2208: __asm("ADRESL equ 09Eh");
+[; <" ADRESL equ 09Eh ;# ">
+"2215
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2215: __asm("ADCON1 equ 09Fh");
+[; <" ADCON1 equ 09Fh ;# ">
+"2274
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2274: __asm("EEDATA equ 010Ch");
+[; <" EEDATA equ 010Ch ;# ">
+"2281
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2281: __asm("EEADR equ 010Dh");
+[; <" EEADR equ 010Dh ;# ">
+"2288
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2288: __asm("EEDATH equ 010Eh");
+[; <" EEDATH equ 010Eh ;# ">
+"2295
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2295: __asm("EEADRH equ 010Fh");
+[; <" EEADRH equ 010Fh ;# ">
+"2302
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2302: __asm("EECON1 equ 018Ch");
+[; <" EECON1 equ 018Ch ;# ">
+"2347
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2347: __asm("EECON2 equ 018Dh");
+[; <" EECON2 equ 018Dh ;# ">
+"21 C:/Users/ASUS/Downloads/sensor.c
+[; ;C:/Users/ASUS/Downloads/sensor.c: 21: unsigned char ds_io, ds_clk, ds_rst;
+[v _ds_io `uc ~T0 @X0 1 e ]
+[v _ds_clk `uc ~T0 @X0 1 e ]
+[v _ds_rst `uc ~T0 @X0 1 e ]
+[v F1090 `Cuc ~T0 @X0 -> 3 `i t ]
+"24
+[; ;C:/Users/ASUS/Downloads/sensor.c: 24: const unsigned char DS_PERM[6][3] =
+[v _DS_PERM `F1090 ~T0 @X0 -> 6 `i e ]
+[i _DS_PERM
+:U ..
+:U ..
+-> -> 4 `i `uc
+-> -> 32 `i `uc
+-> -> 16 `i `uc
+..
+:U ..
+-> -> 4 `i `uc
+-> -> 16 `i `uc
+-> -> 32 `i `uc
+..
+:U ..
+-> -> 16 `i `uc
+-> -> 32 `i `uc
+-> -> 4 `i `uc
+..
+:U ..
+-> -> 16 `i `uc
+-> -> 4 `i `uc
+-> -> 32 `i `uc
+..
+:U ..
+-> -> 32 `i `uc
+-> -> 16 `i `uc
+-> -> 4 `i `uc
+..
+:U ..
+-> -> 32 `i `uc
+-> -> 4 `i `uc
+-> -> 16 `i `uc
+..
+..
+]
+"34
+[; ;C:/Users/ASUS/Downloads/sensor.c: 34: void DS_Dat(unsigned char m, unsigned char v)
+[v _DS_Dat `(v ~T0 @X0 1 ef2`uc`uc ]
+"35
+[; ;C:/Users/ASUS/Downloads/sensor.c: 35: {
+{
+[e :U _DS_Dat ]
+"34
+[; ;C:/Users/ASUS/Downloads/sensor.c: 34: void DS_Dat(unsigned char m, unsigned char v)
+[v _m `uc ~T0 @X0 1 r1 ]
+[v _v `uc ~T0 @X0 1 r2 ]
+"35
+[; ;C:/Users/ASUS/Downloads/sensor.c: 35: {
+[f ]
+"36
+[; ;C:/Users/ASUS/Downloads/sensor.c: 36:     if(v)
+[e $ ! != -> _v `i -> 0 `i 100  ]
+"37
+[; ;C:/Users/ASUS/Downloads/sensor.c: 37:         PORTB |= m;
+[e =| _PORTB -> _m `Vuc ]
+[e $U 101  ]
+"38
+[; ;C:/Users/ASUS/Downloads/sensor.c: 38:     else
+[e :U 100 ]
+"39
+[; ;C:/Users/ASUS/Downloads/sensor.c: 39:         PORTB &= (unsigned char)~m;
+[e =& _PORTB -> -> ~ -> _m `i `uc `Vuc ]
+[e :U 101 ]
+"40
+[; ;C:/Users/ASUS/Downloads/sensor.c: 40: }
+[e :UE 99 ]
+}
+"42
+[; ;C:/Users/ASUS/Downloads/sensor.c: 42: void DS_Bat_Dau(unsigned char lenh)
+[v _DS_Bat_Dau `(v ~T0 @X0 1 ef1`uc ]
+"43
+[; ;C:/Users/ASUS/Downloads/sensor.c: 43: {
+{
+[e :U _DS_Bat_Dau ]
+"42
+[; ;C:/Users/ASUS/Downloads/sensor.c: 42: void DS_Bat_Dau(unsigned char lenh)
+[v _lenh `uc ~T0 @X0 1 r1 ]
+"43
+[; ;C:/Users/ASUS/Downloads/sensor.c: 43: {
+[f ]
+"44
+[; ;C:/Users/ASUS/Downloads/sensor.c: 44:     unsigned char i;
+[v _i `uc ~T0 @X0 1 a ]
+"46
+[; ;C:/Users/ASUS/Downloads/sensor.c: 46:     TRISB &= (unsigned char)~0x34;
+[e =& _TRISB -> -> ~ -> 52 `i `uc `Vuc ]
+"47
+[; ;C:/Users/ASUS/Downloads/sensor.c: 47:     DS_Dat(ds_clk, 0);
+[e ( _DS_Dat (2 , _ds_clk -> -> 0 `i `uc ]
+"48
+[; ;C:/Users/ASUS/Downloads/sensor.c: 48:     DS_Dat(ds_rst, 1);
+[e ( _DS_Dat (2 , _ds_rst -> -> 1 `i `uc ]
+"49
+[; ;C:/Users/ASUS/Downloads/sensor.c: 49:     _delay((unsigned long)((4)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"51
+[; ;C:/Users/ASUS/Downloads/sensor.c: 51:     for(i = 0; i < 8; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `i -> 8 `i 103  ]
+[e $U 104  ]
+[e :U 103 ]
+"52
+[; ;C:/Users/ASUS/Downloads/sensor.c: 52:     {
+{
+"53
+[; ;C:/Users/ASUS/Downloads/sensor.c: 53:         DS_Dat(ds_io, lenh & 0x01);
+[e ( _DS_Dat (2 , _ds_io -> & -> _lenh `i -> 1 `i `uc ]
+"54
+[; ;C:/Users/ASUS/Downloads/sensor.c: 54:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"55
+[; ;C:/Users/ASUS/Downloads/sensor.c: 55:         DS_Dat(ds_clk, 1);
+[e ( _DS_Dat (2 , _ds_clk -> -> 1 `i `uc ]
+"56
+[; ;C:/Users/ASUS/Downloads/sensor.c: 56:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"57
+[; ;C:/Users/ASUS/Downloads/sensor.c: 57:         DS_Dat(ds_clk, 0);
+[e ( _DS_Dat (2 , _ds_clk -> -> 0 `i `uc ]
+"58
+[; ;C:/Users/ASUS/Downloads/sensor.c: 58:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"59
+[; ;C:/Users/ASUS/Downloads/sensor.c: 59:         lenh >>= 1;
+[e =>> _lenh -> -> 1 `i `uc ]
+"60
+[; ;C:/Users/ASUS/Downloads/sensor.c: 60:     }
+}
+"51
+[; ;C:/Users/ASUS/Downloads/sensor.c: 51:     for(i = 0; i < 8; i++)
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `i -> 8 `i 103  ]
+[e :U 104 ]
+"60
+[; ;C:/Users/ASUS/Downloads/sensor.c: 60:     }
+}
+"61
+[; ;C:/Users/ASUS/Downloads/sensor.c: 61: }
+[e :UE 102 ]
+}
+"63
+[; ;C:/Users/ASUS/Downloads/sensor.c: 63: void DS_Ket_Thuc(void)
+[v _DS_Ket_Thuc `(v ~T0 @X0 1 ef ]
+"64
+[; ;C:/Users/ASUS/Downloads/sensor.c: 64: {
+{
+[e :U _DS_Ket_Thuc ]
+[f ]
+"65
+[; ;C:/Users/ASUS/Downloads/sensor.c: 65:     DS_Dat(ds_rst, 0);
+[e ( _DS_Dat (2 , _ds_rst -> -> 0 `i `uc ]
+"66
+[; ;C:/Users/ASUS/Downloads/sensor.c: 66:     DS_Dat(ds_clk, 0);
+[e ( _DS_Dat (2 , _ds_clk -> -> 0 `i `uc ]
+"67
+[; ;C:/Users/ASUS/Downloads/sensor.c: 67:     TRISB &= (unsigned char)~0x34;
+[e =& _TRISB -> -> ~ -> 52 `i `uc `Vuc ]
+"68
+[; ;C:/Users/ASUS/Downloads/sensor.c: 68:     DS_Dat(ds_io, 0);
+[e ( _DS_Dat (2 , _ds_io -> -> 0 `i `uc ]
+"69
+[; ;C:/Users/ASUS/Downloads/sensor.c: 69:     _delay((unsigned long)((4)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 4 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"70
+[; ;C:/Users/ASUS/Downloads/sensor.c: 70: }
+[e :UE 106 ]
+}
+"72
+[; ;C:/Users/ASUS/Downloads/sensor.c: 72: void DS_Ghi_Byte(unsigned char d)
+[v _DS_Ghi_Byte `(v ~T0 @X0 1 ef1`uc ]
+"73
+[; ;C:/Users/ASUS/Downloads/sensor.c: 73: {
+{
+[e :U _DS_Ghi_Byte ]
+"72
+[; ;C:/Users/ASUS/Downloads/sensor.c: 72: void DS_Ghi_Byte(unsigned char d)
+[v _d `uc ~T0 @X0 1 r1 ]
+"73
+[; ;C:/Users/ASUS/Downloads/sensor.c: 73: {
+[f ]
+"74
+[; ;C:/Users/ASUS/Downloads/sensor.c: 74:     unsigned char i;
+[v _i `uc ~T0 @X0 1 a ]
+"76
+[; ;C:/Users/ASUS/Downloads/sensor.c: 76:     TRISB &= (unsigned char)~ds_io;
+[e =& _TRISB -> -> ~ -> _ds_io `i `uc `Vuc ]
+"77
+[; ;C:/Users/ASUS/Downloads/sensor.c: 77:     for(i = 0; i < 8; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `i -> 8 `i 108  ]
+[e $U 109  ]
+[e :U 108 ]
+"78
+[; ;C:/Users/ASUS/Downloads/sensor.c: 78:     {
+{
+"79
+[; ;C:/Users/ASUS/Downloads/sensor.c: 79:         DS_Dat(ds_io, d & 0x01);
+[e ( _DS_Dat (2 , _ds_io -> & -> _d `i -> 1 `i `uc ]
+"80
+[; ;C:/Users/ASUS/Downloads/sensor.c: 80:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"81
+[; ;C:/Users/ASUS/Downloads/sensor.c: 81:         DS_Dat(ds_clk, 1);
+[e ( _DS_Dat (2 , _ds_clk -> -> 1 `i `uc ]
+"82
+[; ;C:/Users/ASUS/Downloads/sensor.c: 82:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"83
+[; ;C:/Users/ASUS/Downloads/sensor.c: 83:         DS_Dat(ds_clk, 0);
+[e ( _DS_Dat (2 , _ds_clk -> -> 0 `i `uc ]
+"84
+[; ;C:/Users/ASUS/Downloads/sensor.c: 84:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"85
+[; ;C:/Users/ASUS/Downloads/sensor.c: 85:         d >>= 1;
+[e =>> _d -> -> 1 `i `uc ]
+"86
+[; ;C:/Users/ASUS/Downloads/sensor.c: 86:     }
+}
+"77
+[; ;C:/Users/ASUS/Downloads/sensor.c: 77:     for(i = 0; i < 8; i++)
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `i -> 8 `i 108  ]
+[e :U 109 ]
+"86
+[; ;C:/Users/ASUS/Downloads/sensor.c: 86:     }
+}
+"87
+[; ;C:/Users/ASUS/Downloads/sensor.c: 87: }
+[e :UE 107 ]
+}
+"90
+[; ;C:/Users/ASUS/Downloads/sensor.c: 90: unsigned char DS_Doc_Byte(void)
+[v _DS_Doc_Byte `(uc ~T0 @X0 1 ef ]
+"91
+[; ;C:/Users/ASUS/Downloads/sensor.c: 91: {
+{
+[e :U _DS_Doc_Byte ]
+[f ]
+"92
+[; ;C:/Users/ASUS/Downloads/sensor.c: 92:     unsigned char i, d = 0;
+[v _i `uc ~T0 @X0 1 a ]
+[v _d `uc ~T0 @X0 1 a ]
+[e = _d -> -> 0 `i `uc ]
+"94
+[; ;C:/Users/ASUS/Downloads/sensor.c: 94:     TRISB |= ds_io;
+[e =| _TRISB -> _ds_io `Vuc ]
+"95
+[; ;C:/Users/ASUS/Downloads/sensor.c: 95:     _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"96
+[; ;C:/Users/ASUS/Downloads/sensor.c: 96:     for(i = 0; i < 8; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `i -> 8 `i 112  ]
+[e $U 113  ]
+[e :U 112 ]
+"97
+[; ;C:/Users/ASUS/Downloads/sensor.c: 97:     {
+{
+"98
+[; ;C:/Users/ASUS/Downloads/sensor.c: 98:         if(PORTB & ds_io)
+[e $ ! != & -> _PORTB `i -> _ds_io `i -> 0 `i 115  ]
+"99
+[; ;C:/Users/ASUS/Downloads/sensor.c: 99:             d |= (unsigned char)(1 << i);
+[e =| _d -> -> << -> 1 `i -> _i `i `uc `uc ]
+[e :U 115 ]
+"100
+[; ;C:/Users/ASUS/Downloads/sensor.c: 100:         DS_Dat(ds_clk, 1);
+[e ( _DS_Dat (2 , _ds_clk -> -> 1 `i `uc ]
+"101
+[; ;C:/Users/ASUS/Downloads/sensor.c: 101:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"102
+[; ;C:/Users/ASUS/Downloads/sensor.c: 102:         DS_Dat(ds_clk, 0);
+[e ( _DS_Dat (2 , _ds_clk -> -> 0 `i `uc ]
+"103
+[; ;C:/Users/ASUS/Downloads/sensor.c: 103:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"104
+[; ;C:/Users/ASUS/Downloads/sensor.c: 104:     }
+}
+"96
+[; ;C:/Users/ASUS/Downloads/sensor.c: 96:     for(i = 0; i < 8; i++)
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `i -> 8 `i 112  ]
+[e :U 113 ]
+"104
+[; ;C:/Users/ASUS/Downloads/sensor.c: 104:     }
+}
+"105
+[; ;C:/Users/ASUS/Downloads/sensor.c: 105:     return d;
+[e ) _d ]
+[e $UE 111  ]
+"106
+[; ;C:/Users/ASUS/Downloads/sensor.c: 106: }
+[e :UE 111 ]
+}
+"109
+[; ;C:/Users/ASUS/Downloads/sensor.c: 109: void DS_Ghi(unsigned char reg, unsigned char d)
+[v _DS_Ghi `(v ~T0 @X0 1 ef2`uc`uc ]
+"110
+[; ;C:/Users/ASUS/Downloads/sensor.c: 110: {
+{
+[e :U _DS_Ghi ]
+"109
+[; ;C:/Users/ASUS/Downloads/sensor.c: 109: void DS_Ghi(unsigned char reg, unsigned char d)
+[v _reg `uc ~T0 @X0 1 r1 ]
+[v _d `uc ~T0 @X0 1 r2 ]
+"110
+[; ;C:/Users/ASUS/Downloads/sensor.c: 110: {
+[f ]
+"111
+[; ;C:/Users/ASUS/Downloads/sensor.c: 111:     DS_Bat_Dau(reg);
+[e ( _DS_Bat_Dau (1 _reg ]
+"112
+[; ;C:/Users/ASUS/Downloads/sensor.c: 112:     DS_Ghi_Byte(d);
+[e ( _DS_Ghi_Byte (1 _d ]
+"113
+[; ;C:/Users/ASUS/Downloads/sensor.c: 113:     DS_Ket_Thuc();
+[e ( _DS_Ket_Thuc ..  ]
+"114
+[; ;C:/Users/ASUS/Downloads/sensor.c: 114: }
+[e :UE 116 ]
+}
+"117
+[; ;C:/Users/ASUS/Downloads/sensor.c: 117: unsigned char DS_Doc_Ram(unsigned char lenh_doc)
+[v _DS_Doc_Ram `(uc ~T0 @X0 1 ef1`uc ]
+"118
+[; ;C:/Users/ASUS/Downloads/sensor.c: 118: {
+{
+[e :U _DS_Doc_Ram ]
+"117
+[; ;C:/Users/ASUS/Downloads/sensor.c: 117: unsigned char DS_Doc_Ram(unsigned char lenh_doc)
+[v _lenh_doc `uc ~T0 @X0 1 r1 ]
+"118
+[; ;C:/Users/ASUS/Downloads/sensor.c: 118: {
+[f ]
+"119
+[; ;C:/Users/ASUS/Downloads/sensor.c: 119:     unsigned char v;
+[v _v `uc ~T0 @X0 1 a ]
+"121
+[; ;C:/Users/ASUS/Downloads/sensor.c: 121:     DS_Bat_Dau(lenh_doc);
+[e ( _DS_Bat_Dau (1 _lenh_doc ]
+"122
+[; ;C:/Users/ASUS/Downloads/sensor.c: 122:     v = DS_Doc_Byte();
+[e = _v ( _DS_Doc_Byte ..  ]
+"123
+[; ;C:/Users/ASUS/Downloads/sensor.c: 123:     DS_Ket_Thuc();
+[e ( _DS_Ket_Thuc ..  ]
+"124
+[; ;C:/Users/ASUS/Downloads/sensor.c: 124:     return v;
+[e ) _v ]
+[e $UE 117  ]
+"125
+[; ;C:/Users/ASUS/Downloads/sensor.c: 125: }
+[e :UE 117 ]
+}
+"127
+[; ;C:/Users/ASUS/Downloads/sensor.c: 127: unsigned char Bcd2Bin(unsigned char b)
+[v _Bcd2Bin `(uc ~T0 @X0 1 ef1`uc ]
+"128
+[; ;C:/Users/ASUS/Downloads/sensor.c: 128: {
+{
+[e :U _Bcd2Bin ]
+"127
+[; ;C:/Users/ASUS/Downloads/sensor.c: 127: unsigned char Bcd2Bin(unsigned char b)
+[v _b `uc ~T0 @X0 1 r1 ]
+"128
+[; ;C:/Users/ASUS/Downloads/sensor.c: 128: {
+[f ]
+"129
+[; ;C:/Users/ASUS/Downloads/sensor.c: 129:     return (unsigned char)((b >> 4) * 10 + (b & 0x0F));
+[e ) -> + * >> -> _b `i -> 4 `i -> 10 `i & -> _b `i -> 15 `i `uc ]
+[e $UE 118  ]
+"130
+[; ;C:/Users/ASUS/Downloads/sensor.c: 130: }
+[e :UE 118 ]
+}
+"132
+[; ;C:/Users/ASUS/Downloads/sensor.c: 132: unsigned char Bin2Bcd(unsigned char v)
+[v _Bin2Bcd `(uc ~T0 @X0 1 ef1`uc ]
+"133
+[; ;C:/Users/ASUS/Downloads/sensor.c: 133: {
+{
+[e :U _Bin2Bcd ]
+"132
+[; ;C:/Users/ASUS/Downloads/sensor.c: 132: unsigned char Bin2Bcd(unsigned char v)
+[v _v `uc ~T0 @X0 1 r1 ]
+"133
+[; ;C:/Users/ASUS/Downloads/sensor.c: 133: {
+[f ]
+"134
+[; ;C:/Users/ASUS/Downloads/sensor.c: 134:     return (unsigned char)(((v / 10) << 4) | (v % 10));
+[e ) -> | << / -> _v `i -> 10 `i -> 4 `i % -> _v `i -> 10 `i `uc ]
+[e $UE 119  ]
+"135
+[; ;C:/Users/ASUS/Downloads/sensor.c: 135: }
+[e :UE 119 ]
+}
+"138
+[; ;C:/Users/ASUS/Downloads/sensor.c: 138: void RTC_Doc(void)
+[v _RTC_Doc `(v ~T0 @X0 1 ef ]
+"139
+[; ;C:/Users/ASUS/Downloads/sensor.c: 139: {
+{
+[e :U _RTC_Doc ]
+[f ]
+"140
+[; ;C:/Users/ASUS/Downloads/sensor.c: 140:     unsigned char s, m, h, d, mo, y;
+[v _s `uc ~T0 @X0 1 a ]
+[v _m `uc ~T0 @X0 1 a ]
+[v _h `uc ~T0 @X0 1 a ]
+[v _d `uc ~T0 @X0 1 a ]
+[v _mo `uc ~T0 @X0 1 a ]
+[v _y `uc ~T0 @X0 1 a ]
+"142
+[; ;C:/Users/ASUS/Downloads/sensor.c: 142:     DS_Bat_Dau(0xBF);
+[e ( _DS_Bat_Dau (1 -> -> 191 `i `uc ]
+"143
+[; ;C:/Users/ASUS/Downloads/sensor.c: 143:     s = DS_Doc_Byte();
+[e = _s ( _DS_Doc_Byte ..  ]
+"144
+[; ;C:/Users/ASUS/Downloads/sensor.c: 144:     m = DS_Doc_Byte();
+[e = _m ( _DS_Doc_Byte ..  ]
+"145
+[; ;C:/Users/ASUS/Downloads/sensor.c: 145:     h = DS_Doc_Byte();
+[e = _h ( _DS_Doc_Byte ..  ]
+"146
+[; ;C:/Users/ASUS/Downloads/sensor.c: 146:     d = DS_Doc_Byte();
+[e = _d ( _DS_Doc_Byte ..  ]
+"147
+[; ;C:/Users/ASUS/Downloads/sensor.c: 147:     mo = DS_Doc_Byte();
+[e = _mo ( _DS_Doc_Byte ..  ]
+"148
+[; ;C:/Users/ASUS/Downloads/sensor.c: 148:     y = DS_Doc_Byte();
+[e = _y ( _DS_Doc_Byte ..  ]
+"149
+[; ;C:/Users/ASUS/Downloads/sensor.c: 149:     y = DS_Doc_Byte();
+[e = _y ( _DS_Doc_Byte ..  ]
+"150
+[; ;C:/Users/ASUS/Downloads/sensor.c: 150:     DS_Ket_Thuc();
+[e ( _DS_Ket_Thuc ..  ]
+"152
+[; ;C:/Users/ASUS/Downloads/sensor.c: 152:     rtc_bad = ((s & 0x80) || (h & 0x80)) ? 1 : 0;
+[e = _rtc_bad -> ? || != & -> _s `i -> 128 `i -> 0 `i != & -> _h `i -> 128 `i -> 0 `i : -> 1 `i -> 0 `i `uc ]
+"153
+[; ;C:/Users/ASUS/Downloads/sensor.c: 153:     rtc_s = Bcd2Bin(s & 0x7F);
+[e = _rtc_s ( _Bcd2Bin (1 -> & -> _s `i -> 127 `i `uc ]
+"154
+[; ;C:/Users/ASUS/Downloads/sensor.c: 154:     rtc_m = Bcd2Bin(m & 0x7F);
+[e = _rtc_m ( _Bcd2Bin (1 -> & -> _m `i -> 127 `i `uc ]
+"155
+[; ;C:/Users/ASUS/Downloads/sensor.c: 155:     rtc_h = Bcd2Bin(h & 0x3F);
+[e = _rtc_h ( _Bcd2Bin (1 -> & -> _h `i -> 63 `i `uc ]
+"156
+[; ;C:/Users/ASUS/Downloads/sensor.c: 156:     rtc_d = Bcd2Bin(d & 0x3F);
+[e = _rtc_d ( _Bcd2Bin (1 -> & -> _d `i -> 63 `i `uc ]
+"157
+[; ;C:/Users/ASUS/Downloads/sensor.c: 157:     rtc_mo = Bcd2Bin(mo & 0x1F);
+[e = _rtc_mo ( _Bcd2Bin (1 -> & -> _mo `i -> 31 `i `uc ]
+"158
+[; ;C:/Users/ASUS/Downloads/sensor.c: 158:     rtc_y = Bcd2Bin(y);
+[e = _rtc_y ( _Bcd2Bin (1 _y ]
+"161
+[; ;C:/Users/ASUS/Downloads/sensor.c: 161:     rtc_ok = (!rtc_bad && rtc_s <= 59 && rtc_m <= 59 && rtc_h <= 23) ? 1 : 0;
+[e = _rtc_ok -> ? && && && ! != -> _rtc_bad `i -> 0 `i <= -> _rtc_s `i -> 59 `i <= -> _rtc_m `i -> 59 `i <= -> _rtc_h `i -> 23 `i : -> 1 `i -> 0 `i `uc ]
+"162
+[; ;C:/Users/ASUS/Downloads/sensor.c: 162:     rtc_ngay_ok = (rtc_ok && rtc_d >= 1 && rtc_d <= 31 &&
+[e = _rtc_ngay_ok -> ? && && && && && != -> _rtc_ok `i -> 0 `i >= -> _rtc_d `i -> 1 `i <= -> _rtc_d `i -> 31 `i >= -> _rtc_mo `i -> 1 `i <= -> _rtc_mo `i -> 12 `i <= -> _rtc_y `i -> 99 `i : -> 1 `i -> 0 `i `uc ]
+"164
+[; ;C:/Users/ASUS/Downloads/sensor.c: 164: }
+[e :UE 120 ]
+}
+"167
+[; ;C:/Users/ASUS/Downloads/sensor.c: 167: void RTC_Ghi(unsigned char h, unsigned char m)
+[v _RTC_Ghi `(v ~T0 @X0 1 ef2`uc`uc ]
+"168
+[; ;C:/Users/ASUS/Downloads/sensor.c: 168: {
+{
+[e :U _RTC_Ghi ]
+"167
+[; ;C:/Users/ASUS/Downloads/sensor.c: 167: void RTC_Ghi(unsigned char h, unsigned char m)
+[v _h `uc ~T0 @X0 1 r1 ]
+[v _m `uc ~T0 @X0 1 r2 ]
+"168
+[; ;C:/Users/ASUS/Downloads/sensor.c: 168: {
+[f ]
+"169
+[; ;C:/Users/ASUS/Downloads/sensor.c: 169:     DS_Ghi(0x8E, 0x00);
+[e ( _DS_Ghi (2 , -> -> 142 `i `uc -> -> 0 `i `uc ]
+"170
+[; ;C:/Users/ASUS/Downloads/sensor.c: 170:     DS_Ghi(0x84, Bin2Bcd(h));
+[e ( _DS_Ghi (2 , -> -> 132 `i `uc ( _Bin2Bcd (1 _h ]
+"171
+[; ;C:/Users/ASUS/Downloads/sensor.c: 171:     DS_Ghi(0x82, Bin2Bcd(m));
+[e ( _DS_Ghi (2 , -> -> 130 `i `uc ( _Bin2Bcd (1 _m ]
+"172
+[; ;C:/Users/ASUS/Downloads/sensor.c: 172:     DS_Ghi(0x80, 0x00);
+[e ( _DS_Ghi (2 , -> -> 128 `i `uc -> -> 0 `i `uc ]
+"173
+[; ;C:/Users/ASUS/Downloads/sensor.c: 173: }
+[e :UE 121 ]
+}
+"176
+[; ;C:/Users/ASUS/Downloads/sensor.c: 176: void RTC_Ghi_Ngay(unsigned char d, unsigned char mo, unsigned char y)
+[v _RTC_Ghi_Ngay `(v ~T0 @X0 1 ef3`uc`uc`uc ]
+"177
+[; ;C:/Users/ASUS/Downloads/sensor.c: 177: {
+{
+[e :U _RTC_Ghi_Ngay ]
+"176
+[; ;C:/Users/ASUS/Downloads/sensor.c: 176: void RTC_Ghi_Ngay(unsigned char d, unsigned char mo, unsigned char y)
+[v _d `uc ~T0 @X0 1 r1 ]
+[v _mo `uc ~T0 @X0 1 r2 ]
+[v _y `uc ~T0 @X0 1 r3 ]
+"177
+[; ;C:/Users/ASUS/Downloads/sensor.c: 177: {
+[f ]
+"178
+[; ;C:/Users/ASUS/Downloads/sensor.c: 178:     DS_Ghi(0x8E, 0x00);
+[e ( _DS_Ghi (2 , -> -> 142 `i `uc -> -> 0 `i `uc ]
+"179
+[; ;C:/Users/ASUS/Downloads/sensor.c: 179:     DS_Ghi(0x86, Bin2Bcd(d));
+[e ( _DS_Ghi (2 , -> -> 134 `i `uc ( _Bin2Bcd (1 _d ]
+"180
+[; ;C:/Users/ASUS/Downloads/sensor.c: 180:     DS_Ghi(0x88, Bin2Bcd(mo));
+[e ( _DS_Ghi (2 , -> -> 136 `i `uc ( _Bin2Bcd (1 _mo ]
+"181
+[; ;C:/Users/ASUS/Downloads/sensor.c: 181:     DS_Ghi(0x8C, Bin2Bcd(y));
+[e ( _DS_Ghi (2 , -> -> 140 `i `uc ( _Bin2Bcd (1 _y ]
+"182
+[; ;C:/Users/ASUS/Downloads/sensor.c: 182: }
+[e :UE 122 ]
+}
+"184
+[; ;C:/Users/ASUS/Downloads/sensor.c: 184: void RTC_Dat_Chan(unsigned char p)
+[v _RTC_Dat_Chan `(v ~T0 @X0 1 ef1`uc ]
+"185
+[; ;C:/Users/ASUS/Downloads/sensor.c: 185: {
+{
+[e :U _RTC_Dat_Chan ]
+"184
+[; ;C:/Users/ASUS/Downloads/sensor.c: 184: void RTC_Dat_Chan(unsigned char p)
+[v _p `uc ~T0 @X0 1 r1 ]
+"185
+[; ;C:/Users/ASUS/Downloads/sensor.c: 185: {
+[f ]
+"186
+[; ;C:/Users/ASUS/Downloads/sensor.c: 186:     ds_io = DS_PERM[p][0];
+[e = _ds_io *U + &U *U + &U _DS_PERM * -> _p `ux -> * -> # *U &U *U &U _DS_PERM `ui -> -> 3 `i `ui `ux * -> -> -> 0 `i `ui `ux -> -> # *U &U *U + &U _DS_PERM * -> _p `ux -> * -> # *U &U *U &U _DS_PERM `ui -> -> 3 `i `ui `ux `ui `ux ]
+"187
+[; ;C:/Users/ASUS/Downloads/sensor.c: 187:     ds_clk = DS_PERM[p][1];
+[e = _ds_clk *U + &U *U + &U _DS_PERM * -> _p `ux -> * -> # *U &U *U &U _DS_PERM `ui -> -> 3 `i `ui `ux * -> -> -> 1 `i `ui `ux -> -> # *U &U *U + &U _DS_PERM * -> _p `ux -> * -> # *U &U *U &U _DS_PERM `ui -> -> 3 `i `ui `ux `ui `ux ]
+"188
+[; ;C:/Users/ASUS/Downloads/sensor.c: 188:     ds_rst = DS_PERM[p][2];
+[e = _ds_rst *U + &U *U + &U _DS_PERM * -> _p `ux -> * -> # *U &U *U &U _DS_PERM `ui -> -> 3 `i `ui `ux * -> -> -> 2 `i `ui `ux -> -> # *U &U *U + &U _DS_PERM * -> _p `ux -> * -> # *U &U *U &U _DS_PERM `ui -> -> 3 `i `ui `ux `ui `ux ]
+"189
+[; ;C:/Users/ASUS/Downloads/sensor.c: 189: }
+[e :UE 123 ]
+}
+"192
+[; ;C:/Users/ASUS/Downloads/sensor.c: 192: unsigned char DS_Thu_Chan(void)
+[v _DS_Thu_Chan `(uc ~T0 @X0 1 ef ]
+"193
+[; ;C:/Users/ASUS/Downloads/sensor.c: 193: {
+{
+[e :U _DS_Thu_Chan ]
+[f ]
+"194
+[; ;C:/Users/ASUS/Downloads/sensor.c: 194:     unsigned char a, b;
+[v _a `uc ~T0 @X0 1 a ]
+[v _b `uc ~T0 @X0 1 a ]
+"196
+[; ;C:/Users/ASUS/Downloads/sensor.c: 196:     DS_Ghi(0x8E, 0x00);
+[e ( _DS_Ghi (2 , -> -> 142 `i `uc -> -> 0 `i `uc ]
+"197
+[; ;C:/Users/ASUS/Downloads/sensor.c: 197:     DS_Ghi(0xC4, 0xA5);
+[e ( _DS_Ghi (2 , -> -> 196 `i `uc -> -> 165 `i `uc ]
+"198
+[; ;C:/Users/ASUS/Downloads/sensor.c: 198:     a = DS_Doc_Ram(0xC5);
+[e = _a ( _DS_Doc_Ram (1 -> -> 197 `i `uc ]
+"199
+[; ;C:/Users/ASUS/Downloads/sensor.c: 199:     DS_Ghi(0xC4, 0x5A);
+[e ( _DS_Ghi (2 , -> -> 196 `i `uc -> -> 90 `i `uc ]
+"200
+[; ;C:/Users/ASUS/Downloads/sensor.c: 200:     b = DS_Doc_Ram(0xC5);
+[e = _b ( _DS_Doc_Ram (1 -> -> 197 `i `uc ]
+"201
+[; ;C:/Users/ASUS/Downloads/sensor.c: 201:     return (a == 0xA5 && b == 0x5A) ? 1 : 0;
+[e ) -> ? && == -> _a `i -> 165 `i == -> _b `i -> 90 `i : -> 1 `i -> 0 `i `uc ]
+[e $UE 124  ]
+"202
+[; ;C:/Users/ASUS/Downloads/sensor.c: 202: }
+[e :UE 124 ]
+}
+"208
+[; ;C:/Users/ASUS/Downloads/sensor.c: 208: void RTC_Init(void)
+[v _RTC_Init `(v ~T0 @X0 1 ef ]
+"209
+[; ;C:/Users/ASUS/Downloads/sensor.c: 209: {
+{
+[e :U _RTC_Init ]
+[f ]
+"210
+[; ;C:/Users/ASUS/Downloads/sensor.c: 210:     unsigned char lan, p, found;
+[v _lan `uc ~T0 @X0 1 a ]
+[v _p `uc ~T0 @X0 1 a ]
+[v _found `uc ~T0 @X0 1 a ]
+"212
+[; ;C:/Users/ASUS/Downloads/sensor.c: 212:     RTC_Dat_Chan(0);
+[e ( _RTC_Dat_Chan (1 -> -> 0 `i `uc ]
+"213
+[; ;C:/Users/ASUS/Downloads/sensor.c: 213:     TRISB &= (unsigned char)~0x34;
+[e =& _TRISB -> -> ~ -> 52 `i `uc `Vuc ]
+"214
+[; ;C:/Users/ASUS/Downloads/sensor.c: 214:     PORTB &= (unsigned char)~0x34;
+[e =& _PORTB -> -> ~ -> 52 `i `uc `Vuc ]
+"216
+[; ;C:/Users/ASUS/Downloads/sensor.c: 216:     found = 0;
+[e = _found -> -> 0 `i `uc ]
+"217
+[; ;C:/Users/ASUS/Downloads/sensor.c: 217:     for(lan = 0; lan < 3 && !found; lan++)
+{
+[e = _lan -> -> 0 `i `uc ]
+[e $U 129  ]
+[e :U 126 ]
+"218
+[; ;C:/Users/ASUS/Downloads/sensor.c: 218:     {
+{
+"219
+[; ;C:/Users/ASUS/Downloads/sensor.c: 219:         if(lan)
+[e $ ! != -> _lan `i -> 0 `i 130  ]
+"220
+[; ;C:/Users/ASUS/Downloads/sensor.c: 220:             _delay((unsigned long)((20)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+[e :U 130 ]
+"222
+[; ;C:/Users/ASUS/Downloads/sensor.c: 222:         for(p = 0; p < 6; p++)
+{
+[e = _p -> -> 0 `i `uc ]
+[e $ < -> _p `i -> 6 `i 131  ]
+[e $U 132  ]
+[e :U 131 ]
+"223
+[; ;C:/Users/ASUS/Downloads/sensor.c: 223:         {
+{
+"224
+[; ;C:/Users/ASUS/Downloads/sensor.c: 224:             RTC_Dat_Chan(p);
+[e ( _RTC_Dat_Chan (1 _p ]
+"225
+[; ;C:/Users/ASUS/Downloads/sensor.c: 225:             RTC_Doc();
+[e ( _RTC_Doc ..  ]
+"226
+[; ;C:/Users/ASUS/Downloads/sensor.c: 226:             if(rtc_ok)
+[e $ ! != -> _rtc_ok `i -> 0 `i 134  ]
+"227
+[; ;C:/Users/ASUS/Downloads/sensor.c: 227:             {
+{
+"228
+[; ;C:/Users/ASUS/Downloads/sensor.c: 228:                 found = 1;
+[e = _found -> -> 1 `i `uc ]
+"229
+[; ;C:/Users/ASUS/Downloads/sensor.c: 229:                 break;
+[e $U 132  ]
+"230
+[; ;C:/Users/ASUS/Downloads/sensor.c: 230:             }
+}
+[e :U 134 ]
+"231
+[; ;C:/Users/ASUS/Downloads/sensor.c: 231:         }
+}
+"222
+[; ;C:/Users/ASUS/Downloads/sensor.c: 222:         for(p = 0; p < 6; p++)
+[e ++ _p -> -> 1 `i `uc ]
+[e $ < -> _p `i -> 6 `i 131  ]
+[e :U 132 ]
+"231
+[; ;C:/Users/ASUS/Downloads/sensor.c: 231:         }
+}
+"232
+[; ;C:/Users/ASUS/Downloads/sensor.c: 232:     }
+}
+"217
+[; ;C:/Users/ASUS/Downloads/sensor.c: 217:     for(lan = 0; lan < 3 && !found; lan++)
+[e ++ _lan -> -> 1 `i `uc ]
+[e :U 129 ]
+[e $ && < -> _lan `i -> 3 `i ! != -> _found `i -> 0 `i 126  ]
+[e :U 127 ]
+"232
+[; ;C:/Users/ASUS/Downloads/sensor.c: 232:     }
+}
+"234
+[; ;C:/Users/ASUS/Downloads/sensor.c: 234:     if(!found)
+[e $ ! ! != -> _found `i -> 0 `i 135  ]
+"235
+[; ;C:/Users/ASUS/Downloads/sensor.c: 235:     {
+{
+"236
+[; ;C:/Users/ASUS/Downloads/sensor.c: 236:         for(p = 0; p < 6; p++)
+{
+[e = _p -> -> 0 `i `uc ]
+[e $ < -> _p `i -> 6 `i 136  ]
+[e $U 137  ]
+[e :U 136 ]
+"237
+[; ;C:/Users/ASUS/Downloads/sensor.c: 237:         {
+{
+"238
+[; ;C:/Users/ASUS/Downloads/sensor.c: 238:             RTC_Dat_Chan(p);
+[e ( _RTC_Dat_Chan (1 _p ]
+"239
+[; ;C:/Users/ASUS/Downloads/sensor.c: 239:             if(DS_Thu_Chan())
+[e $ ! != -> ( _DS_Thu_Chan ..  `i -> 0 `i 139  ]
+"240
+[; ;C:/Users/ASUS/Downloads/sensor.c: 240:             {
+{
+"241
+[; ;C:/Users/ASUS/Downloads/sensor.c: 241:                 found = 1;
+[e = _found -> -> 1 `i `uc ]
+"242
+[; ;C:/Users/ASUS/Downloads/sensor.c: 242:                 break;
+[e $U 137  ]
+"243
+[; ;C:/Users/ASUS/Downloads/sensor.c: 243:             }
+}
+[e :U 139 ]
+"244
+[; ;C:/Users/ASUS/Downloads/sensor.c: 244:         }
+}
+"236
+[; ;C:/Users/ASUS/Downloads/sensor.c: 236:         for(p = 0; p < 6; p++)
+[e ++ _p -> -> 1 `i `uc ]
+[e $ < -> _p `i -> 6 `i 136  ]
+[e :U 137 ]
+"244
+[; ;C:/Users/ASUS/Downloads/sensor.c: 244:         }
+}
+"245
+[; ;C:/Users/ASUS/Downloads/sensor.c: 245:         if(!found)
+[e $ ! ! != -> _found `i -> 0 `i 140  ]
+"246
+[; ;C:/Users/ASUS/Downloads/sensor.c: 246:             RTC_Dat_Chan(0);
+[e ( _RTC_Dat_Chan (1 -> -> 0 `i `uc ]
+[e :U 140 ]
+"247
+[; ;C:/Users/ASUS/Downloads/sensor.c: 247:         RTC_Doc();
+[e ( _RTC_Doc ..  ]
+"248
+[; ;C:/Users/ASUS/Downloads/sensor.c: 248:     }
+}
+[e :U 135 ]
+"250
+[; ;C:/Users/ASUS/Downloads/sensor.c: 250:     rtc_s_cu = rtc_s;
+[e = _rtc_s_cu _rtc_s ]
+"251
+[; ;C:/Users/ASUS/Downloads/sensor.c: 251: }
+[e :UE 125 ]
+}
+"256
+[; ;C:/Users/ASUS/Downloads/sensor.c: 256: void RTC_Cap_Nhat(void)
+[v _RTC_Cap_Nhat `(v ~T0 @X0 1 ef ]
+"257
+[; ;C:/Users/ASUS/Downloads/sensor.c: 257: {
+{
+[e :U _RTC_Cap_Nhat ]
+[f ]
+"258
+[; ;C:/Users/ASUS/Downloads/sensor.c: 258:     unsigned char ok_cu, ngay_cu, diff;
+[v _ok_cu `uc ~T0 @X0 1 a ]
+[v _ngay_cu `uc ~T0 @X0 1 a ]
+[v _diff `uc ~T0 @X0 1 a ]
+"259
+[; ;C:/Users/ASUS/Downloads/sensor.c: 259:     unsigned char s0, m0, h0, d0, mo0, y0;
+[v _s0 `uc ~T0 @X0 1 a ]
+[v _m0 `uc ~T0 @X0 1 a ]
+[v _h0 `uc ~T0 @X0 1 a ]
+[v _d0 `uc ~T0 @X0 1 a ]
+[v _mo0 `uc ~T0 @X0 1 a ]
+[v _y0 `uc ~T0 @X0 1 a ]
+"260
+[; ;C:/Users/ASUS/Downloads/sensor.c: 260:     unsigned int t_cu, t_moi, dm;
+[v _t_cu `ui ~T0 @X0 1 a ]
+[v _t_moi `ui ~T0 @X0 1 a ]
+[v _dm `ui ~T0 @X0 1 a ]
+"262
+[; ;C:/Users/ASUS/Downloads/sensor.c: 262:     ok_cu = rtc_ok;
+[e = _ok_cu _rtc_ok ]
+"263
+[; ;C:/Users/ASUS/Downloads/sensor.c: 263:     ngay_cu = rtc_ngay_ok;
+[e = _ngay_cu _rtc_ngay_ok ]
+"264
+[; ;C:/Users/ASUS/Downloads/sensor.c: 264:     s0 = rtc_s;
+[e = _s0 _rtc_s ]
+"265
+[; ;C:/Users/ASUS/Downloads/sensor.c: 265:     m0 = rtc_m;
+[e = _m0 _rtc_m ]
+"266
+[; ;C:/Users/ASUS/Downloads/sensor.c: 266:     h0 = rtc_h;
+[e = _h0 _rtc_h ]
+"267
+[; ;C:/Users/ASUS/Downloads/sensor.c: 267:     d0 = rtc_d;
+[e = _d0 _rtc_d ]
+"268
+[; ;C:/Users/ASUS/Downloads/sensor.c: 268:     mo0 = rtc_mo;
+[e = _mo0 _rtc_mo ]
+"269
+[; ;C:/Users/ASUS/Downloads/sensor.c: 269:     y0 = rtc_y;
+[e = _y0 _rtc_y ]
+"270
+[; ;C:/Users/ASUS/Downloads/sensor.c: 270:     t_cu = (unsigned int)h0 * 60 + m0;
+[e = _t_cu + * -> _h0 `ui -> -> 60 `i `ui -> _m0 `ui ]
+"272
+[; ;C:/Users/ASUS/Downloads/sensor.c: 272:     RTC_Doc();
+[e ( _RTC_Doc ..  ]
+"274
+[; ;C:/Users/ASUS/Downloads/sensor.c: 274:     if(!rtc_ok)
+[e $ ! ! != -> _rtc_ok `i -> 0 `i 142  ]
+"275
+[; ;C:/Users/ASUS/Downloads/sensor.c: 275:         return;
+[e $UE 141  ]
+[e :U 142 ]
+"277
+[; ;C:/Users/ASUS/Downloads/sensor.c: 277:     if(ok_cu)
+[e $ ! != -> _ok_cu `i -> 0 `i 143  ]
+"278
+[; ;C:/Users/ASUS/Downloads/sensor.c: 278:     {
+{
+"279
+[; ;C:/Users/ASUS/Downloads/sensor.c: 279:         diff = (unsigned char)(rtc_s + 60 - s0);
+[e = _diff -> - + -> _rtc_s `i -> 60 `i -> _s0 `i `uc ]
+"280
+[; ;C:/Users/ASUS/Downloads/sensor.c: 280:         if(diff >= 60)
+[e $ ! >= -> _diff `i -> 60 `i 144  ]
+"281
+[; ;C:/Users/ASUS/Downloads/sensor.c: 281:             diff -= 60;
+[e =- _diff -> -> 60 `i `uc ]
+[e :U 144 ]
+"283
+[; ;C:/Users/ASUS/Downloads/sensor.c: 283:         t_moi = (unsigned int)rtc_h * 60 + rtc_m;
+[e = _t_moi + * -> _rtc_h `ui -> -> 60 `i `ui -> _rtc_m `ui ]
+"284
+[; ;C:/Users/ASUS/Downloads/sensor.c: 284:         dm = (t_moi + 1440 - t_cu) % 1440;
+[e = _dm % - + _t_moi -> -> 1440 `i `ui _t_cu -> -> 1440 `i `ui ]
+"286
+[; ;C:/Users/ASUS/Downloads/sensor.c: 286:         if(diff > 3 || dm > 1)
+[e $ ! || > -> _diff `i -> 3 `i > _dm -> -> 1 `i `ui 145  ]
+"287
+[; ;C:/Users/ASUS/Downloads/sensor.c: 287:         {
+{
+"288
+[; ;C:/Users/ASUS/Downloads/sensor.c: 288:             rtc_s = s0;
+[e = _rtc_s _s0 ]
+"289
+[; ;C:/Users/ASUS/Downloads/sensor.c: 289:             rtc_m = m0;
+[e = _rtc_m _m0 ]
+"290
+[; ;C:/Users/ASUS/Downloads/sensor.c: 290:             rtc_h = h0;
+[e = _rtc_h _h0 ]
+"291
+[; ;C:/Users/ASUS/Downloads/sensor.c: 291:             rtc_d = d0;
+[e = _rtc_d _d0 ]
+"292
+[; ;C:/Users/ASUS/Downloads/sensor.c: 292:             rtc_mo = mo0;
+[e = _rtc_mo _mo0 ]
+"293
+[; ;C:/Users/ASUS/Downloads/sensor.c: 293:             rtc_y = y0;
+[e = _rtc_y _y0 ]
+"294
+[; ;C:/Users/ASUS/Downloads/sensor.c: 294:             rtc_ngay_ok = ngay_cu;
+[e = _rtc_ngay_ok _ngay_cu ]
+"296
+[; ;C:/Users/ASUS/Downloads/sensor.c: 296:             rtc_err++;
+[e ++ _rtc_err -> -> 1 `i `uc ]
+"297
+[; ;C:/Users/ASUS/Downloads/sensor.c: 297:             if(rtc_err >= 5)
+[e $ ! >= -> _rtc_err `i -> 5 `i 146  ]
+"298
+[; ;C:/Users/ASUS/Downloads/sensor.c: 298:             {
+{
+"299
+[; ;C:/Users/ASUS/Downloads/sensor.c: 299:                 rtc_err = 0;
+[e = _rtc_err -> -> 0 `i `uc ]
+"300
+[; ;C:/Users/ASUS/Downloads/sensor.c: 300:                 RTC_Doc();
+[e ( _RTC_Doc ..  ]
+"301
+[; ;C:/Users/ASUS/Downloads/sensor.c: 301:                 rtc_s_cu = rtc_s;
+[e = _rtc_s_cu _rtc_s ]
+"302
+[; ;C:/Users/ASUS/Downloads/sensor.c: 302:             }
+}
+[e :U 146 ]
+"303
+[; ;C:/Users/ASUS/Downloads/sensor.c: 303:             return;
+[e $UE 141  ]
+"304
+[; ;C:/Users/ASUS/Downloads/sensor.c: 304:         }
+}
+[e :U 145 ]
+"305
+[; ;C:/Users/ASUS/Downloads/sensor.c: 305:         rtc_err = 0;
+[e = _rtc_err -> -> 0 `i `uc ]
+"308
+[; ;C:/Users/ASUS/Downloads/sensor.c: 308:         if(ngay_cu && t_moi >= t_cu &&
+[e $ ! && && != -> _ngay_cu `i -> 0 `i >= _t_moi _t_cu || || != -> _rtc_d `i -> _d0 `i != -> _rtc_mo `i -> _mo0 `i != -> _rtc_y `i -> _y0 `i 147  ]
+"310
+[; ;C:/Users/ASUS/Downloads/sensor.c: 310:         {
+{
+"311
+[; ;C:/Users/ASUS/Downloads/sensor.c: 311:             rtc_d = d0;
+[e = _rtc_d _d0 ]
+"312
+[; ;C:/Users/ASUS/Downloads/sensor.c: 312:             rtc_mo = mo0;
+[e = _rtc_mo _mo0 ]
+"313
+[; ;C:/Users/ASUS/Downloads/sensor.c: 313:             rtc_y = y0;
+[e = _rtc_y _y0 ]
+"314
+[; ;C:/Users/ASUS/Downloads/sensor.c: 314:         }
+}
+[e :U 147 ]
+"316
+[; ;C:/Users/ASUS/Downloads/sensor.c: 316:         if(diff > 0)
+[e $ ! > -> _diff `i -> 0 `i 148  ]
+"317
+[; ;C:/Users/ASUS/Downloads/sensor.c: 317:         {
+{
+"318
+[; ;C:/Users/ASUS/Downloads/sensor.c: 318:             if((unsigned int)T_cho + diff > 250)
+[e $ ! > + -> _T_cho `ui -> _diff `ui -> -> 250 `i `ui 149  ]
+"319
+[; ;C:/Users/ASUS/Downloads/sensor.c: 319:                 T_cho = 250;
+[e = _T_cho -> -> 250 `i `uc ]
+[e $U 150  ]
+"320
+[; ;C:/Users/ASUS/Downloads/sensor.c: 320:             else
+[e :U 149 ]
+"321
+[; ;C:/Users/ASUS/Downloads/sensor.c: 321:                 T_cho += diff;
+[e =+ _T_cho -> _diff `uc ]
+[e :U 150 ]
+"322
+[; ;C:/Users/ASUS/Downloads/sensor.c: 322:         }
+}
+[e :U 148 ]
+"323
+[; ;C:/Users/ASUS/Downloads/sensor.c: 323:     }
+}
+[e :U 143 ]
+"325
+[; ;C:/Users/ASUS/Downloads/sensor.c: 325:     rtc_s_cu = rtc_s;
+[e = _rtc_s_cu _rtc_s ]
+"326
+[; ;C:/Users/ASUS/Downloads/sensor.c: 326: }
+[e :UE 141 ]
+}
+"337
+[; ;C:/Users/ASUS/Downloads/sensor.c: 337: unsigned char DHT_Cho(unsigned char muc)
+[v _DHT_Cho `(uc ~T0 @X0 1 ef1`uc ]
+"338
+[; ;C:/Users/ASUS/Downloads/sensor.c: 338: {
+{
+[e :U _DHT_Cho ]
+"337
+[; ;C:/Users/ASUS/Downloads/sensor.c: 337: unsigned char DHT_Cho(unsigned char muc)
+[v _muc `uc ~T0 @X0 1 r1 ]
+"338
+[; ;C:/Users/ASUS/Downloads/sensor.c: 338: {
+[f ]
+"339
+[; ;C:/Users/ASUS/Downloads/sensor.c: 339:     unsigned char t = 0;
+[v _t `uc ~T0 @X0 1 a ]
+[e = _t -> -> 0 `i `uc ]
+"341
+[; ;C:/Users/ASUS/Downloads/sensor.c: 341:     while((RA0 ? 1 : 0) != muc)
+[e $U 152  ]
+[e :U 153 ]
+"342
+[; ;C:/Users/ASUS/Downloads/sensor.c: 342:     {
+{
+"343
+[; ;C:/Users/ASUS/Downloads/sensor.c: 343:         _delay((unsigned long)((2)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 2 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"344
+[; ;C:/Users/ASUS/Downloads/sensor.c: 344:         t++;
+[e ++ _t -> -> 1 `i `uc ]
+"345
+[; ;C:/Users/ASUS/Downloads/sensor.c: 345:         if(t >= 60)
+[e $ ! >= -> _t `i -> 60 `i 155  ]
+"346
+[; ;C:/Users/ASUS/Downloads/sensor.c: 346:             return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 151  ]
+[e :U 155 ]
+"347
+[; ;C:/Users/ASUS/Downloads/sensor.c: 347:     }
+}
+[e :U 152 ]
+"341
+[; ;C:/Users/ASUS/Downloads/sensor.c: 341:     while((RA0 ? 1 : 0) != muc)
+[e $ != ? _RA0 : -> 1 `i -> 0 `i -> _muc `i 153  ]
+[e :U 154 ]
+"348
+[; ;C:/Users/ASUS/Downloads/sensor.c: 348:     return 1;
+[e ) -> -> 1 `i `uc ]
+[e $UE 151  ]
+"349
+[; ;C:/Users/ASUS/Downloads/sensor.c: 349: }
+[e :UE 151 ]
+}
+"352
+[; ;C:/Users/ASUS/Downloads/sensor.c: 352: unsigned char DHT_Doc(void)
+[v _DHT_Doc `(uc ~T0 @X0 1 ef ]
+"353
+[; ;C:/Users/ASUS/Downloads/sensor.c: 353: {
+{
+[e :U _DHT_Doc ]
+[f ]
+"354
+[; ;C:/Users/ASUS/Downloads/sensor.c: 354:     unsigned char b[5], i, j, d, ok;
+[v _b `uc ~T0 @X0 -> 5 `i a ]
+[v _i `uc ~T0 @X0 1 a ]
+[v _j `uc ~T0 @X0 1 a ]
+[v _d `uc ~T0 @X0 1 a ]
+[v _ok `uc ~T0 @X0 1 a ]
+"356
+[; ;C:/Users/ASUS/Downloads/sensor.c: 356:     RA0 = 0;
+[e = _RA0 -> -> 0 `i `b ]
+"357
+[; ;C:/Users/ASUS/Downloads/sensor.c: 357:     TRISA0 = 0;
+[e = _TRISA0 -> -> 0 `i `b ]
+"358
+[; ;C:/Users/ASUS/Downloads/sensor.c: 358:     _delay((unsigned long)((20)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 20 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"360
+[; ;C:/Users/ASUS/Downloads/sensor.c: 360:     do { GIE = 0; } while(GIE);
+[e :U 159 ]
+{
+[e = _GIE -> -> 0 `i `b ]
+}
+[e $ _GIE 159  ]
+[e :U 158 ]
+"361
+[; ;C:/Users/ASUS/Downloads/sensor.c: 361:     TRISA0 = 1;
+[e = _TRISA0 -> -> 1 `i `b ]
+"363
+[; ;C:/Users/ASUS/Downloads/sensor.c: 363:     ok = 0;
+[e = _ok -> -> 0 `i `uc ]
+"364
+[; ;C:/Users/ASUS/Downloads/sensor.c: 364:     if(DHT_Cho(0) && DHT_Cho(1) && DHT_Cho(0))
+[e $ ! && && != -> ( _DHT_Cho (1 -> -> 0 `i `uc `i -> 0 `i != -> ( _DHT_Cho (1 -> -> 1 `i `uc `i -> 0 `i != -> ( _DHT_Cho (1 -> -> 0 `i `uc `i -> 0 `i 160  ]
+"365
+[; ;C:/Users/ASUS/Downloads/sensor.c: 365:     {
+{
+"366
+[; ;C:/Users/ASUS/Downloads/sensor.c: 366:         ok = 1;
+[e = _ok -> -> 1 `i `uc ]
+"367
+[; ;C:/Users/ASUS/Downloads/sensor.c: 367:         for(i = 0; i < 5 && ok; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $U 164  ]
+[e :U 161 ]
+"368
+[; ;C:/Users/ASUS/Downloads/sensor.c: 368:         {
+{
+"369
+[; ;C:/Users/ASUS/Downloads/sensor.c: 369:             d = 0;
+[e = _d -> -> 0 `i `uc ]
+"370
+[; ;C:/Users/ASUS/Downloads/sensor.c: 370:             for(j = 0; j < 8; j++)
+{
+[e = _j -> -> 0 `i `uc ]
+[e $ < -> _j `i -> 8 `i 165  ]
+[e $U 166  ]
+[e :U 165 ]
+"371
+[; ;C:/Users/ASUS/Downloads/sensor.c: 371:             {
+{
+"372
+[; ;C:/Users/ASUS/Downloads/sensor.c: 372:                 if(!DHT_Cho(1))
+[e $ ! ! != -> ( _DHT_Cho (1 -> -> 1 `i `uc `i -> 0 `i 168  ]
+"373
+[; ;C:/Users/ASUS/Downloads/sensor.c: 373:                 {
+{
+"374
+[; ;C:/Users/ASUS/Downloads/sensor.c: 374:                     ok = 0;
+[e = _ok -> -> 0 `i `uc ]
+"375
+[; ;C:/Users/ASUS/Downloads/sensor.c: 375:                     break;
+[e $U 166  ]
+"376
+[; ;C:/Users/ASUS/Downloads/sensor.c: 376:                 }
+}
+[e :U 168 ]
+"377
+[; ;C:/Users/ASUS/Downloads/sensor.c: 377:                 _delay((unsigned long)((40)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 40 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"378
+[; ;C:/Users/ASUS/Downloads/sensor.c: 378:                 d <<= 1;
+[e =<< _d -> -> 1 `i `uc ]
+"379
+[; ;C:/Users/ASUS/Downloads/sensor.c: 379:                 if(RA0)
+[e $ ! _RA0 169  ]
+"380
+[; ;C:/Users/ASUS/Downloads/sensor.c: 380:                     d |= 1;
+[e =| _d -> -> 1 `i `uc ]
+[e :U 169 ]
+"381
+[; ;C:/Users/ASUS/Downloads/sensor.c: 381:                 if(!DHT_Cho(0))
+[e $ ! ! != -> ( _DHT_Cho (1 -> -> 0 `i `uc `i -> 0 `i 170  ]
+"382
+[; ;C:/Users/ASUS/Downloads/sensor.c: 382:                 {
+{
+"383
+[; ;C:/Users/ASUS/Downloads/sensor.c: 383:                     ok = 0;
+[e = _ok -> -> 0 `i `uc ]
+"384
+[; ;C:/Users/ASUS/Downloads/sensor.c: 384:                     break;
+[e $U 166  ]
+"385
+[; ;C:/Users/ASUS/Downloads/sensor.c: 385:                 }
+}
+[e :U 170 ]
+"386
+[; ;C:/Users/ASUS/Downloads/sensor.c: 386:             }
+}
+"370
+[; ;C:/Users/ASUS/Downloads/sensor.c: 370:             for(j = 0; j < 8; j++)
+[e ++ _j -> -> 1 `i `uc ]
+[e $ < -> _j `i -> 8 `i 165  ]
+[e :U 166 ]
+"386
+[; ;C:/Users/ASUS/Downloads/sensor.c: 386:             }
+}
+"387
+[; ;C:/Users/ASUS/Downloads/sensor.c: 387:             b[i] = d;
+[e = *U + &U _b * -> _i `ux -> -> # *U &U _b `ui `ux _d ]
+"388
+[; ;C:/Users/ASUS/Downloads/sensor.c: 388:         }
+}
+"367
+[; ;C:/Users/ASUS/Downloads/sensor.c: 367:         for(i = 0; i < 5 && ok; i++)
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 164 ]
+[e $ && < -> _i `i -> 5 `i != -> _ok `i -> 0 `i 161  ]
+[e :U 162 ]
+"388
+[; ;C:/Users/ASUS/Downloads/sensor.c: 388:         }
+}
+"389
+[; ;C:/Users/ASUS/Downloads/sensor.c: 389:     }
+}
+[e :U 160 ]
+"391
+[; ;C:/Users/ASUS/Downloads/sensor.c: 391:     GIE = 1;
+[e = _GIE -> -> 1 `i `b ]
+"393
+[; ;C:/Users/ASUS/Downloads/sensor.c: 393:     if(ok && (unsigned char)(b[0] + b[1] + b[2] + b[3]) == b[4])
+[e $ ! && != -> _ok `i -> 0 `i == -> -> + + + -> *U + &U _b * -> -> -> 0 `i `ui `ux -> -> # *U &U _b `ui `ux `i -> *U + &U _b * -> -> -> 1 `i `ui `ux -> -> # *U &U _b `ui `ux `i -> *U + &U _b * -> -> -> 2 `i `ui `ux -> -> # *U &U _b `ui `ux `i -> *U + &U _b * -> -> -> 3 `i `ui `ux -> -> # *U &U _b `ui `ux `i `uc `i -> *U + &U _b * -> -> -> 4 `i `ui `ux -> -> # *U &U _b `ui `ux `i 171  ]
+"394
+[; ;C:/Users/ASUS/Downloads/sensor.c: 394:     {
+{
+"395
+[; ;C:/Users/ASUS/Downloads/sensor.c: 395:         dht_t = b[2];
+[e = _dht_t *U + &U _b * -> -> -> 2 `i `ui `ux -> -> # *U &U _b `ui `ux ]
+"396
+[; ;C:/Users/ASUS/Downloads/sensor.c: 396:         return 1;
+[e ) -> -> 1 `i `uc ]
+[e $UE 156  ]
+"397
+[; ;C:/Users/ASUS/Downloads/sensor.c: 397:     }
+}
+[e :U 171 ]
+"399
+[; ;C:/Users/ASUS/Downloads/sensor.c: 399:     return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 156  ]
+"400
+[; ;C:/Users/ASUS/Downloads/sensor.c: 400: }
+[e :UE 156 ]
+}
+"403
+[; ;C:/Users/ASUS/Downloads/sensor.c: 403: void Do_Nhiet_Do(void)
+[v _Do_Nhiet_Do `(v ~T0 @X0 1 ef ]
+"404
+[; ;C:/Users/ASUS/Downloads/sensor.c: 404: {
+{
+[e :U _Do_Nhiet_Do ]
+[f ]
+"405
+[; ;C:/Users/ASUS/Downloads/sensor.c: 405:     if(DHT_Doc())
+[e $ ! != -> ( _DHT_Doc ..  `i -> 0 `i 173  ]
+"406
+[; ;C:/Users/ASUS/Downloads/sensor.c: 406:     {
+{
+"407
+[; ;C:/Users/ASUS/Downloads/sensor.c: 407:         nhiet_do = dht_t;
+[e = _nhiet_do _dht_t ]
+"408
+[; ;C:/Users/ASUS/Downloads/sensor.c: 408:         dht_ok = 1;
+[e = _dht_ok -> -> 1 `i `uc ]
+"409
+[; ;C:/Users/ASUS/Downloads/sensor.c: 409:         dht_loi = 0;
+[e = _dht_loi -> -> 0 `i `uc ]
+"410
+[; ;C:/Users/ASUS/Downloads/sensor.c: 410:         dem_nd = 30 - 1;
+[e = _dem_nd -> - -> 30 `i -> 1 `i `uc ]
+"411
+[; ;C:/Users/ASUS/Downloads/sensor.c: 411:     }
+}
+[e $U 174  ]
+"412
+[; ;C:/Users/ASUS/Downloads/sensor.c: 412:     else
+[e :U 173 ]
+"413
+[; ;C:/Users/ASUS/Downloads/sensor.c: 413:     {
+{
+"414
+[; ;C:/Users/ASUS/Downloads/sensor.c: 414:         if(dht_loi < 250)
+[e $ ! < -> _dht_loi `i -> 250 `i 175  ]
+"415
+[; ;C:/Users/ASUS/Downloads/sensor.c: 415:             dht_loi++;
+[e ++ _dht_loi -> -> 1 `i `uc ]
+[e :U 175 ]
+"416
+[; ;C:/Users/ASUS/Downloads/sensor.c: 416:         if(dht_loi >= 3)
+[e $ ! >= -> _dht_loi `i -> 3 `i 176  ]
+"417
+[; ;C:/Users/ASUS/Downloads/sensor.c: 417:         {
+{
+"418
+[; ;C:/Users/ASUS/Downloads/sensor.c: 418:             dht_ok = 0;
+[e = _dht_ok -> -> 0 `i `uc ]
+"419
+[; ;C:/Users/ASUS/Downloads/sensor.c: 419:             nhiet_do = 0;
+[e = _nhiet_do -> -> 0 `i `uc ]
+"420
+[; ;C:/Users/ASUS/Downloads/sensor.c: 420:         }
+}
+[e :U 176 ]
+"421
+[; ;C:/Users/ASUS/Downloads/sensor.c: 421:         dem_nd = 14;
+[e = _dem_nd -> -> 14 `i `uc ]
+"422
+[; ;C:/Users/ASUS/Downloads/sensor.c: 422:     }
+}
+[e :U 174 ]
+"423
+[; ;C:/Users/ASUS/Downloads/sensor.c: 423: }
+[e :UE 172 ]
+}
+"430
+[; ;C:/Users/ASUS/Downloads/sensor.c: 430: unsigned int Do_1_Lan(void)
+[v _Do_1_Lan `(ui ~T0 @X0 1 ef ]
+"431
+[; ;C:/Users/ASUS/Downloads/sensor.c: 431: {
+{
+[e :U _Do_1_Lan ]
+[f ]
+"432
+[; ;C:/Users/ASUS/Downloads/sensor.c: 432:     unsigned int t;
+[v _t `ui ~T0 @X0 1 a ]
+"434
+[; ;C:/Users/ASUS/Downloads/sensor.c: 434:     TMR1ON = 0;
+[e = _TMR1ON -> -> 0 `i `b ]
+"435
+[; ;C:/Users/ASUS/Downloads/sensor.c: 435:     TMR1H = 0;
+[e = _TMR1H -> -> 0 `i `uc ]
+"436
+[; ;C:/Users/ASUS/Downloads/sensor.c: 436:     TMR1L = 0;
+[e = _TMR1L -> -> 0 `i `uc ]
+"438
+[; ;C:/Users/ASUS/Downloads/sensor.c: 438:     RD3 = 1;
+[e = _RD3 -> -> 1 `i `b ]
+"439
+[; ;C:/Users/ASUS/Downloads/sensor.c: 439:     _delay((unsigned long)((12)*(20000000/4000000.0)));
+[e ( __delay (1 -> * -> -> 12 `i `d / -> -> 20000000 `l `d .4000000.0 `ul ]
+"440
+[; ;C:/Users/ASUS/Downloads/sensor.c: 440:     RD3 = 0;
+[e = _RD3 -> -> 0 `i `b ]
+"442
+[; ;C:/Users/ASUS/Downloads/sensor.c: 442:     TMR1ON = 1;
+[e = _TMR1ON -> -> 1 `i `b ]
+"443
+[; ;C:/Users/ASUS/Downloads/sensor.c: 443:     while(RD2 == 0)
+[e $U 178  ]
+[e :U 179 ]
+"444
+[; ;C:/Users/ASUS/Downloads/sensor.c: 444:     {
+{
+"445
+[; ;C:/Users/ASUS/Downloads/sensor.c: 445:         if(TMR1H >= 0x10)
+[e $ ! >= -> _TMR1H `i -> 16 `i 181  ]
+"446
+[; ;C:/Users/ASUS/Downloads/sensor.c: 446:         {
+{
+"447
+[; ;C:/Users/ASUS/Downloads/sensor.c: 447:             TMR1ON = 0;
+[e = _TMR1ON -> -> 0 `i `b ]
+"448
+[; ;C:/Users/ASUS/Downloads/sensor.c: 448:             return 999;
+[e ) -> -> 999 `i `ui ]
+[e $UE 177  ]
+"449
+[; ;C:/Users/ASUS/Downloads/sensor.c: 449:         }
+}
+[e :U 181 ]
+"450
+[; ;C:/Users/ASUS/Downloads/sensor.c: 450:     }
+}
+[e :U 178 ]
+"443
+[; ;C:/Users/ASUS/Downloads/sensor.c: 443:     while(RD2 == 0)
+[e $ == -> _RD2 `i -> 0 `i 179  ]
+[e :U 180 ]
+"452
+[; ;C:/Users/ASUS/Downloads/sensor.c: 452:     TMR1ON = 0;
+[e = _TMR1ON -> -> 0 `i `b ]
+"453
+[; ;C:/Users/ASUS/Downloads/sensor.c: 453:     TMR1H = 0;
+[e = _TMR1H -> -> 0 `i `uc ]
+"454
+[; ;C:/Users/ASUS/Downloads/sensor.c: 454:     TMR1L = 0;
+[e = _TMR1L -> -> 0 `i `uc ]
+"455
+[; ;C:/Users/ASUS/Downloads/sensor.c: 455:     TMR1ON = 1;
+[e = _TMR1ON -> -> 1 `i `b ]
+"457
+[; ;C:/Users/ASUS/Downloads/sensor.c: 457:     while(RD2 == 1)
+[e $U 182  ]
+[e :U 183 ]
+"458
+[; ;C:/Users/ASUS/Downloads/sensor.c: 458:     {
+{
+"459
+[; ;C:/Users/ASUS/Downloads/sensor.c: 459:         if(TMR1H >= 0x47)
+[e $ ! >= -> _TMR1H `i -> 71 `i 185  ]
+"460
+[; ;C:/Users/ASUS/Downloads/sensor.c: 460:         {
+{
+"461
+[; ;C:/Users/ASUS/Downloads/sensor.c: 461:             TMR1ON = 0;
+[e = _TMR1ON -> -> 0 `i `b ]
+"462
+[; ;C:/Users/ASUS/Downloads/sensor.c: 462:             return 999;
+[e ) -> -> 999 `i `ui ]
+[e $UE 177  ]
+"463
+[; ;C:/Users/ASUS/Downloads/sensor.c: 463:         }
+}
+[e :U 185 ]
+"464
+[; ;C:/Users/ASUS/Downloads/sensor.c: 464:     }
+}
+[e :U 182 ]
+"457
+[; ;C:/Users/ASUS/Downloads/sensor.c: 457:     while(RD2 == 1)
+[e $ == -> _RD2 `i -> 1 `i 183  ]
+[e :U 184 ]
+"466
+[; ;C:/Users/ASUS/Downloads/sensor.c: 466:     TMR1ON = 0;
+[e = _TMR1ON -> -> 0 `i `b ]
+"468
+[; ;C:/Users/ASUS/Downloads/sensor.c: 468:     t = ((unsigned int)TMR1H << 8) | TMR1L;
+[e = _t | << -> _TMR1H `ui -> 8 `i -> _TMR1L `ui ]
+"469
+[; ;C:/Users/ASUS/Downloads/sensor.c: 469:     t = t / 72;
+[e = _t / _t -> -> 72 `i `ui ]
+"471
+[; ;C:/Users/ASUS/Downloads/sensor.c: 471:     if(t < 2 || t > 250)
+[e $ ! || < _t -> -> 2 `i `ui > _t -> -> 250 `i `ui 186  ]
+"472
+[; ;C:/Users/ASUS/Downloads/sensor.c: 472:         return 999;
+[e ) -> -> 999 `i `ui ]
+[e $UE 177  ]
+[e :U 186 ]
+"474
+[; ;C:/Users/ASUS/Downloads/sensor.c: 474:     return t;
+[e ) _t ]
+[e $UE 177  ]
+"475
+[; ;C:/Users/ASUS/Downloads/sensor.c: 475: }
+[e :UE 177 ]
+}
+"477
+[; ;C:/Users/ASUS/Downloads/sensor.c: 477: unsigned int Do_Khoang_Cach(void)
+[v _Do_Khoang_Cach `(ui ~T0 @X0 1 ef ]
+"478
+[; ;C:/Users/ASUS/Downloads/sensor.c: 478: {
+{
+[e :U _Do_Khoang_Cach ]
+[f ]
+"479
+[; ;C:/Users/ASUS/Downloads/sensor.c: 479:     unsigned int a0, a1, a2, tmp;
+[v _a0 `ui ~T0 @X0 1 a ]
+[v _a1 `ui ~T0 @X0 1 a ]
+[v _a2 `ui ~T0 @X0 1 a ]
+[v _tmp `ui ~T0 @X0 1 a ]
+"481
+[; ;C:/Users/ASUS/Downloads/sensor.c: 481:     a0 = Do_1_Lan();
+[e = _a0 ( _Do_1_Lan ..  ]
+"482
+[; ;C:/Users/ASUS/Downloads/sensor.c: 482:     _delay((unsigned long)((25)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 25 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"483
+[; ;C:/Users/ASUS/Downloads/sensor.c: 483:     a1 = Do_1_Lan();
+[e = _a1 ( _Do_1_Lan ..  ]
+"484
+[; ;C:/Users/ASUS/Downloads/sensor.c: 484:     _delay((unsigned long)((25)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 25 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"485
+[; ;C:/Users/ASUS/Downloads/sensor.c: 485:     a2 = Do_1_Lan();
+[e = _a2 ( _Do_1_Lan ..  ]
+"488
+[; ;C:/Users/ASUS/Downloads/sensor.c: 488:     if(a0 > a1) { tmp = a0; a0 = a1; a1 = tmp; }
+[e $ ! > _a0 _a1 188  ]
+{
+[e = _tmp _a0 ]
+[e = _a0 _a1 ]
+[e = _a1 _tmp ]
+}
+[e :U 188 ]
+"489
+[; ;C:/Users/ASUS/Downloads/sensor.c: 489:     if(a1 > a2) { tmp = a1; a1 = a2; a2 = tmp; }
+[e $ ! > _a1 _a2 189  ]
+{
+[e = _tmp _a1 ]
+[e = _a1 _a2 ]
+[e = _a2 _tmp ]
+}
+[e :U 189 ]
+"490
+[; ;C:/Users/ASUS/Downloads/sensor.c: 490:     if(a0 > a1) { tmp = a0; a0 = a1; a1 = tmp; }
+[e $ ! > _a0 _a1 190  ]
+{
+[e = _tmp _a0 ]
+[e = _a0 _a1 ]
+[e = _a1 _tmp ]
+}
+[e :U 190 ]
+"492
+[; ;C:/Users/ASUS/Downloads/sensor.c: 492:     return a1;
+[e ) _a1 ]
+[e $UE 187  ]
+"493
+[; ;C:/Users/ASUS/Downloads/sensor.c: 493: }
+[e :UE 187 ]
+}
+"500
+[; ;C:/Users/ASUS/Downloads/sensor.c: 500: unsigned char FC51_Co_Tay(unsigned char cho_phep)
+[v _FC51_Co_Tay `(uc ~T0 @X0 1 ef1`uc ]
+"501
+[; ;C:/Users/ASUS/Downloads/sensor.c: 501: {
+{
+[e :U _FC51_Co_Tay ]
+"500
+[; ;C:/Users/ASUS/Downloads/sensor.c: 500: unsigned char FC51_Co_Tay(unsigned char cho_phep)
+[v _cho_phep `uc ~T0 @X0 1 r1 ]
+"501
+[; ;C:/Users/ASUS/Downloads/sensor.c: 501: {
+[f ]
+"502
+[; ;C:/Users/ASUS/Downloads/sensor.c: 502:     if(!co_ngat)
+[e $ ! ! != -> _co_ngat `i -> 0 `i 192  ]
+"503
+[; ;C:/Users/ASUS/Downloads/sensor.c: 503:         return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 191  ]
+[e :U 192 ]
+"505
+[; ;C:/Users/ASUS/Downloads/sensor.c: 505:     co_ngat = 0;
+[e = _co_ngat -> -> 0 `i `uc ]
+"506
+[; ;C:/Users/ASUS/Downloads/sensor.c: 506:     if(cho_phep && (unsigned int)(ms - t_vay) >= 800)
+[e $ ! && != -> _cho_phep `i -> 0 `i >= - _ms _t_vay -> -> 800 `i `ui 193  ]
+"507
+[; ;C:/Users/ASUS/Downloads/sensor.c: 507:     {
+{
+"508
+[; ;C:/Users/ASUS/Downloads/sensor.c: 508:         t_vay = ms;
+[e = _t_vay _ms ]
+"509
+[; ;C:/Users/ASUS/Downloads/sensor.c: 509:         return 1;
+[e ) -> -> 1 `i `uc ]
+[e $UE 191  ]
+"510
+[; ;C:/Users/ASUS/Downloads/sensor.c: 510:     }
+}
+[e :U 193 ]
+"511
+[; ;C:/Users/ASUS/Downloads/sensor.c: 511:     return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 191  ]
+"512
+[; ;C:/Users/ASUS/Downloads/sensor.c: 512: }
+[e :UE 191 ]
+}

@@ -1,0 +1,2847 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"150 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 150: extern unsigned char che_do;
+[v _che_do `uc ~T0 @X0 0 e ]
+"153
+[; ;C:/Users/ASUS/Downloads/main.h: 153: extern unsigned char cb_nd_on;
+[v _cb_nd_on `uc ~T0 @X0 0 e ]
+"152
+[; ;C:/Users/ASUS/Downloads/main.h: 152: extern unsigned char cb_kc_on;
+[v _cb_kc_on `uc ~T0 @X0 0 e ]
+"155
+[; ;C:/Users/ASUS/Downloads/main.h: 155: extern unsigned char nd_en;
+[v _nd_en `uc ~T0 @X0 0 e ]
+"145
+[; ;C:/Users/ASUS/Downloads/main.h: 145: extern unsigned char dem_nd;
+[v _dem_nd `uc ~T0 @X0 0 e ]
+"141
+[; ;C:/Users/ASUS/Downloads/main.h: 141: extern unsigned char nhiet_do;
+[v _nhiet_do `uc ~T0 @X0 0 e ]
+"142
+[; ;C:/Users/ASUS/Downloads/main.h: 142: extern unsigned char dht_ok;
+[v _dht_ok `uc ~T0 @X0 0 e ]
+"143
+[; ;C:/Users/ASUS/Downloads/main.h: 143: extern unsigned char dht_loi;
+[v _dht_loi `uc ~T0 @X0 0 e ]
+"154
+[; ;C:/Users/ASUS/Downloads/main.h: 154: extern unsigned char kc_en;
+[v _kc_en `uc ~T0 @X0 0 e ]
+"146
+[; ;C:/Users/ASUS/Downloads/main.h: 146: extern unsigned char dem_kc;
+[v _dem_kc `uc ~T0 @X0 0 e ]
+"147
+[; ;C:/Users/ASUS/Downloads/main.h: 147: extern unsigned int khoang_cach;
+[v _khoang_cach `ui ~T0 @X0 0 e ]
+"172
+[; ;C:/Users/ASUS/Downloads/main.h: 172: extern unsigned char kc_vp;
+[v _kc_vp `uc ~T0 @X0 0 e ]
+"170
+[; ;C:/Users/ASUS/Downloads/main.h: 170: extern unsigned char bz_kc;
+[v _bz_kc `uc ~T0 @X0 0 e ]
+"183
+[; ;C:/Users/ASUS/Downloads/main.h: 183: extern unsigned char tb_cnt;
+[v _tb_cnt `uc ~T0 @X0 0 e ]
+"182
+[; ;C:/Users/ASUS/Downloads/main.h: 182: extern unsigned char tb_loai;
+[v _tb_loai `uc ~T0 @X0 0 e ]
+"151
+[; ;C:/Users/ASUS/Downloads/main.h: 151: extern unsigned char quat_on;
+[v _quat_on `uc ~T0 @X0 0 e ]
+"165
+[; ;C:/Users/ASUS/Downloads/main.h: 165: extern unsigned char duty_hien_tai;
+[v _duty_hien_tai `uc ~T0 @X0 0 e ]
+"156
+[; ;C:/Users/ASUS/Downloads/main.h: 156: extern unsigned char cfg[6];
+[v _cfg `uc ~T0 @X0 -> 0 `x e ]
+"163
+[; ;C:/Users/ASUS/Downloads/main.h: 163: extern unsigned char auto_ep;
+[v _auto_ep `uc ~T0 @X0 0 e ]
+"164
+[; ;C:/Users/ASUS/Downloads/main.h: 164: extern unsigned char tb_im;
+[v _tb_im `uc ~T0 @X0 0 e ]
+"28 C:/Users/ASUS/Downloads/control.h
+[; ;C:/Users/ASUS/Downloads/control.h: 28: void Dieu_Khien_Quat(void);
+[v _Dieu_Khien_Quat `(v ~T0 @X0 0 ef ]
+"201 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 201: extern unsigned char can_ve;
+[v _can_ve `uc ~T0 @X0 0 e ]
+"202
+[; ;C:/Users/ASUS/Downloads/main.h: 202: extern unsigned char hu_cm;
+[v _hu_cm `uc ~T0 @X0 0 e ]
+"2950 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2950: extern volatile __bit TRISC1 __attribute__((address(0x439)));
+[v _TRISC1 `Vb ~T0 @X0 0 e@1081 ]
+"2695
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2695: extern volatile __bit RC1 __attribute__((address(0x39)));
+[v _RC1 `Vb ~T0 @X0 0 e@57 ]
+"1800
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1800: extern volatile unsigned char PR2 __attribute__((address(0x092)));
+[v _PR2 `Vuc ~T0 @X0 0 e@146 ]
+"1078
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1078: extern volatile unsigned char CCP2CON __attribute__((address(0x01D)));
+[v _CCP2CON `Vuc ~T0 @X0 0 e@29 ]
+"1064
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1064: extern volatile unsigned char CCPR2L __attribute__((address(0x01B)));
+[v _CCPR2L `Vuc ~T0 @X0 0 e@27 ]
+"721
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 721: extern volatile unsigned char T2CON __attribute__((address(0x012)));
+[v _T2CON `Vuc ~T0 @X0 0 e@18 ]
+"197 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 197: extern unsigned char dich;
+[v _dich `uc ~T0 @X0 0 e ]
+"200
+[; ;C:/Users/ASUS/Downloads/main.h: 200: extern unsigned char tg_pos;
+[v _tg_pos `uc ~T0 @X0 0 e ]
+"199
+[; ;C:/Users/ASUS/Downloads/main.h: 199: extern unsigned char nhap_d, nhap_mo, nhap_y;
+[v _nhap_mo `uc ~T0 @X0 0 e ]
+[v _nhap_y `uc ~T0 @X0 0 e ]
+[v _nhap_d `uc ~T0 @X0 0 e ]
+"198
+[; ;C:/Users/ASUS/Downloads/main.h: 198: extern unsigned int nhap_val;
+[v _nhap_val `ui ~T0 @X0 0 e ]
+"195
+[; ;C:/Users/ASUS/Downloads/main.h: 195: extern unsigned char man_cha;
+[v _man_cha `uc ~T0 @X0 0 e ]
+"179
+[; ;C:/Users/ASUS/Downloads/main.h: 179: extern unsigned char co_hen_gio;
+[v _co_hen_gio `uc ~T0 @X0 0 e ]
+"178
+[; ;C:/Users/ASUS/Downloads/main.h: 178: extern unsigned int hen_gio;
+[v _hen_gio `ui ~T0 @X0 0 e ]
+"131
+[; ;C:/Users/ASUS/Downloads/main.h: 131: extern unsigned char rtc_ok;
+[v _rtc_ok `uc ~T0 @X0 0 e ]
+"129
+[; ;C:/Users/ASUS/Downloads/main.h: 129: extern unsigned char rtc_h, rtc_m, rtc_s;
+[v _rtc_h `uc ~T0 @X0 0 e ]
+[v _rtc_m `uc ~T0 @X0 0 e ]
+"132
+[; ;C:/Users/ASUS/Downloads/main.h: 132: extern unsigned char rtc_ngay_ok;
+[v _rtc_ngay_ok `uc ~T0 @X0 0 e ]
+"130
+[; ;C:/Users/ASUS/Downloads/main.h: 130: extern unsigned char rtc_d, rtc_mo, rtc_y;
+[v _rtc_d `uc ~T0 @X0 0 e ]
+[v _rtc_mo `uc ~T0 @X0 0 e ]
+[v _rtc_y `uc ~T0 @X0 0 e ]
+"194
+[; ;C:/Users/ASUS/Downloads/main.h: 194: extern unsigned char man_hinh;
+[v _man_hinh `uc ~T0 @X0 0 e ]
+"126
+[; ;C:/Users/ASUS/Downloads/main.h: 126: extern unsigned char T_cho;
+[v _T_cho `uc ~T0 @X0 0 e ]
+"15 C:/Users/ASUS/Downloads/sensor.h
+[; ;C:/Users/ASUS/Downloads/sensor.h: 15: void RTC_Ghi(unsigned char h, unsigned char m);
+[v _RTC_Ghi `(v ~T0 @X0 0 ef2`uc`uc ]
+"13
+[; ;C:/Users/ASUS/Downloads/sensor.h: 13: void RTC_Doc(void);
+[v _RTC_Doc `(v ~T0 @X0 0 ef ]
+"134 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 134: extern unsigned char rtc_s_cu;
+[v _rtc_s_cu `uc ~T0 @X0 0 e ]
+"129
+[; ;C:/Users/ASUS/Downloads/main.h: 129: extern unsigned char rtc_h, rtc_m, rtc_s;
+[v _rtc_s `uc ~T0 @X0 0 e ]
+"135
+[; ;C:/Users/ASUS/Downloads/main.h: 135: extern unsigned char rtc_err;
+[v _rtc_err `uc ~T0 @X0 0 e ]
+"16 C:/Users/ASUS/Downloads/sensor.h
+[; ;C:/Users/ASUS/Downloads/sensor.h: 16: void RTC_Ghi_Ngay(unsigned char d, unsigned char mo, unsigned char y);
+[v _RTC_Ghi_Ngay `(v ~T0 @X0 0 ef3`uc`uc`uc ]
+"196 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 196: extern unsigned char con_tro;
+[v _con_tro `uc ~T0 @X0 0 e ]
+"187
+[; ;C:/Users/ASUS/Downloads/main.h: 187: extern unsigned char mk_len;
+[v _mk_len `uc ~T0 @X0 0 e ]
+"188
+[; ;C:/Users/ASUS/Downloads/main.h: 188: extern unsigned char mk_cur;
+[v _mk_cur `uc ~T0 @X0 0 e ]
+"191
+[; ;C:/Users/ASUS/Downloads/main.h: 191: extern unsigned char mk_loi;
+[v _mk_loi `uc ~T0 @X0 0 e ]
+"186
+[; ;C:/Users/ASUS/Downloads/main.h: 186: extern unsigned char mk_buf[4];
+[v _mk_buf `uc ~T0 @X0 -> 0 `x e ]
+"189
+[; ;C:/Users/ASUS/Downloads/main.h: 189: extern unsigned char mk_sai;
+[v _mk_sai `uc ~T0 @X0 0 e ]
+"171
+[; ;C:/Users/ASUS/Downloads/main.h: 171: extern unsigned char bz_mk;
+[v _bz_mk `uc ~T0 @X0 0 e ]
+"190
+[; ;C:/Users/ASUS/Downloads/main.h: 190: extern unsigned char mk_khoa;
+[v _mk_khoa `uc ~T0 @X0 0 e ]
+"21 C:/Users/ASUS/Downloads/display.h
+[; ;C:/Users/ASUS/Downloads/display.h: 21: unsigned char So_Muc(void);
+[v _So_Muc `(uc ~T0 @X0 0 ef ]
+"162 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 162: extern unsigned char quat_tu_dong;
+[v _quat_tu_dong `uc ~T0 @X0 0 e ]
+"11 C:/Users/ASUS/Downloads/display.h
+[; ;C:/Users/ASUS/Downloads/display.h: 11: void Bao(unsigned char loai);
+[v _Bao `(v ~T0 @X0 0 ef1`uc ]
+"167 C:/Users/ASUS/Downloads/main.h
+[; ;C:/Users/ASUS/Downloads/main.h: 167: extern unsigned char quat_kick;
+[v _quat_kick `uc ~T0 @X0 0 e ]
+"166
+[; ;C:/Users/ASUS/Downloads/main.h: 166: extern unsigned char duty_pwm;
+[v _duty_pwm `uc ~T0 @X0 0 e ]
+"169
+[; ;C:/Users/ASUS/Downloads/main.h: 169: extern unsigned char bz_hen;
+[v _bz_hen `uc ~T0 @X0 0 e ]
+"168
+[; ;C:/Users/ASUS/Downloads/main.h: 168: extern unsigned char bz_cnt;
+[v _bz_cnt `uc ~T0 @X0 0 e ]
+"2740 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2740: extern volatile __bit RD1 __attribute__((address(0x41)));
+[v _RD1 `Vb ~T0 @X0 0 e@65 ]
+"2701
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2701: extern volatile __bit RC3 __attribute__((address(0x3B)));
+[v _RC3 `Vb ~T0 @X0 0 e@59 ]
+"2692
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2692: extern volatile __bit RC0 __attribute__((address(0x38)));
+[v _RC0 `Vb ~T0 @X0 0 e@56 ]
+"38 D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 38: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"45
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 45: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"52
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 52: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"59
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 59: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"145
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 145: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"152
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 152: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"202
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 202: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"264
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 264: __asm("PORTC equ 07h");
+[; <" PORTC equ 07h ;# ">
+"326
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 326: __asm("PORTD equ 08h");
+[; <" PORTD equ 08h ;# ">
+"388
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 388: __asm("PORTE equ 09h");
+[; <" PORTE equ 09h ;# ">
+"420
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 420: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"440
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 440: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"518
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 518: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"580
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 580: __asm("PIR2 equ 0Dh");
+[; <" PIR2 equ 0Dh ;# ">
+"620
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 620: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"627
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 627: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"634
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 634: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"641
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 641: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"716
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 716: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"723
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 723: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"794
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 794: __asm("SSPBUF equ 013h");
+[; <" SSPBUF equ 013h ;# ">
+"801
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 801: __asm("SSPCON equ 014h");
+[; <" SSPCON equ 014h ;# ">
+"871
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 871: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"878
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 878: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"885
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 885: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"892
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 892: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"950
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 950: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"1045
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1045: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"1052
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1052: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"1059
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1059: __asm("CCPR2 equ 01Bh");
+[; <" CCPR2 equ 01Bh ;# ">
+"1066
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1066: __asm("CCPR2L equ 01Bh");
+[; <" CCPR2L equ 01Bh ;# ">
+"1073
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1073: __asm("CCPR2H equ 01Ch");
+[; <" CCPR2H equ 01Ch ;# ">
+"1080
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1080: __asm("CCP2CON equ 01Dh");
+[; <" CCP2CON equ 01Dh ;# ">
+"1138
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1138: __asm("ADRESH equ 01Eh");
+[; <" ADRESH equ 01Eh ;# ">
+"1145
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1145: __asm("ADCON0 equ 01Fh");
+[; <" ADCON0 equ 01Fh ;# ">
+"1241
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1241: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"1311
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1311: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"1361
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1361: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1423
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1423: __asm("TRISC equ 087h");
+[; <" TRISC equ 087h ;# ">
+"1485
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1485: __asm("TRISD equ 088h");
+[; <" TRISD equ 088h ;# ">
+"1547
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1547: __asm("TRISE equ 089h");
+[; <" TRISE equ 089h ;# ">
+"1604
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1604: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1666
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1666: __asm("PIE2 equ 08Dh");
+[; <" PIE2 equ 08Dh ;# ">
+"1706
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1706: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1740
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1740: __asm("SSPCON2 equ 091h");
+[; <" SSPCON2 equ 091h ;# ">
+"1802
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1802: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1809
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1809: __asm("SSPADD equ 093h");
+[; <" SSPADD equ 093h ;# ">
+"1816
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1816: __asm("SSPSTAT equ 094h");
+[; <" SSPSTAT equ 094h ;# ">
+"1985
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1985: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"2066
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2066: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"2073
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2073: __asm("CMCON equ 09Ch");
+[; <" CMCON equ 09Ch ;# ">
+"2143
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2143: __asm("CVRCON equ 09Dh");
+[; <" CVRCON equ 09Dh ;# ">
+"2208
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2208: __asm("ADRESL equ 09Eh");
+[; <" ADRESL equ 09Eh ;# ">
+"2215
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2215: __asm("ADCON1 equ 09Fh");
+[; <" ADCON1 equ 09Fh ;# ">
+"2274
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2274: __asm("EEDATA equ 010Ch");
+[; <" EEDATA equ 010Ch ;# ">
+"2281
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2281: __asm("EEADR equ 010Dh");
+[; <" EEADR equ 010Dh ;# ">
+"2288
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2288: __asm("EEDATH equ 010Eh");
+[; <" EEDATH equ 010Eh ;# ">
+"2295
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2295: __asm("EEADRH equ 010Fh");
+[; <" EEADRH equ 010Fh ;# ">
+"2302
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2302: __asm("EECON1 equ 018Ch");
+[; <" EECON1 equ 018Ch ;# ">
+"2347
+[; ;D:/pic/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2347: __asm("EECON2 equ 018Dh");
+[; <" EECON2 equ 018Dh ;# ">
+"17 C:/Users/ASUS/Downloads/control.c
+[; ;C:/Users/ASUS/Downloads/control.c: 17: const unsigned char CF_MIN[6] = {0, 10, 0, 10, 20, 5};
+[v _CF_MIN `Cuc ~T0 @X0 -> 6 `i e ]
+[i _CF_MIN
+:U ..
+-> -> 0 `i `uc
+-> -> 10 `i `uc
+-> -> 0 `i `uc
+-> -> 10 `i `uc
+-> -> 20 `i `uc
+-> -> 5 `i `uc
+..
+]
+"18
+[; ;C:/Users/ASUS/Downloads/control.c: 18: const unsigned char CF_MAX[6] = {0, 100, 0, 50, 50, 100};
+[v _CF_MAX `Cuc ~T0 @X0 -> 6 `i e ]
+[i _CF_MAX
+:U ..
+-> -> 0 `i `uc
+-> -> 100 `i `uc
+-> -> 0 `i `uc
+-> -> 50 `i `uc
+-> -> 50 `i `uc
+-> -> 100 `i `uc
+..
+]
+"19
+[; ;C:/Users/ASUS/Downloads/control.c: 19: const unsigned char CF_BUOC[6] = {0, 10, 0, 1, 1, 5};
+[v _CF_BUOC `Cuc ~T0 @X0 -> 6 `i e ]
+[i _CF_BUOC
+:U ..
+-> -> 0 `i `uc
+-> -> 10 `i `uc
+-> -> 0 `i `uc
+-> -> 1 `i `uc
+-> -> 1 `i `uc
+-> -> 5 `i `uc
+..
+]
+"20
+[; ;C:/Users/ASUS/Downloads/control.c: 20: const unsigned char CF_MD[6] = {0, 100, 0, 30, 35, 20};
+[v _CF_MD `Cuc ~T0 @X0 -> 6 `i e ]
+[i _CF_MD
+:U ..
+-> -> 0 `i `uc
+-> -> 100 `i `uc
+-> -> 0 `i `uc
+-> -> 30 `i `uc
+-> -> 35 `i `uc
+-> -> 20 `i `uc
+..
+]
+"23
+[; ;C:/Users/ASUS/Downloads/control.c: 23: const unsigned int buoc_gio[4] = {600, 60, 10, 1};
+[v _buoc_gio `Cui ~T0 @X0 -> 4 `i e ]
+[i _buoc_gio
+:U ..
+-> -> 600 `i `ui
+-> -> 60 `i `ui
+-> -> 10 `i `ui
+-> -> 1 `i `ui
+..
+]
+"25
+[; ;C:/Users/ASUS/Downloads/control.c: 25: const unsigned char MAT_KHAU[4] = {'1', '2', '3', '4'};
+[v _MAT_KHAU `Cuc ~T0 @X0 -> 4 `i e ]
+[i _MAT_KHAU
+:U ..
+-> -> 49 `ui `uc
+-> -> 50 `ui `uc
+-> -> 51 `ui `uc
+-> -> 52 `ui `uc
+..
+]
+"32
+[; ;C:/Users/ASUS/Downloads/control.c: 32: void Cam_Bien_Dong_Bo(void)
+[v _Cam_Bien_Dong_Bo `(v ~T0 @X0 1 ef ]
+"33
+[; ;C:/Users/ASUS/Downloads/control.c: 33: {
+{
+[e :U _Cam_Bien_Dong_Bo ]
+[f ]
+"34
+[; ;C:/Users/ASUS/Downloads/control.c: 34:     unsigned char nd, kc;
+[v _nd `uc ~T0 @X0 1 a ]
+[v _kc `uc ~T0 @X0 1 a ]
+"36
+[; ;C:/Users/ASUS/Downloads/control.c: 36:     nd = (che_do == 0 || cb_nd_on) ? 1 : 0;
+[e = _nd -> ? || == -> _che_do `i -> 0 `i != -> _cb_nd_on `i -> 0 `i : -> 1 `i -> 0 `i `uc ]
+"37
+[; ;C:/Users/ASUS/Downloads/control.c: 37:     kc = (che_do == 0 || cb_kc_on) ? 1 : 0;
+[e = _kc -> ? || == -> _che_do `i -> 0 `i != -> _cb_kc_on `i -> 0 `i : -> 1 `i -> 0 `i `uc ]
+"39
+[; ;C:/Users/ASUS/Downloads/control.c: 39:     if(nd != nd_en)
+[e $ ! != -> _nd `i -> _nd_en `i 100  ]
+"40
+[; ;C:/Users/ASUS/Downloads/control.c: 40:     {
+{
+"41
+[; ;C:/Users/ASUS/Downloads/control.c: 41:         nd_en = nd;
+[e = _nd_en _nd ]
+"42
+[; ;C:/Users/ASUS/Downloads/control.c: 42:         if(nd)
+[e $ ! != -> _nd `i -> 0 `i 101  ]
+"43
+[; ;C:/Users/ASUS/Downloads/control.c: 43:             dem_nd = 0;
+[e = _dem_nd -> -> 0 `i `uc ]
+[e $U 102  ]
+"44
+[; ;C:/Users/ASUS/Downloads/control.c: 44:         else
+[e :U 101 ]
+"45
+[; ;C:/Users/ASUS/Downloads/control.c: 45:         {
+{
+"46
+[; ;C:/Users/ASUS/Downloads/control.c: 46:             nhiet_do = 0;
+[e = _nhiet_do -> -> 0 `i `uc ]
+"47
+[; ;C:/Users/ASUS/Downloads/control.c: 47:             dht_ok = 0;
+[e = _dht_ok -> -> 0 `i `uc ]
+"48
+[; ;C:/Users/ASUS/Downloads/control.c: 48:             dht_loi = 0;
+[e = _dht_loi -> -> 0 `i `uc ]
+"49
+[; ;C:/Users/ASUS/Downloads/control.c: 49:         }
+}
+[e :U 102 ]
+"50
+[; ;C:/Users/ASUS/Downloads/control.c: 50:     }
+}
+[e :U 100 ]
+"52
+[; ;C:/Users/ASUS/Downloads/control.c: 52:     if(kc != kc_en)
+[e $ ! != -> _kc `i -> _kc_en `i 103  ]
+"53
+[; ;C:/Users/ASUS/Downloads/control.c: 53:     {
+{
+"54
+[; ;C:/Users/ASUS/Downloads/control.c: 54:         kc_en = kc;
+[e = _kc_en _kc ]
+"55
+[; ;C:/Users/ASUS/Downloads/control.c: 55:         if(kc)
+[e $ ! != -> _kc `i -> 0 `i 104  ]
+"56
+[; ;C:/Users/ASUS/Downloads/control.c: 56:             dem_kc = 3;
+[e = _dem_kc -> -> 3 `i `uc ]
+[e $U 105  ]
+"57
+[; ;C:/Users/ASUS/Downloads/control.c: 57:         else
+[e :U 104 ]
+"58
+[; ;C:/Users/ASUS/Downloads/control.c: 58:         {
+{
+"59
+[; ;C:/Users/ASUS/Downloads/control.c: 59:             khoang_cach = 999;
+[e = _khoang_cach -> -> 999 `i `ui ]
+"60
+[; ;C:/Users/ASUS/Downloads/control.c: 60:             kc_vp = 0;
+[e = _kc_vp -> -> 0 `i `uc ]
+"61
+[; ;C:/Users/ASUS/Downloads/control.c: 61:             bz_kc = 0;
+[e = _bz_kc -> -> 0 `i `uc ]
+"62
+[; ;C:/Users/ASUS/Downloads/control.c: 62:             if(tb_cnt > 0 && tb_loai == 7)
+[e $ ! && > -> _tb_cnt `i -> 0 `i == -> _tb_loai `i -> 7 `i 106  ]
+"63
+[; ;C:/Users/ASUS/Downloads/control.c: 63:                 tb_cnt = 0;
+[e = _tb_cnt -> -> 0 `i `uc ]
+[e :U 106 ]
+"64
+[; ;C:/Users/ASUS/Downloads/control.c: 64:         }
+}
+[e :U 105 ]
+"65
+[; ;C:/Users/ASUS/Downloads/control.c: 65:     }
+}
+[e :U 103 ]
+"66
+[; ;C:/Users/ASUS/Downloads/control.c: 66: }
+[e :UE 99 ]
+}
+"71
+[; ;C:/Users/ASUS/Downloads/control.c: 71: void Dat_Che_Do(unsigned char m, unsigned char q)
+[v _Dat_Che_Do `(v ~T0 @X0 1 ef2`uc`uc ]
+"72
+[; ;C:/Users/ASUS/Downloads/control.c: 72: {
+{
+[e :U _Dat_Che_Do ]
+"71
+[; ;C:/Users/ASUS/Downloads/control.c: 71: void Dat_Che_Do(unsigned char m, unsigned char q)
+[v _m `uc ~T0 @X0 1 r1 ]
+[v _q `uc ~T0 @X0 1 r2 ]
+"72
+[; ;C:/Users/ASUS/Downloads/control.c: 72: {
+[f ]
+"73
+[; ;C:/Users/ASUS/Downloads/control.c: 73:     if(m == 1)
+[e $ ! == -> _m `i -> 1 `i 108  ]
+"74
+[; ;C:/Users/ASUS/Downloads/control.c: 74:     {
+{
+"75
+[; ;C:/Users/ASUS/Downloads/control.c: 75:         if(q == 2)
+[e $ ! == -> _q `i -> 2 `i 109  ]
+"76
+[; ;C:/Users/ASUS/Downloads/control.c: 76:             quat_on = (che_do == 0) ? ((duty_hien_tai > 0) ? 1 : 0) : quat_on;
+[e = _quat_on -> ? == -> _che_do `i -> 0 `i : ? > -> _duty_hien_tai `i -> 0 `i : -> 1 `i -> 0 `i -> _quat_on `i `uc ]
+[e $U 110  ]
+"77
+[; ;C:/Users/ASUS/Downloads/control.c: 77:         else
+[e :U 109 ]
+"78
+[; ;C:/Users/ASUS/Downloads/control.c: 78:             quat_on = q;
+[e = _quat_on _q ]
+[e :U 110 ]
+"80
+[; ;C:/Users/ASUS/Downloads/control.c: 80:         if(cfg[1] < 10)
+[e $ ! < -> *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 10 `i 111  ]
+"81
+[; ;C:/Users/ASUS/Downloads/control.c: 81:             cfg[1] = 100;
+[e = *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux -> -> 100 `i `uc ]
+[e :U 111 ]
+"82
+[; ;C:/Users/ASUS/Downloads/control.c: 82:     }
+}
+[e $U 112  ]
+"83
+[; ;C:/Users/ASUS/Downloads/control.c: 83:     else
+[e :U 108 ]
+"84
+[; ;C:/Users/ASUS/Downloads/control.c: 84:     {
+{
+"85
+[; ;C:/Users/ASUS/Downloads/control.c: 85:         auto_ep = 0;
+[e = _auto_ep -> -> 0 `i `uc ]
+"86
+[; ;C:/Users/ASUS/Downloads/control.c: 86:         tb_im = 30;
+[e = _tb_im -> -> 30 `i `uc ]
+"87
+[; ;C:/Users/ASUS/Downloads/control.c: 87:     }
+}
+[e :U 112 ]
+"89
+[; ;C:/Users/ASUS/Downloads/control.c: 89:     che_do = m;
+[e = _che_do _m ]
+"90
+[; ;C:/Users/ASUS/Downloads/control.c: 90:     Cam_Bien_Dong_Bo();
+[e ( _Cam_Bien_Dong_Bo ..  ]
+"91
+[; ;C:/Users/ASUS/Downloads/control.c: 91:     Dieu_Khien_Quat();
+[e ( _Dieu_Khien_Quat ..  ]
+"92
+[; ;C:/Users/ASUS/Downloads/control.c: 92:     can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+"93
+[; ;C:/Users/ASUS/Downloads/control.c: 93: }
+[e :UE 107 ]
+}
+"99
+[; ;C:/Users/ASUS/Downloads/control.c: 99: void Chuyen_Che_Do(unsigned char m, unsigned char q)
+[v _Chuyen_Che_Do `(v ~T0 @X0 1 ef2`uc`uc ]
+"100
+[; ;C:/Users/ASUS/Downloads/control.c: 100: {
+{
+[e :U _Chuyen_Che_Do ]
+"99
+[; ;C:/Users/ASUS/Downloads/control.c: 99: void Chuyen_Che_Do(unsigned char m, unsigned char q)
+[v _m `uc ~T0 @X0 1 r1 ]
+[v _q `uc ~T0 @X0 1 r2 ]
+"100
+[; ;C:/Users/ASUS/Downloads/control.c: 100: {
+[f ]
+"101
+[; ;C:/Users/ASUS/Downloads/control.c: 101:     unsigned char cu_auto, moi_auto;
+[v _cu_auto `uc ~T0 @X0 1 a ]
+[v _moi_auto `uc ~T0 @X0 1 a ]
+"103
+[; ;C:/Users/ASUS/Downloads/control.c: 103:     if(m == che_do && q == 2)
+[e $ ! && == -> _m `i -> _che_do `i == -> _q `i -> 2 `i 114  ]
+"104
+[; ;C:/Users/ASUS/Downloads/control.c: 104:         return;
+[e $UE 113  ]
+[e :U 114 ]
+"106
+[; ;C:/Users/ASUS/Downloads/control.c: 106:     cu_auto = (che_do == 0) ? 1 : 0;
+[e = _cu_auto -> ? == -> _che_do `i -> 0 `i : -> 1 `i -> 0 `i `uc ]
+"107
+[; ;C:/Users/ASUS/Downloads/control.c: 107:     moi_auto = (m == 0) ? 1 : 0;
+[e = _moi_auto -> ? == -> _m `i -> 0 `i : -> 1 `i -> 0 `i `uc ]
+"109
+[; ;C:/Users/ASUS/Downloads/control.c: 109:     Dat_Che_Do(m, q);
+[e ( _Dat_Che_Do (2 , _m _q ]
+"113
+[; ;C:/Users/ASUS/Downloads/control.c: 113:     if(cu_auto != moi_auto)
+[e $ ! != -> _cu_auto `i -> _moi_auto `i 115  ]
+"114
+[; ;C:/Users/ASUS/Downloads/control.c: 114:         hu_cm = moi_auto ? 1 : 2;
+[e = _hu_cm -> ? != -> _moi_auto `i -> 0 `i : -> 1 `i -> 2 `i `uc ]
+[e :U 115 ]
+"116
+[; ;C:/Users/ASUS/Downloads/control.c: 116:     can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+"117
+[; ;C:/Users/ASUS/Downloads/control.c: 117: }
+[e :UE 113 ]
+}
+"126
+[; ;C:/Users/ASUS/Downloads/control.c: 126: void PWM_Init(void)
+[v _PWM_Init `(v ~T0 @X0 1 ef ]
+"127
+[; ;C:/Users/ASUS/Downloads/control.c: 127: {
+{
+[e :U _PWM_Init ]
+[f ]
+"128
+[; ;C:/Users/ASUS/Downloads/control.c: 128:     TRISC1 = 0;
+[e = _TRISC1 -> -> 0 `i `b ]
+"129
+[; ;C:/Users/ASUS/Downloads/control.c: 129:     RC1 = 0;
+[e = _RC1 -> -> 0 `i `b ]
+"130
+[; ;C:/Users/ASUS/Downloads/control.c: 130:     PR2 = 249;
+[e = _PR2 -> -> 249 `i `uc ]
+"131
+[; ;C:/Users/ASUS/Downloads/control.c: 131:     CCP2CON = 0x00;
+[e = _CCP2CON -> -> 0 `i `uc ]
+"132
+[; ;C:/Users/ASUS/Downloads/control.c: 132:     CCPR2L = 0;
+[e = _CCPR2L -> -> 0 `i `uc ]
+"133
+[; ;C:/Users/ASUS/Downloads/control.c: 133:     T2CON = 0x25;
+[e = _T2CON -> -> 37 `i `uc ]
+"134
+[; ;C:/Users/ASUS/Downloads/control.c: 134: }
+[e :UE 116 ]
+}
+"136
+[; ;C:/Users/ASUS/Downloads/control.c: 136: void PWM_Set_Duty(unsigned char duty)
+[v _PWM_Set_Duty `(v ~T0 @X0 1 ef1`uc ]
+"137
+[; ;C:/Users/ASUS/Downloads/control.c: 137: {
+{
+[e :U _PWM_Set_Duty ]
+"136
+[; ;C:/Users/ASUS/Downloads/control.c: 136: void PWM_Set_Duty(unsigned char duty)
+[v _duty `uc ~T0 @X0 1 r1 ]
+"137
+[; ;C:/Users/ASUS/Downloads/control.c: 137: {
+[f ]
+"138
+[; ;C:/Users/ASUS/Downloads/control.c: 138:     unsigned int v;
+[v _v `ui ~T0 @X0 1 a ]
+"140
+[; ;C:/Users/ASUS/Downloads/control.c: 140:     if(duty == 0)
+[e $ ! == -> _duty `i -> 0 `i 118  ]
+"141
+[; ;C:/Users/ASUS/Downloads/control.c: 141:     {
+{
+"142
+[; ;C:/Users/ASUS/Downloads/control.c: 142:         CCP2CON = 0x00;
+[e = _CCP2CON -> -> 0 `i `uc ]
+"143
+[; ;C:/Users/ASUS/Downloads/control.c: 143:         RC1 = 0;
+[e = _RC1 -> -> 0 `i `b ]
+"144
+[; ;C:/Users/ASUS/Downloads/control.c: 144:         return;
+[e $UE 117  ]
+"145
+[; ;C:/Users/ASUS/Downloads/control.c: 145:     }
+}
+[e :U 118 ]
+"147
+[; ;C:/Users/ASUS/Downloads/control.c: 147:     if(duty > 100)
+[e $ ! > -> _duty `i -> 100 `i 119  ]
+"148
+[; ;C:/Users/ASUS/Downloads/control.c: 148:         duty = 100;
+[e = _duty -> -> 100 `i `uc ]
+[e :U 119 ]
+"150
+[; ;C:/Users/ASUS/Downloads/control.c: 150:     v = (unsigned int)duty * 10;
+[e = _v * -> _duty `ui -> -> 10 `i `ui ]
+"152
+[; ;C:/Users/ASUS/Downloads/control.c: 152:     CCPR2L = (unsigned char)(v >> 2);
+[e = _CCPR2L -> >> _v -> 2 `i `uc ]
+"153
+[; ;C:/Users/ASUS/Downloads/control.c: 153:     CCP2CON = (unsigned char)(0x0C | ((v & 0x03) << 4));
+[e = _CCP2CON -> | -> -> 12 `i `ui << & _v -> -> 3 `i `ui -> 4 `i `uc ]
+"154
+[; ;C:/Users/ASUS/Downloads/control.c: 154: }
+[e :UE 117 ]
+}
+"160
+[; ;C:/Users/ASUS/Downloads/control.c: 160: unsigned char PWM_Map(unsigned char d)
+[v _PWM_Map `(uc ~T0 @X0 1 ef1`uc ]
+"161
+[; ;C:/Users/ASUS/Downloads/control.c: 161: {
+{
+[e :U _PWM_Map ]
+"160
+[; ;C:/Users/ASUS/Downloads/control.c: 160: unsigned char PWM_Map(unsigned char d)
+[v _d `uc ~T0 @X0 1 r1 ]
+"161
+[; ;C:/Users/ASUS/Downloads/control.c: 161: {
+[f ]
+"162
+[; ;C:/Users/ASUS/Downloads/control.c: 162:     if(d == 0)
+[e $ ! == -> _d `i -> 0 `i 121  ]
+"163
+[; ;C:/Users/ASUS/Downloads/control.c: 163:         return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 120  ]
+[e :U 121 ]
+"164
+[; ;C:/Users/ASUS/Downloads/control.c: 164:     if(d >= 70)
+[e $ ! >= -> _d `i -> 70 `i 122  ]
+"165
+[; ;C:/Users/ASUS/Downloads/control.c: 165:         return (d > 100) ? 100 : d;
+[e ) -> ? > -> _d `i -> 100 `i : -> 100 `i -> _d `i `uc ]
+[e $UE 120  ]
+[e :U 122 ]
+"167
+[; ;C:/Users/ASUS/Downloads/control.c: 167:     d = (unsigned char)(d / 10);
+[e = _d -> / -> _d `i -> 10 `i `uc ]
+"168
+[; ;C:/Users/ASUS/Downloads/control.c: 168:     if(d == 0)
+[e $ ! == -> _d `i -> 0 `i 123  ]
+"169
+[; ;C:/Users/ASUS/Downloads/control.c: 169:         d = 1;
+[e = _d -> -> 1 `i `uc ]
+[e :U 123 ]
+"170
+[; ;C:/Users/ASUS/Downloads/control.c: 170:     return d;
+[e ) _d ]
+[e $UE 120  ]
+"171
+[; ;C:/Users/ASUS/Downloads/control.c: 171: }
+[e :UE 120 ]
+}
+"178
+[; ;C:/Users/ASUS/Downloads/control.c: 178: unsigned char Ngay_Max(unsigned char mo, unsigned char y)
+[v _Ngay_Max `(uc ~T0 @X0 1 ef2`uc`uc ]
+"179
+[; ;C:/Users/ASUS/Downloads/control.c: 179: {
+{
+[e :U _Ngay_Max ]
+"178
+[; ;C:/Users/ASUS/Downloads/control.c: 178: unsigned char Ngay_Max(unsigned char mo, unsigned char y)
+[v _mo `uc ~T0 @X0 1 r1 ]
+[v _y `uc ~T0 @X0 1 r2 ]
+"179
+[; ;C:/Users/ASUS/Downloads/control.c: 179: {
+[f ]
+"180
+[; ;C:/Users/ASUS/Downloads/control.c: 180:     if(mo == 2)
+[e $ ! == -> _mo `i -> 2 `i 125  ]
+"181
+[; ;C:/Users/ASUS/Downloads/control.c: 181:         return (y & 3) ? 28 : 29;
+[e ) -> ? != & -> _y `i -> 3 `i -> 0 `i : -> 28 `i -> 29 `i `uc ]
+[e $UE 124  ]
+[e :U 125 ]
+"182
+[; ;C:/Users/ASUS/Downloads/control.c: 182:     if(mo == 4 || mo == 6 || mo == 9 || mo == 11)
+[e $ ! || || || == -> _mo `i -> 4 `i == -> _mo `i -> 6 `i == -> _mo `i -> 9 `i == -> _mo `i -> 11 `i 126  ]
+"183
+[; ;C:/Users/ASUS/Downloads/control.c: 183:         return 30;
+[e ) -> -> 30 `i `uc ]
+[e $UE 124  ]
+[e :U 126 ]
+"184
+[; ;C:/Users/ASUS/Downloads/control.c: 184:     return 31;
+[e ) -> -> 31 `i `uc ]
+[e $UE 124  ]
+"185
+[; ;C:/Users/ASUS/Downloads/control.c: 185: }
+[e :UE 124 ]
+}
+"190
+[; ;C:/Users/ASUS/Downloads/control.c: 190: void Dieu_Chinh(unsigned char tang, unsigned char nho)
+[v _Dieu_Chinh `(v ~T0 @X0 1 ef2`uc`uc ]
+"191
+[; ;C:/Users/ASUS/Downloads/control.c: 191: {
+{
+[e :U _Dieu_Chinh ]
+"190
+[; ;C:/Users/ASUS/Downloads/control.c: 190: void Dieu_Chinh(unsigned char tang, unsigned char nho)
+[v _tang `uc ~T0 @X0 1 r1 ]
+[v _nho `uc ~T0 @X0 1 r2 ]
+"191
+[; ;C:/Users/ASUS/Downloads/control.c: 191: {
+[f ]
+"192
+[; ;C:/Users/ASUS/Downloads/control.c: 192:     unsigned int mn, mx, bc, lim;
+[v _mn `ui ~T0 @X0 1 a ]
+[v _mx `ui ~T0 @X0 1 a ]
+[v _bc `ui ~T0 @X0 1 a ]
+[v _lim `ui ~T0 @X0 1 a ]
+"193
+[; ;C:/Users/ASUS/Downloads/control.c: 193:     unsigned char n;
+[v _n `uc ~T0 @X0 1 a ]
+"195
+[; ;C:/Users/ASUS/Downloads/control.c: 195:     if(dich == 7)
+[e $ ! == -> _dich `i -> 7 `i 128  ]
+"196
+[; ;C:/Users/ASUS/Downloads/control.c: 196:     {
+{
+"197
+[; ;C:/Users/ASUS/Downloads/control.c: 197:         if(tg_pos == 0)
+[e $ ! == -> _tg_pos `i -> 0 `i 129  ]
+"198
+[; ;C:/Users/ASUS/Downloads/control.c: 198:         {
+{
+"199
+[; ;C:/Users/ASUS/Downloads/control.c: 199:             n = Ngay_Max(nhap_mo, nhap_y);
+[e = _n ( _Ngay_Max (2 , _nhap_mo _nhap_y ]
+"200
+[; ;C:/Users/ASUS/Downloads/control.c: 200:             if(tang)
+[e $ ! != -> _tang `i -> 0 `i 130  ]
+"201
+[; ;C:/Users/ASUS/Downloads/control.c: 201:             {
+{
+"202
+[; ;C:/Users/ASUS/Downloads/control.c: 202:                 nhap_d++;
+[e ++ _nhap_d -> -> 1 `i `uc ]
+"203
+[; ;C:/Users/ASUS/Downloads/control.c: 203:                 if(nhap_d > n) nhap_d = 1;
+[e $ ! > -> _nhap_d `i -> _n `i 131  ]
+[e = _nhap_d -> -> 1 `i `uc ]
+[e :U 131 ]
+"204
+[; ;C:/Users/ASUS/Downloads/control.c: 204:             }
+}
+[e $U 132  ]
+"205
+[; ;C:/Users/ASUS/Downloads/control.c: 205:             else
+[e :U 130 ]
+"206
+[; ;C:/Users/ASUS/Downloads/control.c: 206:             {
+{
+"207
+[; ;C:/Users/ASUS/Downloads/control.c: 207:                 if(nhap_d <= 1) nhap_d = n;
+[e $ ! <= -> _nhap_d `i -> 1 `i 133  ]
+[e = _nhap_d _n ]
+[e $U 134  ]
+"208
+[; ;C:/Users/ASUS/Downloads/control.c: 208:                 else nhap_d--;
+[e :U 133 ]
+[e -- _nhap_d -> -> 1 `i `uc ]
+[e :U 134 ]
+"209
+[; ;C:/Users/ASUS/Downloads/control.c: 209:             }
+}
+[e :U 132 ]
+"210
+[; ;C:/Users/ASUS/Downloads/control.c: 210:         }
+}
+[e $U 135  ]
+"211
+[; ;C:/Users/ASUS/Downloads/control.c: 211:         else if(tg_pos == 1)
+[e :U 129 ]
+[e $ ! == -> _tg_pos `i -> 1 `i 136  ]
+"212
+[; ;C:/Users/ASUS/Downloads/control.c: 212:         {
+{
+"213
+[; ;C:/Users/ASUS/Downloads/control.c: 213:             if(tang)
+[e $ ! != -> _tang `i -> 0 `i 137  ]
+"214
+[; ;C:/Users/ASUS/Downloads/control.c: 214:             {
+{
+"215
+[; ;C:/Users/ASUS/Downloads/control.c: 215:                 nhap_mo++;
+[e ++ _nhap_mo -> -> 1 `i `uc ]
+"216
+[; ;C:/Users/ASUS/Downloads/control.c: 216:                 if(nhap_mo > 12) nhap_mo = 1;
+[e $ ! > -> _nhap_mo `i -> 12 `i 138  ]
+[e = _nhap_mo -> -> 1 `i `uc ]
+[e :U 138 ]
+"217
+[; ;C:/Users/ASUS/Downloads/control.c: 217:             }
+}
+[e $U 139  ]
+"218
+[; ;C:/Users/ASUS/Downloads/control.c: 218:             else
+[e :U 137 ]
+"219
+[; ;C:/Users/ASUS/Downloads/control.c: 219:             {
+{
+"220
+[; ;C:/Users/ASUS/Downloads/control.c: 220:                 if(nhap_mo <= 1) nhap_mo = 12;
+[e $ ! <= -> _nhap_mo `i -> 1 `i 140  ]
+[e = _nhap_mo -> -> 12 `i `uc ]
+[e $U 141  ]
+"221
+[; ;C:/Users/ASUS/Downloads/control.c: 221:                 else nhap_mo--;
+[e :U 140 ]
+[e -- _nhap_mo -> -> 1 `i `uc ]
+[e :U 141 ]
+"222
+[; ;C:/Users/ASUS/Downloads/control.c: 222:             }
+}
+[e :U 139 ]
+"223
+[; ;C:/Users/ASUS/Downloads/control.c: 223:         }
+}
+[e $U 142  ]
+"224
+[; ;C:/Users/ASUS/Downloads/control.c: 224:         else
+[e :U 136 ]
+"225
+[; ;C:/Users/ASUS/Downloads/control.c: 225:         {
+{
+"226
+[; ;C:/Users/ASUS/Downloads/control.c: 226:             if(tang)
+[e $ ! != -> _tang `i -> 0 `i 143  ]
+"227
+[; ;C:/Users/ASUS/Downloads/control.c: 227:             {
+{
+"228
+[; ;C:/Users/ASUS/Downloads/control.c: 228:                 nhap_y++;
+[e ++ _nhap_y -> -> 1 `i `uc ]
+"229
+[; ;C:/Users/ASUS/Downloads/control.c: 229:                 if(nhap_y > 99) nhap_y = 0;
+[e $ ! > -> _nhap_y `i -> 99 `i 144  ]
+[e = _nhap_y -> -> 0 `i `uc ]
+[e :U 144 ]
+"230
+[; ;C:/Users/ASUS/Downloads/control.c: 230:             }
+}
+[e $U 145  ]
+"231
+[; ;C:/Users/ASUS/Downloads/control.c: 231:             else
+[e :U 143 ]
+"232
+[; ;C:/Users/ASUS/Downloads/control.c: 232:             {
+{
+"233
+[; ;C:/Users/ASUS/Downloads/control.c: 233:                 if(nhap_y == 0) nhap_y = 99;
+[e $ ! == -> _nhap_y `i -> 0 `i 146  ]
+[e = _nhap_y -> -> 99 `i `uc ]
+[e $U 147  ]
+"234
+[; ;C:/Users/ASUS/Downloads/control.c: 234:                 else nhap_y--;
+[e :U 146 ]
+[e -- _nhap_y -> -> 1 `i `uc ]
+[e :U 147 ]
+"235
+[; ;C:/Users/ASUS/Downloads/control.c: 235:             }
+}
+[e :U 145 ]
+"236
+[; ;C:/Users/ASUS/Downloads/control.c: 236:         }
+}
+[e :U 142 ]
+[e :U 135 ]
+"238
+[; ;C:/Users/ASUS/Downloads/control.c: 238:         n = Ngay_Max(nhap_mo, nhap_y);
+[e = _n ( _Ngay_Max (2 , _nhap_mo _nhap_y ]
+"239
+[; ;C:/Users/ASUS/Downloads/control.c: 239:         if(nhap_d > n)
+[e $ ! > -> _nhap_d `i -> _n `i 148  ]
+"240
+[; ;C:/Users/ASUS/Downloads/control.c: 240:             nhap_d = n;
+[e = _nhap_d _n ]
+[e :U 148 ]
+"241
+[; ;C:/Users/ASUS/Downloads/control.c: 241:         return;
+[e $UE 127  ]
+"242
+[; ;C:/Users/ASUS/Downloads/control.c: 242:     }
+}
+[e :U 128 ]
+"244
+[; ;C:/Users/ASUS/Downloads/control.c: 244:     if(dich == 2 || dich == 6)
+[e $ ! || == -> _dich `i -> 2 `i == -> _dich `i -> 6 `i 149  ]
+"245
+[; ;C:/Users/ASUS/Downloads/control.c: 245:     {
+{
+"246
+[; ;C:/Users/ASUS/Downloads/control.c: 246:         bc = buoc_gio[tg_pos];
+[e = _bc *U + &U _buoc_gio * -> _tg_pos `ux -> -> # *U &U _buoc_gio `ui `ux ]
+"247
+[; ;C:/Users/ASUS/Downloads/control.c: 247:         lim = (dich == 2) ? 6000 : 1440;
+[e = _lim -> ? == -> _dich `i -> 2 `i : -> 6000 `i -> 1440 `i `ui ]
+"249
+[; ;C:/Users/ASUS/Downloads/control.c: 249:         if(tang)
+[e $ ! != -> _tang `i -> 0 `i 150  ]
+"250
+[; ;C:/Users/ASUS/Downloads/control.c: 250:         {
+{
+"251
+[; ;C:/Users/ASUS/Downloads/control.c: 251:             nhap_val += bc;
+[e =+ _nhap_val _bc ]
+"252
+[; ;C:/Users/ASUS/Downloads/control.c: 252:             if(nhap_val >= lim)
+[e $ ! >= _nhap_val _lim 151  ]
+"253
+[; ;C:/Users/ASUS/Downloads/control.c: 253:                 nhap_val -= lim;
+[e =- _nhap_val _lim ]
+[e :U 151 ]
+"254
+[; ;C:/Users/ASUS/Downloads/control.c: 254:         }
+}
+[e $U 152  ]
+"255
+[; ;C:/Users/ASUS/Downloads/control.c: 255:         else
+[e :U 150 ]
+"256
+[; ;C:/Users/ASUS/Downloads/control.c: 256:         {
+{
+"257
+[; ;C:/Users/ASUS/Downloads/control.c: 257:             if(nhap_val >= bc)
+[e $ ! >= _nhap_val _bc 153  ]
+"258
+[; ;C:/Users/ASUS/Downloads/control.c: 258:                 nhap_val -= bc;
+[e =- _nhap_val _bc ]
+[e $U 154  ]
+"259
+[; ;C:/Users/ASUS/Downloads/control.c: 259:             else
+[e :U 153 ]
+"260
+[; ;C:/Users/ASUS/Downloads/control.c: 260:                 nhap_val = nhap_val + lim - bc;
+[e = _nhap_val - + _nhap_val _lim _bc ]
+[e :U 154 ]
+"261
+[; ;C:/Users/ASUS/Downloads/control.c: 261:         }
+}
+[e :U 152 ]
+"262
+[; ;C:/Users/ASUS/Downloads/control.c: 262:     }
+}
+[e $U 155  ]
+"263
+[; ;C:/Users/ASUS/Downloads/control.c: 263:     else
+[e :U 149 ]
+"264
+[; ;C:/Users/ASUS/Downloads/control.c: 264:     {
+{
+"265
+[; ;C:/Users/ASUS/Downloads/control.c: 265:         mn = CF_MIN[dich];
+[e = _mn -> *U + &U _CF_MIN * -> _dich `ux -> -> # *U &U _CF_MIN `ui `ux `ui ]
+"266
+[; ;C:/Users/ASUS/Downloads/control.c: 266:         mx = CF_MAX[dich];
+[e = _mx -> *U + &U _CF_MAX * -> _dich `ux -> -> # *U &U _CF_MAX `ui `ux `ui ]
+"267
+[; ;C:/Users/ASUS/Downloads/control.c: 267:         bc = nho ? 1 : CF_BUOC[dich];
+[e = _bc -> ? != -> _nho `i -> 0 `i : -> 1 `i -> *U + &U _CF_BUOC * -> _dich `ux -> -> # *U &U _CF_BUOC `ui `ux `i `ui ]
+"269
+[; ;C:/Users/ASUS/Downloads/control.c: 269:         if(nhap_val > mx) nhap_val = mx;
+[e $ ! > _nhap_val _mx 156  ]
+[e = _nhap_val _mx ]
+[e :U 156 ]
+"270
+[; ;C:/Users/ASUS/Downloads/control.c: 270:         if(nhap_val < mn) nhap_val = mn;
+[e $ ! < _nhap_val _mn 157  ]
+[e = _nhap_val _mn ]
+[e :U 157 ]
+"272
+[; ;C:/Users/ASUS/Downloads/control.c: 272:         if(tang)
+[e $ ! != -> _tang `i -> 0 `i 158  ]
+"273
+[; ;C:/Users/ASUS/Downloads/control.c: 273:         {
+{
+"274
+[; ;C:/Users/ASUS/Downloads/control.c: 274:             nhap_val += bc;
+[e =+ _nhap_val _bc ]
+"275
+[; ;C:/Users/ASUS/Downloads/control.c: 275:             if(nhap_val > mx) nhap_val = mx;
+[e $ ! > _nhap_val _mx 159  ]
+[e = _nhap_val _mx ]
+[e :U 159 ]
+"276
+[; ;C:/Users/ASUS/Downloads/control.c: 276:         }
+}
+[e $U 160  ]
+"277
+[; ;C:/Users/ASUS/Downloads/control.c: 277:         else
+[e :U 158 ]
+"278
+[; ;C:/Users/ASUS/Downloads/control.c: 278:         {
+{
+"279
+[; ;C:/Users/ASUS/Downloads/control.c: 279:             if(nhap_val >= mn + bc) nhap_val -= bc;
+[e $ ! >= _nhap_val + _mn _bc 161  ]
+[e =- _nhap_val _bc ]
+[e $U 162  ]
+"280
+[; ;C:/Users/ASUS/Downloads/control.c: 280:             else nhap_val = mn;
+[e :U 161 ]
+[e = _nhap_val _mn ]
+[e :U 162 ]
+"281
+[; ;C:/Users/ASUS/Downloads/control.c: 281:         }
+}
+[e :U 160 ]
+"282
+[; ;C:/Users/ASUS/Downloads/control.c: 282:     }
+}
+[e :U 155 ]
+"283
+[; ;C:/Users/ASUS/Downloads/control.c: 283: }
+[e :UE 127 ]
+}
+"286
+[; ;C:/Users/ASUS/Downloads/control.c: 286: void Vao_Nhap(unsigned char d, unsigned char cha)
+[v _Vao_Nhap `(v ~T0 @X0 1 ef2`uc`uc ]
+"287
+[; ;C:/Users/ASUS/Downloads/control.c: 287: {
+{
+[e :U _Vao_Nhap ]
+"286
+[; ;C:/Users/ASUS/Downloads/control.c: 286: void Vao_Nhap(unsigned char d, unsigned char cha)
+[v _d `uc ~T0 @X0 1 r1 ]
+[v _cha `uc ~T0 @X0 1 r2 ]
+"287
+[; ;C:/Users/ASUS/Downloads/control.c: 287: {
+[f ]
+"288
+[; ;C:/Users/ASUS/Downloads/control.c: 288:     dich = d;
+[e = _dich _d ]
+"289
+[; ;C:/Users/ASUS/Downloads/control.c: 289:     man_cha = cha;
+[e = _man_cha _cha ]
+"290
+[; ;C:/Users/ASUS/Downloads/control.c: 290:     tg_pos = 0;
+[e = _tg_pos -> -> 0 `i `uc ]
+"292
+[; ;C:/Users/ASUS/Downloads/control.c: 292:     if(d == 2)
+[e $ ! == -> _d `i -> 2 `i 164  ]
+"293
+[; ;C:/Users/ASUS/Downloads/control.c: 293:         nhap_val = co_hen_gio ? hen_gio : 0;
+[e = _nhap_val ? != -> _co_hen_gio `i -> 0 `i : _hen_gio -> -> 0 `i `ui ]
+[e $U 165  ]
+"294
+[; ;C:/Users/ASUS/Downloads/control.c: 294:     else if(d == 6)
+[e :U 164 ]
+[e $ ! == -> _d `i -> 6 `i 166  ]
+"295
+[; ;C:/Users/ASUS/Downloads/control.c: 295:         nhap_val = rtc_ok ? ((unsigned int)rtc_h * 60 + rtc_m) : 0;
+[e = _nhap_val ? != -> _rtc_ok `i -> 0 `i : + * -> _rtc_h `ui -> -> 60 `i `ui -> _rtc_m `ui -> -> 0 `i `ui ]
+[e $U 167  ]
+"296
+[; ;C:/Users/ASUS/Downloads/control.c: 296:     else if(d == 7)
+[e :U 166 ]
+[e $ ! == -> _d `i -> 7 `i 168  ]
+"297
+[; ;C:/Users/ASUS/Downloads/control.c: 297:     {
+{
+"298
+[; ;C:/Users/ASUS/Downloads/control.c: 298:         if(rtc_ngay_ok)
+[e $ ! != -> _rtc_ngay_ok `i -> 0 `i 169  ]
+"299
+[; ;C:/Users/ASUS/Downloads/control.c: 299:         {
+{
+"300
+[; ;C:/Users/ASUS/Downloads/control.c: 300:             nhap_d = rtc_d;
+[e = _nhap_d _rtc_d ]
+"301
+[; ;C:/Users/ASUS/Downloads/control.c: 301:             nhap_mo = rtc_mo;
+[e = _nhap_mo _rtc_mo ]
+"302
+[; ;C:/Users/ASUS/Downloads/control.c: 302:             nhap_y = rtc_y;
+[e = _nhap_y _rtc_y ]
+"303
+[; ;C:/Users/ASUS/Downloads/control.c: 303:         }
+}
+[e $U 170  ]
+"304
+[; ;C:/Users/ASUS/Downloads/control.c: 304:         else
+[e :U 169 ]
+"305
+[; ;C:/Users/ASUS/Downloads/control.c: 305:         {
+{
+"306
+[; ;C:/Users/ASUS/Downloads/control.c: 306:             nhap_d = 1;
+[e = _nhap_d -> -> 1 `i `uc ]
+"307
+[; ;C:/Users/ASUS/Downloads/control.c: 307:             nhap_mo = 1;
+[e = _nhap_mo -> -> 1 `i `uc ]
+"308
+[; ;C:/Users/ASUS/Downloads/control.c: 308:             nhap_y = 26;
+[e = _nhap_y -> -> 26 `i `uc ]
+"309
+[; ;C:/Users/ASUS/Downloads/control.c: 309:         }
+}
+[e :U 170 ]
+"310
+[; ;C:/Users/ASUS/Downloads/control.c: 310:     }
+}
+[e $U 171  ]
+"311
+[; ;C:/Users/ASUS/Downloads/control.c: 311:     else
+[e :U 168 ]
+"312
+[; ;C:/Users/ASUS/Downloads/control.c: 312:         nhap_val = cfg[d];
+[e = _nhap_val -> *U + &U _cfg * -> _d `ux -> -> # *U &U _cfg `ui `ux `ui ]
+[e :U 171 ]
+[e :U 167 ]
+[e :U 165 ]
+"314
+[; ;C:/Users/ASUS/Downloads/control.c: 314:     man_hinh = 4;
+[e = _man_hinh -> -> 4 `i `uc ]
+"315
+[; ;C:/Users/ASUS/Downloads/control.c: 315: }
+[e :UE 163 ]
+}
+"318
+[; ;C:/Users/ASUS/Downloads/control.c: 318: void Ap_Dung(void)
+[v _Ap_Dung `(v ~T0 @X0 1 ef ]
+"319
+[; ;C:/Users/ASUS/Downloads/control.c: 319: {
+{
+[e :U _Ap_Dung ]
+[f ]
+"320
+[; ;C:/Users/ASUS/Downloads/control.c: 320:     unsigned char n;
+[v _n `uc ~T0 @X0 1 a ]
+"322
+[; ;C:/Users/ASUS/Downloads/control.c: 322:     if(dich == 2)
+[e $ ! == -> _dich `i -> 2 `i 173  ]
+"323
+[; ;C:/Users/ASUS/Downloads/control.c: 323:     {
+{
+"324
+[; ;C:/Users/ASUS/Downloads/control.c: 324:         if(nhap_val > 5999) nhap_val = 5999;
+[e $ ! > _nhap_val -> -> 5999 `i `ui 174  ]
+[e = _nhap_val -> -> 5999 `i `ui ]
+[e :U 174 ]
+"326
+[; ;C:/Users/ASUS/Downloads/control.c: 326:         if(nhap_val == 0)
+[e $ ! == _nhap_val -> -> 0 `i `ui 175  ]
+"327
+[; ;C:/Users/ASUS/Downloads/control.c: 327:         {
+{
+"328
+[; ;C:/Users/ASUS/Downloads/control.c: 328:             co_hen_gio = 0;
+[e = _co_hen_gio -> -> 0 `i `uc ]
+"329
+[; ;C:/Users/ASUS/Downloads/control.c: 329:             hen_gio = 0;
+[e = _hen_gio -> -> 0 `i `ui ]
+"330
+[; ;C:/Users/ASUS/Downloads/control.c: 330:         }
+}
+[e $U 176  ]
+"331
+[; ;C:/Users/ASUS/Downloads/control.c: 331:         else
+[e :U 175 ]
+"332
+[; ;C:/Users/ASUS/Downloads/control.c: 332:         {
+{
+"333
+[; ;C:/Users/ASUS/Downloads/control.c: 333:             if(!co_hen_gio || nhap_val != hen_gio)
+[e $ ! || ! != -> _co_hen_gio `i -> 0 `i != _nhap_val _hen_gio 177  ]
+"334
+[; ;C:/Users/ASUS/Downloads/control.c: 334:             {
+{
+"336
+[; ;C:/Users/ASUS/Downloads/control.c: 336:                 T_cho = 0;
+[e = _T_cho -> -> 0 `i `uc ]
+"337
+[; ;C:/Users/ASUS/Downloads/control.c: 337:             }
+}
+[e :U 177 ]
+"338
+[; ;C:/Users/ASUS/Downloads/control.c: 338:             hen_gio = nhap_val;
+[e = _hen_gio _nhap_val ]
+"339
+[; ;C:/Users/ASUS/Downloads/control.c: 339:             co_hen_gio = 1;
+[e = _co_hen_gio -> -> 1 `i `uc ]
+"340
+[; ;C:/Users/ASUS/Downloads/control.c: 340:         }
+}
+[e :U 176 ]
+"341
+[; ;C:/Users/ASUS/Downloads/control.c: 341:     }
+}
+[e $U 178  ]
+"342
+[; ;C:/Users/ASUS/Downloads/control.c: 342:     else if(dich == 6)
+[e :U 173 ]
+[e $ ! == -> _dich `i -> 6 `i 179  ]
+"343
+[; ;C:/Users/ASUS/Downloads/control.c: 343:     {
+{
+"344
+[; ;C:/Users/ASUS/Downloads/control.c: 344:         if(nhap_val > 1439) nhap_val = 1439;
+[e $ ! > _nhap_val -> -> 1439 `i `ui 180  ]
+[e = _nhap_val -> -> 1439 `i `ui ]
+[e :U 180 ]
+"345
+[; ;C:/Users/ASUS/Downloads/control.c: 345:         RTC_Ghi((unsigned char)(nhap_val / 60), (unsigned char)(nhap_val % 60));
+[e ( _RTC_Ghi (2 , -> / _nhap_val -> -> 60 `i `ui `uc -> % _nhap_val -> -> 60 `i `ui `uc ]
+"346
+[; ;C:/Users/ASUS/Downloads/control.c: 346:         RTC_Doc();
+[e ( _RTC_Doc ..  ]
+"347
+[; ;C:/Users/ASUS/Downloads/control.c: 347:         rtc_s_cu = rtc_s;
+[e = _rtc_s_cu _rtc_s ]
+"348
+[; ;C:/Users/ASUS/Downloads/control.c: 348:         rtc_err = 0;
+[e = _rtc_err -> -> 0 `i `uc ]
+"349
+[; ;C:/Users/ASUS/Downloads/control.c: 349:     }
+}
+[e $U 181  ]
+"350
+[; ;C:/Users/ASUS/Downloads/control.c: 350:     else if(dich == 7)
+[e :U 179 ]
+[e $ ! == -> _dich `i -> 7 `i 182  ]
+"351
+[; ;C:/Users/ASUS/Downloads/control.c: 351:     {
+{
+"352
+[; ;C:/Users/ASUS/Downloads/control.c: 352:         n = Ngay_Max(nhap_mo, nhap_y);
+[e = _n ( _Ngay_Max (2 , _nhap_mo _nhap_y ]
+"353
+[; ;C:/Users/ASUS/Downloads/control.c: 353:         if(nhap_d > n)
+[e $ ! > -> _nhap_d `i -> _n `i 183  ]
+"354
+[; ;C:/Users/ASUS/Downloads/control.c: 354:             nhap_d = n;
+[e = _nhap_d _n ]
+[e :U 183 ]
+"355
+[; ;C:/Users/ASUS/Downloads/control.c: 355:         RTC_Ghi_Ngay(nhap_d, nhap_mo, nhap_y);
+[e ( _RTC_Ghi_Ngay (3 , , _nhap_d _nhap_mo _nhap_y ]
+"356
+[; ;C:/Users/ASUS/Downloads/control.c: 356:         RTC_Doc();
+[e ( _RTC_Doc ..  ]
+"357
+[; ;C:/Users/ASUS/Downloads/control.c: 357:         rtc_s_cu = rtc_s;
+[e = _rtc_s_cu _rtc_s ]
+"358
+[; ;C:/Users/ASUS/Downloads/control.c: 358:         rtc_err = 0;
+[e = _rtc_err -> -> 0 `i `uc ]
+"359
+[; ;C:/Users/ASUS/Downloads/control.c: 359:     }
+}
+[e $U 184  ]
+"360
+[; ;C:/Users/ASUS/Downloads/control.c: 360:     else
+[e :U 182 ]
+"361
+[; ;C:/Users/ASUS/Downloads/control.c: 361:     {
+{
+"362
+[; ;C:/Users/ASUS/Downloads/control.c: 362:         if(nhap_val < CF_MIN[dich]) nhap_val = CF_MIN[dich];
+[e $ ! < _nhap_val -> *U + &U _CF_MIN * -> _dich `ux -> -> # *U &U _CF_MIN `ui `ux `ui 185  ]
+[e = _nhap_val -> *U + &U _CF_MIN * -> _dich `ux -> -> # *U &U _CF_MIN `ui `ux `ui ]
+[e :U 185 ]
+"363
+[; ;C:/Users/ASUS/Downloads/control.c: 363:         if(nhap_val > CF_MAX[dich]) nhap_val = CF_MAX[dich];
+[e $ ! > _nhap_val -> *U + &U _CF_MAX * -> _dich `ux -> -> # *U &U _CF_MAX `ui `ux `ui 186  ]
+[e = _nhap_val -> *U + &U _CF_MAX * -> _dich `ux -> -> # *U &U _CF_MAX `ui `ux `ui ]
+[e :U 186 ]
+"364
+[; ;C:/Users/ASUS/Downloads/control.c: 364:         cfg[dich] = (unsigned char)nhap_val;
+[e = *U + &U _cfg * -> _dich `ux -> -> # *U &U _cfg `ui `ux -> _nhap_val `uc ]
+"366
+[; ;C:/Users/ASUS/Downloads/control.c: 366:         if(dich == 1)
+[e $ ! == -> _dich `i -> 1 `i 187  ]
+"367
+[; ;C:/Users/ASUS/Downloads/control.c: 367:             Dieu_Khien_Quat();
+[e ( _Dieu_Khien_Quat ..  ]
+[e :U 187 ]
+"368
+[; ;C:/Users/ASUS/Downloads/control.c: 368:     }
+}
+[e :U 184 ]
+[e :U 181 ]
+[e :U 178 ]
+"369
+[; ;C:/Users/ASUS/Downloads/control.c: 369: }
+[e :UE 172 ]
+}
+"372
+[; ;C:/Users/ASUS/Downloads/control.c: 372: void Chon_Muc(unsigned char idx)
+[v _Chon_Muc `(v ~T0 @X0 1 ef1`uc ]
+"373
+[; ;C:/Users/ASUS/Downloads/control.c: 373: {
+{
+[e :U _Chon_Muc ]
+"372
+[; ;C:/Users/ASUS/Downloads/control.c: 372: void Chon_Muc(unsigned char idx)
+[v _idx `uc ~T0 @X0 1 r1 ]
+"373
+[; ;C:/Users/ASUS/Downloads/control.c: 373: {
+[f ]
+"374
+[; ;C:/Users/ASUS/Downloads/control.c: 374:     switch(man_hinh)
+[e $U 190  ]
+"375
+[; ;C:/Users/ASUS/Downloads/control.c: 375:     {
+{
+"376
+[; ;C:/Users/ASUS/Downloads/control.c: 376:         case 1:
+[e :U 191 ]
+"377
+[; ;C:/Users/ASUS/Downloads/control.c: 377:             switch(idx)
+[e $U 193  ]
+"378
+[; ;C:/Users/ASUS/Downloads/control.c: 378:             {
+{
+"379
+[; ;C:/Users/ASUS/Downloads/control.c: 379:                 case 0:
+[e :U 194 ]
+"380
+[; ;C:/Users/ASUS/Downloads/control.c: 380:                     man_hinh = 2;
+[e = _man_hinh -> -> 2 `i `uc ]
+"381
+[; ;C:/Users/ASUS/Downloads/control.c: 381:                     con_tro = che_do;
+[e = _con_tro _che_do ]
+"382
+[; ;C:/Users/ASUS/Downloads/control.c: 382:                     break;
+[e $U 192  ]
+"383
+[; ;C:/Users/ASUS/Downloads/control.c: 383:                 case 1: Vao_Nhap(1, 1); break;
+[e :U 195 ]
+[e ( _Vao_Nhap (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+[e $U 192  ]
+"384
+[; ;C:/Users/ASUS/Downloads/control.c: 384:                 case 2: Vao_Nhap(2, 1); break;
+[e :U 196 ]
+[e ( _Vao_Nhap (2 , -> -> 2 `i `uc -> -> 1 `i `uc ]
+[e $U 192  ]
+"385
+[; ;C:/Users/ASUS/Downloads/control.c: 385:                 case 3:
+[e :U 197 ]
+"386
+[; ;C:/Users/ASUS/Downloads/control.c: 386:                     man_hinh = 5;
+[e = _man_hinh -> -> 5 `i `uc ]
+"387
+[; ;C:/Users/ASUS/Downloads/control.c: 387:                     mk_len = 0;
+[e = _mk_len -> -> 0 `i `uc ]
+"388
+[; ;C:/Users/ASUS/Downloads/control.c: 388:                     mk_cur = 0;
+[e = _mk_cur -> -> 0 `i `uc ]
+"389
+[; ;C:/Users/ASUS/Downloads/control.c: 389:                     mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"390
+[; ;C:/Users/ASUS/Downloads/control.c: 390:                     break;
+[e $U 192  ]
+"391
+[; ;C:/Users/ASUS/Downloads/control.c: 391:                 default: break;
+[e :U 198 ]
+[e $U 192  ]
+"392
+[; ;C:/Users/ASUS/Downloads/control.c: 392:             }
+}
+[e $U 192  ]
+[e :U 193 ]
+"377
+[; ;C:/Users/ASUS/Downloads/control.c: 377:             switch(idx)
+[e [\ _idx , $ -> 0 `i 194
+ , $ -> 1 `i 195
+ , $ -> 2 `i 196
+ , $ -> 3 `i 197
+ 198 ]
+[e :U 192 ]
+"393
+[; ;C:/Users/ASUS/Downloads/control.c: 393:             break;
+[e $U 189  ]
+"395
+[; ;C:/Users/ASUS/Downloads/control.c: 395:         case 2:
+[e :U 199 ]
+"396
+[; ;C:/Users/ASUS/Downloads/control.c: 396:             Chuyen_Che_Do(idx, 2);
+[e ( _Chuyen_Che_Do (2 , _idx -> -> 2 `i `uc ]
+"397
+[; ;C:/Users/ASUS/Downloads/control.c: 397:             if(idx == 1)
+[e $ ! == -> _idx `i -> 1 `i 200  ]
+"398
+[; ;C:/Users/ASUS/Downloads/control.c: 398:             {
+{
+"399
+[; ;C:/Users/ASUS/Downloads/control.c: 399:                 man_hinh = 6;
+[e = _man_hinh -> -> 6 `i `uc ]
+"400
+[; ;C:/Users/ASUS/Downloads/control.c: 400:                 con_tro = 0;
+[e = _con_tro -> -> 0 `i `uc ]
+"401
+[; ;C:/Users/ASUS/Downloads/control.c: 401:             }
+}
+[e :U 200 ]
+"402
+[; ;C:/Users/ASUS/Downloads/control.c: 402:             break;
+[e $U 189  ]
+"404
+[; ;C:/Users/ASUS/Downloads/control.c: 404:         case 6:
+[e :U 201 ]
+"405
+[; ;C:/Users/ASUS/Downloads/control.c: 405:             if(idx == 0)
+[e $ ! == -> _idx `i -> 0 `i 202  ]
+"406
+[; ;C:/Users/ASUS/Downloads/control.c: 406:                 quat_on = quat_on ? 0 : 1;
+[e = _quat_on -> ? != -> _quat_on `i -> 0 `i : -> 0 `i -> 1 `i `uc ]
+[e $U 203  ]
+"407
+[; ;C:/Users/ASUS/Downloads/control.c: 407:             else if(idx == 1)
+[e :U 202 ]
+[e $ ! == -> _idx `i -> 1 `i 204  ]
+"408
+[; ;C:/Users/ASUS/Downloads/control.c: 408:                 cb_kc_on = cb_kc_on ? 0 : 1;
+[e = _cb_kc_on -> ? != -> _cb_kc_on `i -> 0 `i : -> 0 `i -> 1 `i `uc ]
+[e $U 205  ]
+"409
+[; ;C:/Users/ASUS/Downloads/control.c: 409:             else
+[e :U 204 ]
+"410
+[; ;C:/Users/ASUS/Downloads/control.c: 410:                 cb_nd_on = cb_nd_on ? 0 : 1;
+[e = _cb_nd_on -> ? != -> _cb_nd_on `i -> 0 `i : -> 0 `i -> 1 `i `uc ]
+[e :U 205 ]
+[e :U 203 ]
+"411
+[; ;C:/Users/ASUS/Downloads/control.c: 411:             Cam_Bien_Dong_Bo();
+[e ( _Cam_Bien_Dong_Bo ..  ]
+"412
+[; ;C:/Users/ASUS/Downloads/control.c: 412:             Dieu_Khien_Quat();
+[e ( _Dieu_Khien_Quat ..  ]
+"413
+[; ;C:/Users/ASUS/Downloads/control.c: 413:             break;
+[e $U 189  ]
+"415
+[; ;C:/Users/ASUS/Downloads/control.c: 415:         case 3:
+[e :U 206 ]
+"416
+[; ;C:/Users/ASUS/Downloads/control.c: 416:             if(idx <= 2)
+[e $ ! <= -> _idx `i -> 2 `i 207  ]
+"417
+[; ;C:/Users/ASUS/Downloads/control.c: 417:                 Vao_Nhap((unsigned char)(3 + idx), 3);
+[e ( _Vao_Nhap (2 , -> + -> 3 `i -> _idx `i `uc -> -> 3 `i `uc ]
+[e $U 208  ]
+"418
+[; ;C:/Users/ASUS/Downloads/control.c: 418:             else if(idx == 3)
+[e :U 207 ]
+[e $ ! == -> _idx `i -> 3 `i 209  ]
+"419
+[; ;C:/Users/ASUS/Downloads/control.c: 419:                 Vao_Nhap(6, 3);
+[e ( _Vao_Nhap (2 , -> -> 6 `i `uc -> -> 3 `i `uc ]
+[e $U 210  ]
+"420
+[; ;C:/Users/ASUS/Downloads/control.c: 420:             else
+[e :U 209 ]
+"421
+[; ;C:/Users/ASUS/Downloads/control.c: 421:                 Vao_Nhap(7, 3);
+[e ( _Vao_Nhap (2 , -> -> 7 `i `uc -> -> 3 `i `uc ]
+[e :U 210 ]
+[e :U 208 ]
+"422
+[; ;C:/Users/ASUS/Downloads/control.c: 422:             break;
+[e $U 189  ]
+"424
+[; ;C:/Users/ASUS/Downloads/control.c: 424:         default:
+[e :U 211 ]
+"425
+[; ;C:/Users/ASUS/Downloads/control.c: 425:             break;
+[e $U 189  ]
+"426
+[; ;C:/Users/ASUS/Downloads/control.c: 426:     }
+}
+[e $U 189  ]
+[e :U 190 ]
+"374
+[; ;C:/Users/ASUS/Downloads/control.c: 374:     switch(man_hinh)
+[e [\ _man_hinh , $ -> 1 `i 191
+ , $ -> 2 `i 199
+ , $ -> 6 `i 201
+ , $ -> 3 `i 206
+ 211 ]
+[e :U 189 ]
+"427
+[; ;C:/Users/ASUS/Downloads/control.c: 427: }
+[e :UE 188 ]
+}
+"430
+[; ;C:/Users/ASUS/Downloads/control.c: 430: void Kiem_Tra_MK(void)
+[v _Kiem_Tra_MK `(v ~T0 @X0 1 ef ]
+"431
+[; ;C:/Users/ASUS/Downloads/control.c: 431: {
+{
+[e :U _Kiem_Tra_MK ]
+[f ]
+"432
+[; ;C:/Users/ASUS/Downloads/control.c: 432:     unsigned char i, dung;
+[v _i `uc ~T0 @X0 1 a ]
+[v _dung `uc ~T0 @X0 1 a ]
+"434
+[; ;C:/Users/ASUS/Downloads/control.c: 434:     dung = (mk_len == 4);
+[e = _dung -> -> == -> _mk_len `i -> 4 `i `i `uc ]
+"435
+[; ;C:/Users/ASUS/Downloads/control.c: 435:     for(i = 0; i < 4 && dung; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $U 216  ]
+[e :U 213 ]
+"436
+[; ;C:/Users/ASUS/Downloads/control.c: 436:     {
+{
+"437
+[; ;C:/Users/ASUS/Downloads/control.c: 437:         if(mk_buf[i] != MAT_KHAU[i])
+[e $ ! != -> *U + &U _mk_buf * -> _i `ux -> -> # *U &U _mk_buf `ui `ux `i -> *U + &U _MAT_KHAU * -> _i `ux -> -> # *U &U _MAT_KHAU `ui `ux `i 217  ]
+"438
+[; ;C:/Users/ASUS/Downloads/control.c: 438:             dung = 0;
+[e = _dung -> -> 0 `i `uc ]
+[e :U 217 ]
+"439
+[; ;C:/Users/ASUS/Downloads/control.c: 439:     }
+}
+"435
+[; ;C:/Users/ASUS/Downloads/control.c: 435:     for(i = 0; i < 4 && dung; i++)
+[e ++ _i -> -> 1 `i `uc ]
+[e :U 216 ]
+[e $ && < -> _i `i -> 4 `i != -> _dung `i -> 0 `i 213  ]
+[e :U 214 ]
+"439
+[; ;C:/Users/ASUS/Downloads/control.c: 439:     }
+}
+"441
+[; ;C:/Users/ASUS/Downloads/control.c: 441:     mk_len = 0;
+[e = _mk_len -> -> 0 `i `uc ]
+"442
+[; ;C:/Users/ASUS/Downloads/control.c: 442:     mk_cur = 0;
+[e = _mk_cur -> -> 0 `i `uc ]
+"444
+[; ;C:/Users/ASUS/Downloads/control.c: 444:     if(dung)
+[e $ ! != -> _dung `i -> 0 `i 218  ]
+"445
+[; ;C:/Users/ASUS/Downloads/control.c: 445:     {
+{
+"446
+[; ;C:/Users/ASUS/Downloads/control.c: 446:         mk_sai = 0;
+[e = _mk_sai -> -> 0 `i `uc ]
+"447
+[; ;C:/Users/ASUS/Downloads/control.c: 447:         mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"448
+[; ;C:/Users/ASUS/Downloads/control.c: 448:         man_hinh = 3;
+[e = _man_hinh -> -> 3 `i `uc ]
+"449
+[; ;C:/Users/ASUS/Downloads/control.c: 449:         con_tro = 0;
+[e = _con_tro -> -> 0 `i `uc ]
+"450
+[; ;C:/Users/ASUS/Downloads/control.c: 450:     }
+}
+[e $U 219  ]
+"451
+[; ;C:/Users/ASUS/Downloads/control.c: 451:     else
+[e :U 218 ]
+"452
+[; ;C:/Users/ASUS/Downloads/control.c: 452:     {
+{
+"453
+[; ;C:/Users/ASUS/Downloads/control.c: 453:         bz_mk = 12;
+[e = _bz_mk -> -> 12 `i `uc ]
+"455
+[; ;C:/Users/ASUS/Downloads/control.c: 455:         mk_sai++;
+[e ++ _mk_sai -> -> 1 `i `uc ]
+"456
+[; ;C:/Users/ASUS/Downloads/control.c: 456:         if(mk_sai >= 3)
+[e $ ! >= -> _mk_sai `i -> 3 `i 220  ]
+"457
+[; ;C:/Users/ASUS/Downloads/control.c: 457:         {
+{
+"458
+[; ;C:/Users/ASUS/Downloads/control.c: 458:             mk_sai = 0;
+[e = _mk_sai -> -> 0 `i `uc ]
+"459
+[; ;C:/Users/ASUS/Downloads/control.c: 459:             mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"460
+[; ;C:/Users/ASUS/Downloads/control.c: 460:             mk_khoa = 30;
+[e = _mk_khoa -> -> 30 `i `uc ]
+"461
+[; ;C:/Users/ASUS/Downloads/control.c: 461:         }
+}
+[e $U 221  ]
+"462
+[; ;C:/Users/ASUS/Downloads/control.c: 462:         else
+[e :U 220 ]
+"463
+[; ;C:/Users/ASUS/Downloads/control.c: 463:         {
+{
+"464
+[; ;C:/Users/ASUS/Downloads/control.c: 464:             mk_loi = 15;
+[e = _mk_loi -> -> 15 `i `uc ]
+"465
+[; ;C:/Users/ASUS/Downloads/control.c: 465:         }
+}
+[e :U 221 ]
+"466
+[; ;C:/Users/ASUS/Downloads/control.c: 466:     }
+}
+[e :U 219 ]
+"467
+[; ;C:/Users/ASUS/Downloads/control.c: 467: }
+[e :UE 212 ]
+}
+"469
+[; ;C:/Users/ASUS/Downloads/control.c: 469: void Xu_Ly_Phim(unsigned char k)
+[v _Xu_Ly_Phim `(v ~T0 @X0 1 ef1`uc ]
+"470
+[; ;C:/Users/ASUS/Downloads/control.c: 470: {
+{
+[e :U _Xu_Ly_Phim ]
+"469
+[; ;C:/Users/ASUS/Downloads/control.c: 469: void Xu_Ly_Phim(unsigned char k)
+[v _k `uc ~T0 @X0 1 r1 ]
+"470
+[; ;C:/Users/ASUS/Downloads/control.c: 470: {
+[f ]
+"471
+[; ;C:/Users/ASUS/Downloads/control.c: 471:     unsigned char n;
+[v _n `uc ~T0 @X0 1 a ]
+"474
+[; ;C:/Users/ASUS/Downloads/control.c: 474:     if(k == 'H')
+[e $ ! == -> _k `ui -> 72 `ui 223  ]
+"475
+[; ;C:/Users/ASUS/Downloads/control.c: 475:     {
+{
+"476
+[; ;C:/Users/ASUS/Downloads/control.c: 476:         man_hinh = 0;
+[e = _man_hinh -> -> 0 `i `uc ]
+"477
+[; ;C:/Users/ASUS/Downloads/control.c: 477:         mk_len = 0;
+[e = _mk_len -> -> 0 `i `uc ]
+"478
+[; ;C:/Users/ASUS/Downloads/control.c: 478:         mk_cur = 0;
+[e = _mk_cur -> -> 0 `i `uc ]
+"479
+[; ;C:/Users/ASUS/Downloads/control.c: 479:         mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"480
+[; ;C:/Users/ASUS/Downloads/control.c: 480:         can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+"481
+[; ;C:/Users/ASUS/Downloads/control.c: 481:         return;
+[e $UE 222  ]
+"482
+[; ;C:/Users/ASUS/Downloads/control.c: 482:     }
+}
+[e :U 223 ]
+"485
+[; ;C:/Users/ASUS/Downloads/control.c: 485:     if(k == 'M')
+[e $ ! == -> _k `ui -> 77 `ui 224  ]
+"486
+[; ;C:/Users/ASUS/Downloads/control.c: 486:     {
+{
+"487
+[; ;C:/Users/ASUS/Downloads/control.c: 487:         man_hinh = 1;
+[e = _man_hinh -> -> 1 `i `uc ]
+"488
+[; ;C:/Users/ASUS/Downloads/control.c: 488:         con_tro = 0;
+[e = _con_tro -> -> 0 `i `uc ]
+"489
+[; ;C:/Users/ASUS/Downloads/control.c: 489:         mk_len = 0;
+[e = _mk_len -> -> 0 `i `uc ]
+"490
+[; ;C:/Users/ASUS/Downloads/control.c: 490:         mk_cur = 0;
+[e = _mk_cur -> -> 0 `i `uc ]
+"491
+[; ;C:/Users/ASUS/Downloads/control.c: 491:         mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"492
+[; ;C:/Users/ASUS/Downloads/control.c: 492:         can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+"493
+[; ;C:/Users/ASUS/Downloads/control.c: 493:         return;
+[e $UE 222  ]
+"494
+[; ;C:/Users/ASUS/Downloads/control.c: 494:     }
+}
+[e :U 224 ]
+"496
+[; ;C:/Users/ASUS/Downloads/control.c: 496:     switch(man_hinh)
+[e $U 226  ]
+"497
+[; ;C:/Users/ASUS/Downloads/control.c: 497:     {
+{
+"499
+[; ;C:/Users/ASUS/Downloads/control.c: 499:         case 0:
+[e :U 227 ]
+"500
+[; ;C:/Users/ASUS/Downloads/control.c: 500:             if(k == 'U' && che_do == 1)
+[e $ ! && == -> _k `ui -> 85 `ui == -> _che_do `i -> 1 `i 228  ]
+"501
+[; ;C:/Users/ASUS/Downloads/control.c: 501:             {
+{
+"502
+[; ;C:/Users/ASUS/Downloads/control.c: 502:                 if(cfg[1] >= 90) cfg[1] = 100;
+[e $ ! >= -> *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 90 `i 229  ]
+[e = *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux -> -> 100 `i `uc ]
+[e $U 230  ]
+"503
+[; ;C:/Users/ASUS/Downloads/control.c: 503:                 else cfg[1] += 10;
+[e :U 229 ]
+[e =+ *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux -> -> 10 `i `uc ]
+[e :U 230 ]
+"504
+[; ;C:/Users/ASUS/Downloads/control.c: 504:                 Dieu_Khien_Quat();
+[e ( _Dieu_Khien_Quat ..  ]
+"505
+[; ;C:/Users/ASUS/Downloads/control.c: 505:             }
+}
+[e $U 231  ]
+"506
+[; ;C:/Users/ASUS/Downloads/control.c: 506:             else if(k == 'D' && che_do == 1)
+[e :U 228 ]
+[e $ ! && == -> _k `ui -> 68 `ui == -> _che_do `i -> 1 `i 232  ]
+"507
+[; ;C:/Users/ASUS/Downloads/control.c: 507:             {
+{
+"508
+[; ;C:/Users/ASUS/Downloads/control.c: 508:                 if(cfg[1] >= 20) cfg[1] -= 10;
+[e $ ! >= -> *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 20 `i 233  ]
+[e =- *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux -> -> 10 `i `uc ]
+[e $U 234  ]
+"509
+[; ;C:/Users/ASUS/Downloads/control.c: 509:                 else cfg[1] = 10;
+[e :U 233 ]
+[e = *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux -> -> 10 `i `uc ]
+[e :U 234 ]
+"510
+[; ;C:/Users/ASUS/Downloads/control.c: 510:                 Dieu_Khien_Quat();
+[e ( _Dieu_Khien_Quat ..  ]
+"511
+[; ;C:/Users/ASUS/Downloads/control.c: 511:             }
+}
+[e $U 235  ]
+"512
+[; ;C:/Users/ASUS/Downloads/control.c: 512:             else if(k == 'R')
+[e :U 232 ]
+[e $ ! == -> _k `ui -> 82 `ui 236  ]
+"513
+[; ;C:/Users/ASUS/Downloads/control.c: 513:             {
+{
+"514
+[; ;C:/Users/ASUS/Downloads/control.c: 514:                 if(che_do == 0)
+[e $ ! == -> _che_do `i -> 0 `i 237  ]
+"515
+[; ;C:/Users/ASUS/Downloads/control.c: 515:                     Chuyen_Che_Do(1, 1);
+[e ( _Chuyen_Che_Do (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+[e $U 238  ]
+"516
+[; ;C:/Users/ASUS/Downloads/control.c: 516:                 else if(quat_on)
+[e :U 237 ]
+[e $ ! != -> _quat_on `i -> 0 `i 239  ]
+"517
+[; ;C:/Users/ASUS/Downloads/control.c: 517:                     Chuyen_Che_Do(1, 0);
+[e ( _Chuyen_Che_Do (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
+[e $U 240  ]
+"518
+[; ;C:/Users/ASUS/Downloads/control.c: 518:                 else
+[e :U 239 ]
+"519
+[; ;C:/Users/ASUS/Downloads/control.c: 519:                     Chuyen_Che_Do(0, 2);
+[e ( _Chuyen_Che_Do (2 , -> -> 0 `i `uc -> -> 2 `i `uc ]
+[e :U 240 ]
+[e :U 238 ]
+"520
+[; ;C:/Users/ASUS/Downloads/control.c: 520:             }
+}
+[e :U 236 ]
+[e :U 235 ]
+[e :U 231 ]
+"521
+[; ;C:/Users/ASUS/Downloads/control.c: 521:             break;
+[e $U 225  ]
+"524
+[; ;C:/Users/ASUS/Downloads/control.c: 524:         case 1:
+[e :U 241 ]
+"525
+[; ;C:/Users/ASUS/Downloads/control.c: 525:         case 2:
+[e :U 242 ]
+"526
+[; ;C:/Users/ASUS/Downloads/control.c: 526:         case 6:
+[e :U 243 ]
+"527
+[; ;C:/Users/ASUS/Downloads/control.c: 527:         case 3:
+[e :U 244 ]
+"528
+[; ;C:/Users/ASUS/Downloads/control.c: 528:             n = So_Muc();
+[e = _n ( _So_Muc ..  ]
+"530
+[; ;C:/Users/ASUS/Downloads/control.c: 530:             if(k == 'D')
+[e $ ! == -> _k `ui -> 68 `ui 245  ]
+"531
+[; ;C:/Users/ASUS/Downloads/control.c: 531:             {
+{
+"532
+[; ;C:/Users/ASUS/Downloads/control.c: 532:                 con_tro++;
+[e ++ _con_tro -> -> 1 `i `uc ]
+"533
+[; ;C:/Users/ASUS/Downloads/control.c: 533:                 if(con_tro >= n) con_tro = 0;
+[e $ ! >= -> _con_tro `i -> _n `i 246  ]
+[e = _con_tro -> -> 0 `i `uc ]
+[e :U 246 ]
+"534
+[; ;C:/Users/ASUS/Downloads/control.c: 534:             }
+}
+[e $U 247  ]
+"535
+[; ;C:/Users/ASUS/Downloads/control.c: 535:             else if(k == 'U')
+[e :U 245 ]
+[e $ ! == -> _k `ui -> 85 `ui 248  ]
+"536
+[; ;C:/Users/ASUS/Downloads/control.c: 536:             {
+{
+"537
+[; ;C:/Users/ASUS/Downloads/control.c: 537:                 if(con_tro == 0) con_tro = n - 1;
+[e $ ! == -> _con_tro `i -> 0 `i 249  ]
+[e = _con_tro -> - -> _n `i -> 1 `i `uc ]
+[e $U 250  ]
+"538
+[; ;C:/Users/ASUS/Downloads/control.c: 538:                 else con_tro--;
+[e :U 249 ]
+[e -- _con_tro -> -> 1 `i `uc ]
+[e :U 250 ]
+"539
+[; ;C:/Users/ASUS/Downloads/control.c: 539:             }
+}
+[e $U 251  ]
+"540
+[; ;C:/Users/ASUS/Downloads/control.c: 540:             else if(k == 'S')
+[e :U 248 ]
+[e $ ! == -> _k `ui -> 83 `ui 252  ]
+"541
+[; ;C:/Users/ASUS/Downloads/control.c: 541:             {
+{
+"542
+[; ;C:/Users/ASUS/Downloads/control.c: 542:                 Chon_Muc(con_tro);
+[e ( _Chon_Muc (1 _con_tro ]
+"543
+[; ;C:/Users/ASUS/Downloads/control.c: 543:             }
+}
+[e :U 252 ]
+[e :U 251 ]
+[e :U 247 ]
+"544
+[; ;C:/Users/ASUS/Downloads/control.c: 544:             break;
+[e $U 225  ]
+"547
+[; ;C:/Users/ASUS/Downloads/control.c: 547:         case 5:
+[e :U 253 ]
+"548
+[; ;C:/Users/ASUS/Downloads/control.c: 548:             if(mk_khoa == 0)
+[e $ ! == -> _mk_khoa `i -> 0 `i 254  ]
+"549
+[; ;C:/Users/ASUS/Downloads/control.c: 549:             {
+{
+"550
+[; ;C:/Users/ASUS/Downloads/control.c: 550:                 if(k == 'U')
+[e $ ! == -> _k `ui -> 85 `ui 255  ]
+"551
+[; ;C:/Users/ASUS/Downloads/control.c: 551:                 {
+{
+"552
+[; ;C:/Users/ASUS/Downloads/control.c: 552:                     if(mk_cur >= 9) mk_cur = 0;
+[e $ ! >= -> _mk_cur `i -> 9 `i 256  ]
+[e = _mk_cur -> -> 0 `i `uc ]
+[e $U 257  ]
+"553
+[; ;C:/Users/ASUS/Downloads/control.c: 553:                     else mk_cur++;
+[e :U 256 ]
+[e ++ _mk_cur -> -> 1 `i `uc ]
+[e :U 257 ]
+"554
+[; ;C:/Users/ASUS/Downloads/control.c: 554:                     mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"555
+[; ;C:/Users/ASUS/Downloads/control.c: 555:                 }
+}
+[e $U 258  ]
+"556
+[; ;C:/Users/ASUS/Downloads/control.c: 556:                 else if(k == 'D')
+[e :U 255 ]
+[e $ ! == -> _k `ui -> 68 `ui 259  ]
+"557
+[; ;C:/Users/ASUS/Downloads/control.c: 557:                 {
+{
+"558
+[; ;C:/Users/ASUS/Downloads/control.c: 558:                     if(mk_cur == 0) mk_cur = 9;
+[e $ ! == -> _mk_cur `i -> 0 `i 260  ]
+[e = _mk_cur -> -> 9 `i `uc ]
+[e $U 261  ]
+"559
+[; ;C:/Users/ASUS/Downloads/control.c: 559:                     else mk_cur--;
+[e :U 260 ]
+[e -- _mk_cur -> -> 1 `i `uc ]
+[e :U 261 ]
+"560
+[; ;C:/Users/ASUS/Downloads/control.c: 560:                     mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"561
+[; ;C:/Users/ASUS/Downloads/control.c: 561:                 }
+}
+[e $U 262  ]
+"562
+[; ;C:/Users/ASUS/Downloads/control.c: 562:                 else if(k == 'S')
+[e :U 259 ]
+[e $ ! == -> _k `ui -> 83 `ui 263  ]
+"563
+[; ;C:/Users/ASUS/Downloads/control.c: 563:                 {
+{
+"564
+[; ;C:/Users/ASUS/Downloads/control.c: 564:                     if(mk_len < 4)
+[e $ ! < -> _mk_len `i -> 4 `i 264  ]
+"565
+[; ;C:/Users/ASUS/Downloads/control.c: 565:                     {
+{
+"566
+[; ;C:/Users/ASUS/Downloads/control.c: 566:                         mk_buf[mk_len] = (unsigned char)('0' + mk_cur);
+[e = *U + &U _mk_buf * -> _mk_len `ux -> -> # *U &U _mk_buf `ui `ux -> + -> 48 `ui -> _mk_cur `ui `uc ]
+"567
+[; ;C:/Users/ASUS/Downloads/control.c: 567:                         mk_len++;
+[e ++ _mk_len -> -> 1 `i `uc ]
+"568
+[; ;C:/Users/ASUS/Downloads/control.c: 568:                         mk_cur = 0;
+[e = _mk_cur -> -> 0 `i `uc ]
+"569
+[; ;C:/Users/ASUS/Downloads/control.c: 569:                         mk_loi = 0;
+[e = _mk_loi -> -> 0 `i `uc ]
+"570
+[; ;C:/Users/ASUS/Downloads/control.c: 570:                     }
+}
+[e :U 264 ]
+"572
+[; ;C:/Users/ASUS/Downloads/control.c: 572:                     if(mk_len == 4)
+[e $ ! == -> _mk_len `i -> 4 `i 265  ]
+"573
+[; ;C:/Users/ASUS/Downloads/control.c: 573:                         Kiem_Tra_MK();
+[e ( _Kiem_Tra_MK ..  ]
+[e :U 265 ]
+"574
+[; ;C:/Users/ASUS/Downloads/control.c: 574:                 }
+}
+[e $U 266  ]
+"575
+[; ;C:/Users/ASUS/Downloads/control.c: 575:                 else if(k == 'R')
+[e :U 263 ]
+[e $ ! == -> _k `ui -> 82 `ui 267  ]
+"576
+[; ;C:/Users/ASUS/Downloads/control.c: 576:                 {
+{
+"577
+[; ;C:/Users/ASUS/Downloads/control.c: 577:                     if(mk_len > 0)
+[e $ ! > -> _mk_len `i -> 0 `i 268  ]
+"578
+[; ;C:/Users/ASUS/Downloads/control.c: 578:                     {
+{
+"579
+[; ;C:/Users/ASUS/Downloads/control.c: 579:                         mk_len--;
+[e -- _mk_len -> -> 1 `i `uc ]
+"580
+[; ;C:/Users/ASUS/Downloads/control.c: 580:                         mk_cur = (unsigned char)(mk_buf[mk_len] - '0');
+[e = _mk_cur -> - -> *U + &U _mk_buf * -> _mk_len `ux -> -> # *U &U _mk_buf `ui `ux `ui -> 48 `ui `uc ]
+"581
+[; ;C:/Users/ASUS/Downloads/control.c: 581:                     }
+}
+[e :U 268 ]
+"582
+[; ;C:/Users/ASUS/Downloads/control.c: 582:                 }
+}
+[e :U 267 ]
+[e :U 266 ]
+[e :U 262 ]
+[e :U 258 ]
+"583
+[; ;C:/Users/ASUS/Downloads/control.c: 583:             }
+}
+[e :U 254 ]
+"584
+[; ;C:/Users/ASUS/Downloads/control.c: 584:             break;
+[e $U 225  ]
+"587
+[; ;C:/Users/ASUS/Downloads/control.c: 587:         case 4:
+[e :U 269 ]
+"588
+[; ;C:/Users/ASUS/Downloads/control.c: 588:             if(k == 'S')
+[e $ ! == -> _k `ui -> 83 `ui 270  ]
+"589
+[; ;C:/Users/ASUS/Downloads/control.c: 589:             {
+{
+"590
+[; ;C:/Users/ASUS/Downloads/control.c: 590:                 Ap_Dung();
+[e ( _Ap_Dung ..  ]
+"591
+[; ;C:/Users/ASUS/Downloads/control.c: 591:                 if(dich == 2)
+[e $ ! == -> _dich `i -> 2 `i 271  ]
+"592
+[; ;C:/Users/ASUS/Downloads/control.c: 592:                     man_hinh = 0;
+[e = _man_hinh -> -> 0 `i `uc ]
+[e $U 272  ]
+"593
+[; ;C:/Users/ASUS/Downloads/control.c: 593:                 else
+[e :U 271 ]
+"594
+[; ;C:/Users/ASUS/Downloads/control.c: 594:                     man_hinh = man_cha;
+[e = _man_hinh _man_cha ]
+[e :U 272 ]
+"595
+[; ;C:/Users/ASUS/Downloads/control.c: 595:             }
+}
+[e $U 273  ]
+"596
+[; ;C:/Users/ASUS/Downloads/control.c: 596:             else if(k == 'U')
+[e :U 270 ]
+[e $ ! == -> _k `ui -> 85 `ui 274  ]
+"597
+[; ;C:/Users/ASUS/Downloads/control.c: 597:             {
+{
+"598
+[; ;C:/Users/ASUS/Downloads/control.c: 598:                 Dieu_Chinh(1, 0);
+[e ( _Dieu_Chinh (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
+"599
+[; ;C:/Users/ASUS/Downloads/control.c: 599:             }
+}
+[e $U 275  ]
+"600
+[; ;C:/Users/ASUS/Downloads/control.c: 600:             else if(k == 'D')
+[e :U 274 ]
+[e $ ! == -> _k `ui -> 68 `ui 276  ]
+"601
+[; ;C:/Users/ASUS/Downloads/control.c: 601:             {
+{
+"602
+[; ;C:/Users/ASUS/Downloads/control.c: 602:                 Dieu_Chinh(0, 0);
+[e ( _Dieu_Chinh (2 , -> -> 0 `i `uc -> -> 0 `i `uc ]
+"603
+[; ;C:/Users/ASUS/Downloads/control.c: 603:             }
+}
+[e $U 277  ]
+"604
+[; ;C:/Users/ASUS/Downloads/control.c: 604:             else if(k == 'R')
+[e :U 276 ]
+[e $ ! == -> _k `ui -> 82 `ui 278  ]
+"605
+[; ;C:/Users/ASUS/Downloads/control.c: 605:             {
+{
+"606
+[; ;C:/Users/ASUS/Downloads/control.c: 606:                 if(dich == 2 || dich == 6)
+[e $ ! || == -> _dich `i -> 2 `i == -> _dich `i -> 6 `i 279  ]
+"607
+[; ;C:/Users/ASUS/Downloads/control.c: 607:                 {
+{
+"608
+[; ;C:/Users/ASUS/Downloads/control.c: 608:                     if(tg_pos >= 3) tg_pos = 0;
+[e $ ! >= -> _tg_pos `i -> 3 `i 280  ]
+[e = _tg_pos -> -> 0 `i `uc ]
+[e $U 281  ]
+"609
+[; ;C:/Users/ASUS/Downloads/control.c: 609:                     else tg_pos++;
+[e :U 280 ]
+[e ++ _tg_pos -> -> 1 `i `uc ]
+[e :U 281 ]
+"610
+[; ;C:/Users/ASUS/Downloads/control.c: 610:                 }
+}
+[e $U 282  ]
+"611
+[; ;C:/Users/ASUS/Downloads/control.c: 611:                 else if(dich == 7)
+[e :U 279 ]
+[e $ ! == -> _dich `i -> 7 `i 283  ]
+"612
+[; ;C:/Users/ASUS/Downloads/control.c: 612:                 {
+{
+"613
+[; ;C:/Users/ASUS/Downloads/control.c: 613:                     if(tg_pos >= 2) tg_pos = 0;
+[e $ ! >= -> _tg_pos `i -> 2 `i 284  ]
+[e = _tg_pos -> -> 0 `i `uc ]
+[e $U 285  ]
+"614
+[; ;C:/Users/ASUS/Downloads/control.c: 614:                     else tg_pos++;
+[e :U 284 ]
+[e ++ _tg_pos -> -> 1 `i `uc ]
+[e :U 285 ]
+"615
+[; ;C:/Users/ASUS/Downloads/control.c: 615:                 }
+}
+[e $U 286  ]
+"616
+[; ;C:/Users/ASUS/Downloads/control.c: 616:                 else
+[e :U 283 ]
+"617
+[; ;C:/Users/ASUS/Downloads/control.c: 617:                     Dieu_Chinh(1, 1);
+[e ( _Dieu_Chinh (2 , -> -> 1 `i `uc -> -> 1 `i `uc ]
+[e :U 286 ]
+[e :U 282 ]
+"618
+[; ;C:/Users/ASUS/Downloads/control.c: 618:             }
+}
+[e :U 278 ]
+[e :U 277 ]
+[e :U 275 ]
+[e :U 273 ]
+"619
+[; ;C:/Users/ASUS/Downloads/control.c: 619:             break;
+[e $U 225  ]
+"621
+[; ;C:/Users/ASUS/Downloads/control.c: 621:         default:
+[e :U 287 ]
+"622
+[; ;C:/Users/ASUS/Downloads/control.c: 622:             man_hinh = 0;
+[e = _man_hinh -> -> 0 `i `uc ]
+"623
+[; ;C:/Users/ASUS/Downloads/control.c: 623:             break;
+[e $U 225  ]
+"624
+[; ;C:/Users/ASUS/Downloads/control.c: 624:     }
+}
+[e $U 225  ]
+[e :U 226 ]
+"496
+[; ;C:/Users/ASUS/Downloads/control.c: 496:     switch(man_hinh)
+[e [\ _man_hinh , $ -> 0 `i 227
+ , $ -> 1 `i 241
+ , $ -> 2 `i 242
+ , $ -> 6 `i 243
+ , $ -> 3 `i 244
+ , $ -> 5 `i 253
+ , $ -> 4 `i 269
+ 287 ]
+[e :U 225 ]
+"626
+[; ;C:/Users/ASUS/Downloads/control.c: 626:     can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+"627
+[; ;C:/Users/ASUS/Downloads/control.c: 627: }
+[e :UE 222 ]
+}
+"636
+[; ;C:/Users/ASUS/Downloads/control.c: 636: void Dieu_Khien_Quat(void)
+[v _Dieu_Khien_Quat `(v ~T0 @X0 1 ef ]
+"637
+[; ;C:/Users/ASUS/Downloads/control.c: 637: {
+{
+[e :U _Dieu_Khien_Quat ]
+[f ]
+"638
+[; ;C:/Users/ASUS/Downloads/control.c: 638:     unsigned char duty = 0, out, cu;
+[v _duty `uc ~T0 @X0 1 a ]
+[e = _duty -> -> 0 `i `uc ]
+[v _out `uc ~T0 @X0 1 a ]
+[v _cu `uc ~T0 @X0 1 a ]
+"639
+[; ;C:/Users/ASUS/Downloads/control.c: 639:     int d;
+[v _d `i ~T0 @X0 1 a ]
+"641
+[; ;C:/Users/ASUS/Downloads/control.c: 641:     if(che_do == 1)
+[e $ ! == -> _che_do `i -> 1 `i 289  ]
+"642
+[; ;C:/Users/ASUS/Downloads/control.c: 642:     {
+{
+"643
+[; ;C:/Users/ASUS/Downloads/control.c: 643:         duty = quat_on ? cfg[1] : 0;
+[e = _duty -> ? != -> _quat_on `i -> 0 `i : -> *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 0 `i `uc ]
+"644
+[; ;C:/Users/ASUS/Downloads/control.c: 644:         quat_tu_dong = 0;
+[e = _quat_tu_dong -> -> 0 `i `uc ]
+"645
+[; ;C:/Users/ASUS/Downloads/control.c: 645:         auto_ep = 0;
+[e = _auto_ep -> -> 0 `i `uc ]
+"646
+[; ;C:/Users/ASUS/Downloads/control.c: 646:     }
+}
+[e $U 290  ]
+"647
+[; ;C:/Users/ASUS/Downloads/control.c: 647:     else
+[e :U 289 ]
+"648
+[; ;C:/Users/ASUS/Downloads/control.c: 648:     {
+{
+"649
+[; ;C:/Users/ASUS/Downloads/control.c: 649:         cu = quat_tu_dong;
+[e = _cu _quat_tu_dong ]
+"651
+[; ;C:/Users/ASUS/Downloads/control.c: 651:         if(nhiet_do >= cfg[3])
+[e $ ! >= -> _nhiet_do `i -> *U + &U _cfg * -> -> -> 3 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i 291  ]
+"652
+[; ;C:/Users/ASUS/Downloads/control.c: 652:         {
+{
+"653
+[; ;C:/Users/ASUS/Downloads/control.c: 653:             if(!quat_tu_dong)
+[e $ ! ! != -> _quat_tu_dong `i -> 0 `i 292  ]
+"654
+[; ;C:/Users/ASUS/Downloads/control.c: 654:             {
+{
+"655
+[; ;C:/Users/ASUS/Downloads/control.c: 655:                 quat_tu_dong = 1;
+[e = _quat_tu_dong -> -> 1 `i `uc ]
+"656
+[; ;C:/Users/ASUS/Downloads/control.c: 656:                 if(tb_im == 0)
+[e $ ! == -> _tb_im `i -> 0 `i 293  ]
+"657
+[; ;C:/Users/ASUS/Downloads/control.c: 657:                     Bao(3);
+[e ( _Bao (1 -> -> 3 `i `uc ]
+[e :U 293 ]
+"658
+[; ;C:/Users/ASUS/Downloads/control.c: 658:             }
+}
+[e :U 292 ]
+"659
+[; ;C:/Users/ASUS/Downloads/control.c: 659:         }
+}
+[e $U 294  ]
+"660
+[; ;C:/Users/ASUS/Downloads/control.c: 660:         else if((int)nhiet_do < (int)cfg[3] - 1)
+[e :U 291 ]
+[e $ ! < -> _nhiet_do `i - -> *U + &U _cfg * -> -> -> 3 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 1 `i 295  ]
+"661
+[; ;C:/Users/ASUS/Downloads/control.c: 661:         {
+{
+"662
+[; ;C:/Users/ASUS/Downloads/control.c: 662:             if(quat_tu_dong)
+[e $ ! != -> _quat_tu_dong `i -> 0 `i 296  ]
+"663
+[; ;C:/Users/ASUS/Downloads/control.c: 663:             {
+{
+"664
+[; ;C:/Users/ASUS/Downloads/control.c: 664:                 quat_tu_dong = 0;
+[e = _quat_tu_dong -> -> 0 `i `uc ]
+"665
+[; ;C:/Users/ASUS/Downloads/control.c: 665:                 if(tb_im == 0)
+[e $ ! == -> _tb_im `i -> 0 `i 297  ]
+"666
+[; ;C:/Users/ASUS/Downloads/control.c: 666:                     Bao(4);
+[e ( _Bao (1 -> -> 4 `i `uc ]
+[e :U 297 ]
+"667
+[; ;C:/Users/ASUS/Downloads/control.c: 667:             }
+}
+[e :U 296 ]
+"668
+[; ;C:/Users/ASUS/Downloads/control.c: 668:         }
+}
+[e :U 295 ]
+[e :U 294 ]
+"670
+[; ;C:/Users/ASUS/Downloads/control.c: 670:         if(quat_tu_dong != cu)
+[e $ ! != -> _quat_tu_dong `i -> _cu `i 298  ]
+"671
+[; ;C:/Users/ASUS/Downloads/control.c: 671:             auto_ep = 0;
+[e = _auto_ep -> -> 0 `i `uc ]
+[e :U 298 ]
+"673
+[; ;C:/Users/ASUS/Downloads/control.c: 673:         if(auto_ep == 2)
+[e $ ! == -> _auto_ep `i -> 2 `i 299  ]
+"674
+[; ;C:/Users/ASUS/Downloads/control.c: 674:             duty = 0;
+[e = _duty -> -> 0 `i `uc ]
+[e $U 300  ]
+"675
+[; ;C:/Users/ASUS/Downloads/control.c: 675:         else if(quat_tu_dong)
+[e :U 299 ]
+[e $ ! != -> _quat_tu_dong `i -> 0 `i 301  ]
+"676
+[; ;C:/Users/ASUS/Downloads/control.c: 676:         {
+{
+"678
+[; ;C:/Users/ASUS/Downloads/control.c: 678:             d = 40 + ((int)nhiet_do - (int)cfg[3]) * 6;
+[e = _d + -> 40 `i * - -> _nhiet_do `i -> *U + &U _cfg * -> -> -> 3 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 6 `i ]
+"679
+[; ;C:/Users/ASUS/Downloads/control.c: 679:             if(d < 40) d = 40;
+[e $ ! < _d -> 40 `i 302  ]
+[e = _d -> 40 `i ]
+[e :U 302 ]
+"680
+[; ;C:/Users/ASUS/Downloads/control.c: 680:             if(d > 100) d = 100;
+[e $ ! > _d -> 100 `i 303  ]
+[e = _d -> 100 `i ]
+[e :U 303 ]
+"681
+[; ;C:/Users/ASUS/Downloads/control.c: 681:             duty = (unsigned char)d;
+[e = _duty -> _d `uc ]
+"682
+[; ;C:/Users/ASUS/Downloads/control.c: 682:         }
+}
+[e $U 304  ]
+"683
+[; ;C:/Users/ASUS/Downloads/control.c: 683:         else if(auto_ep == 1)
+[e :U 301 ]
+[e $ ! == -> _auto_ep `i -> 1 `i 305  ]
+"684
+[; ;C:/Users/ASUS/Downloads/control.c: 684:             duty = cfg[1];
+[e = _duty *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux ]
+[e :U 305 ]
+[e :U 304 ]
+[e :U 300 ]
+"685
+[; ;C:/Users/ASUS/Downloads/control.c: 685:     }
+}
+[e :U 290 ]
+"689
+[; ;C:/Users/ASUS/Downloads/control.c: 689:     if(duty == 0)
+[e $ ! == -> _duty `i -> 0 `i 306  ]
+"690
+[; ;C:/Users/ASUS/Downloads/control.c: 690:         quat_kick = 0;
+[e = _quat_kick -> -> 0 `i `uc ]
+[e $U 307  ]
+"691
+[; ;C:/Users/ASUS/Downloads/control.c: 691:     else if(duty_hien_tai == 0 && duty < 70)
+[e :U 306 ]
+[e $ ! && == -> _duty_hien_tai `i -> 0 `i < -> _duty `i -> 70 `i 308  ]
+"692
+[; ;C:/Users/ASUS/Downloads/control.c: 692:         quat_kick = 3;
+[e = _quat_kick -> -> 3 `i `uc ]
+[e :U 308 ]
+[e :U 307 ]
+"694
+[; ;C:/Users/ASUS/Downloads/control.c: 694:     duty_hien_tai = duty;
+[e = _duty_hien_tai _duty ]
+"696
+[; ;C:/Users/ASUS/Downloads/control.c: 696:     out = PWM_Map(duty);
+[e = _out ( _PWM_Map (1 _duty ]
+"697
+[; ;C:/Users/ASUS/Downloads/control.c: 697:     if(quat_kick > 0)
+[e $ ! > -> _quat_kick `i -> 0 `i 309  ]
+"698
+[; ;C:/Users/ASUS/Downloads/control.c: 698:     {
+{
+"699
+[; ;C:/Users/ASUS/Downloads/control.c: 699:         quat_kick--;
+[e -- _quat_kick -> -> 1 `i `uc ]
+"700
+[; ;C:/Users/ASUS/Downloads/control.c: 700:         out = 100;
+[e = _out -> -> 100 `i `uc ]
+"701
+[; ;C:/Users/ASUS/Downloads/control.c: 701:     }
+}
+[e :U 309 ]
+"703
+[; ;C:/Users/ASUS/Downloads/control.c: 703:     if(out != duty_pwm)
+[e $ ! != -> _out `i -> _duty_pwm `i 310  ]
+"704
+[; ;C:/Users/ASUS/Downloads/control.c: 704:     {
+{
+"705
+[; ;C:/Users/ASUS/Downloads/control.c: 705:         duty_pwm = out;
+[e = _duty_pwm _out ]
+"706
+[; ;C:/Users/ASUS/Downloads/control.c: 706:         PWM_Set_Duty(out);
+[e ( _PWM_Set_Duty (1 _out ]
+"707
+[; ;C:/Users/ASUS/Downloads/control.c: 707:     }
+}
+[e :U 310 ]
+"708
+[; ;C:/Users/ASUS/Downloads/control.c: 708: }
+[e :UE 288 ]
+}
+"716
+[; ;C:/Users/ASUS/Downloads/control.c: 716: void Doi_Quat(void)
+[v _Doi_Quat `(v ~T0 @X0 1 ef ]
+"717
+[; ;C:/Users/ASUS/Downloads/control.c: 717: {
+{
+[e :U _Doi_Quat ]
+[f ]
+"718
+[; ;C:/Users/ASUS/Downloads/control.c: 718:     if(che_do != 0)
+[e $ ! != -> _che_do `i -> 0 `i 312  ]
+"719
+[; ;C:/Users/ASUS/Downloads/control.c: 719:         return;
+[e $UE 311  ]
+[e :U 312 ]
+"721
+[; ;C:/Users/ASUS/Downloads/control.c: 721:     if(duty_hien_tai > 0)
+[e $ ! > -> _duty_hien_tai `i -> 0 `i 313  ]
+"722
+[; ;C:/Users/ASUS/Downloads/control.c: 722:     {
+{
+"723
+[; ;C:/Users/ASUS/Downloads/control.c: 723:         auto_ep = 2;
+[e = _auto_ep -> -> 2 `i `uc ]
+"724
+[; ;C:/Users/ASUS/Downloads/control.c: 724:         Bao(2);
+[e ( _Bao (1 -> -> 2 `i `uc ]
+"725
+[; ;C:/Users/ASUS/Downloads/control.c: 725:     }
+}
+[e $U 314  ]
+"726
+[; ;C:/Users/ASUS/Downloads/control.c: 726:     else
+[e :U 313 ]
+"727
+[; ;C:/Users/ASUS/Downloads/control.c: 727:     {
+{
+"728
+[; ;C:/Users/ASUS/Downloads/control.c: 728:         auto_ep = 1;
+[e = _auto_ep -> -> 1 `i `uc ]
+"729
+[; ;C:/Users/ASUS/Downloads/control.c: 729:         if(cfg[1] < 10)
+[e $ ! < -> *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i -> 10 `i 315  ]
+"730
+[; ;C:/Users/ASUS/Downloads/control.c: 730:             cfg[1] = 100;
+[e = *U + &U _cfg * -> -> -> 1 `i `ui `ux -> -> # *U &U _cfg `ui `ux -> -> 100 `i `uc ]
+[e :U 315 ]
+"731
+[; ;C:/Users/ASUS/Downloads/control.c: 731:         Bao(1);
+[e ( _Bao (1 -> -> 1 `i `uc ]
+"732
+[; ;C:/Users/ASUS/Downloads/control.c: 732:     }
+}
+[e :U 314 ]
+"734
+[; ;C:/Users/ASUS/Downloads/control.c: 734:     Dieu_Khien_Quat();
+[e ( _Dieu_Khien_Quat ..  ]
+"735
+[; ;C:/Users/ASUS/Downloads/control.c: 735: }
+[e :UE 311 ]
+}
+"744
+[; ;C:/Users/ASUS/Downloads/control.c: 744: void Xet_Nguoi_Gan(void)
+[v _Xet_Nguoi_Gan `(v ~T0 @X0 1 ef ]
+"745
+[; ;C:/Users/ASUS/Downloads/control.c: 745: {
+{
+[e :U _Xet_Nguoi_Gan ]
+[f ]
+"746
+[; ;C:/Users/ASUS/Downloads/control.c: 746:     if(khoang_cach < cfg[5])
+[e $ ! < _khoang_cach -> *U + &U _cfg * -> -> -> 5 `i `ui `ux -> -> # *U &U _cfg `ui `ux `ui 317  ]
+"747
+[; ;C:/Users/ASUS/Downloads/control.c: 747:     {
+{
+"748
+[; ;C:/Users/ASUS/Downloads/control.c: 748:         if(!kc_vp)
+[e $ ! ! != -> _kc_vp `i -> 0 `i 318  ]
+"749
+[; ;C:/Users/ASUS/Downloads/control.c: 749:         {
+{
+"750
+[; ;C:/Users/ASUS/Downloads/control.c: 750:             kc_vp = 1;
+[e = _kc_vp -> -> 1 `i `uc ]
+"751
+[; ;C:/Users/ASUS/Downloads/control.c: 751:             bz_kc = 30;
+[e = _bz_kc -> -> 30 `i `uc ]
+"752
+[; ;C:/Users/ASUS/Downloads/control.c: 752:             Bao(7);
+[e ( _Bao (1 -> -> 7 `i `uc ]
+"753
+[; ;C:/Users/ASUS/Downloads/control.c: 753:             tb_cnt = 30;
+[e = _tb_cnt -> -> 30 `i `uc ]
+"754
+[; ;C:/Users/ASUS/Downloads/control.c: 754:         }
+}
+[e :U 318 ]
+"755
+[; ;C:/Users/ASUS/Downloads/control.c: 755:     }
+}
+[e $U 319  ]
+"756
+[; ;C:/Users/ASUS/Downloads/control.c: 756:     else if(khoang_cach >= (unsigned int)cfg[5] + 2)
+[e :U 317 ]
+[e $ ! >= _khoang_cach + -> *U + &U _cfg * -> -> -> 5 `i `ui `ux -> -> # *U &U _cfg `ui `ux `ui -> -> 2 `i `ui 320  ]
+"757
+[; ;C:/Users/ASUS/Downloads/control.c: 757:     {
+{
+"758
+[; ;C:/Users/ASUS/Downloads/control.c: 758:         kc_vp = 0;
+[e = _kc_vp -> -> 0 `i `uc ]
+"759
+[; ;C:/Users/ASUS/Downloads/control.c: 759:     }
+}
+[e :U 320 ]
+[e :U 319 ]
+"760
+[; ;C:/Users/ASUS/Downloads/control.c: 760: }
+[e :UE 316 ]
+}
+"768
+[; ;C:/Users/ASUS/Downloads/control.c: 768: void Canh_Bao(void)
+[v _Canh_Bao `(v ~T0 @X0 1 ef ]
+"769
+[; ;C:/Users/ASUS/Downloads/control.c: 769: {
+{
+[e :U _Canh_Bao ]
+[f ]
+"770
+[; ;C:/Users/ASUS/Downloads/control.c: 770:     unsigned char cb = 0;
+[v _cb `uc ~T0 @X0 1 a ]
+[e = _cb -> -> 0 `i `uc ]
+"772
+[; ;C:/Users/ASUS/Downloads/control.c: 772:     if(nd_en && nhiet_do >= cfg[4])
+[e $ ! && != -> _nd_en `i -> 0 `i >= -> _nhiet_do `i -> *U + &U _cfg * -> -> -> 4 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i 322  ]
+"773
+[; ;C:/Users/ASUS/Downloads/control.c: 773:         cb = 1;
+[e = _cb -> -> 1 `i `uc ]
+[e :U 322 ]
+"775
+[; ;C:/Users/ASUS/Downloads/control.c: 775:     if(bz_hen > 0)
+[e $ ! > -> _bz_hen `i -> 0 `i 323  ]
+"776
+[; ;C:/Users/ASUS/Downloads/control.c: 776:     {
+{
+"777
+[; ;C:/Users/ASUS/Downloads/control.c: 777:         bz_hen--;
+[e -- _bz_hen -> -> 1 `i `uc ]
+"778
+[; ;C:/Users/ASUS/Downloads/control.c: 778:         cb = 1;
+[e = _cb -> -> 1 `i `uc ]
+"779
+[; ;C:/Users/ASUS/Downloads/control.c: 779:     }
+}
+[e :U 323 ]
+"781
+[; ;C:/Users/ASUS/Downloads/control.c: 781:     if(bz_kc > 0)
+[e $ ! > -> _bz_kc `i -> 0 `i 324  ]
+"782
+[; ;C:/Users/ASUS/Downloads/control.c: 782:     {
+{
+"783
+[; ;C:/Users/ASUS/Downloads/control.c: 783:         bz_kc--;
+[e -- _bz_kc -> -> 1 `i `uc ]
+"784
+[; ;C:/Users/ASUS/Downloads/control.c: 784:         cb = 1;
+[e = _cb -> -> 1 `i `uc ]
+"785
+[; ;C:/Users/ASUS/Downloads/control.c: 785:     }
+}
+[e :U 324 ]
+"787
+[; ;C:/Users/ASUS/Downloads/control.c: 787:     bz_cnt++;
+[e ++ _bz_cnt -> -> 1 `i `uc ]
+"788
+[; ;C:/Users/ASUS/Downloads/control.c: 788:     if(bz_cnt >= 5)
+[e $ ! >= -> _bz_cnt `i -> 5 `i 325  ]
+"789
+[; ;C:/Users/ASUS/Downloads/control.c: 789:         bz_cnt = 0;
+[e = _bz_cnt -> -> 0 `i `uc ]
+[e :U 325 ]
+"791
+[; ;C:/Users/ASUS/Downloads/control.c: 791:     if(bz_mk > 0)
+[e $ ! > -> _bz_mk `i -> 0 `i 326  ]
+"792
+[; ;C:/Users/ASUS/Downloads/control.c: 792:     {
+{
+"793
+[; ;C:/Users/ASUS/Downloads/control.c: 793:         bz_mk--;
+[e -- _bz_mk -> -> 1 `i `uc ]
+"794
+[; ;C:/Users/ASUS/Downloads/control.c: 794:         RD1 = 1;
+[e = _RD1 -> -> 1 `i `b ]
+"795
+[; ;C:/Users/ASUS/Downloads/control.c: 795:     }
+}
+[e $U 327  ]
+"796
+[; ;C:/Users/ASUS/Downloads/control.c: 796:     else
+[e :U 326 ]
+"797
+[; ;C:/Users/ASUS/Downloads/control.c: 797:         RD1 = (cb && bz_cnt < 2) ? 1 : 0;
+[e = _RD1 -> ? && != -> _cb `i -> 0 `i < -> _bz_cnt `i -> 2 `i : -> 1 `i -> 0 `i `b ]
+[e :U 327 ]
+"798
+[; ;C:/Users/ASUS/Downloads/control.c: 798: }
+[e :UE 321 ]
+}
+"804
+[; ;C:/Users/ASUS/Downloads/control.c: 804: void Den_Canh_Bao(void)
+[v _Den_Canh_Bao `(v ~T0 @X0 1 ef ]
+"805
+[; ;C:/Users/ASUS/Downloads/control.c: 805: {
+{
+[e :U _Den_Canh_Bao ]
+[f ]
+"806
+[; ;C:/Users/ASUS/Downloads/control.c: 806:     RC3 = (nd_en && nhiet_do >= cfg[4]) ? 1 : 0;
+[e = _RC3 -> ? && != -> _nd_en `i -> 0 `i >= -> _nhiet_do `i -> *U + &U _cfg * -> -> -> 4 `i `ui `ux -> -> # *U &U _cfg `ui `ux `i : -> 1 `i -> 0 `i `b ]
+"807
+[; ;C:/Users/ASUS/Downloads/control.c: 807:     RC0 = kc_vp ? 1 : 0;
+[e = _RC0 -> ? != -> _kc_vp `i -> 0 `i : -> 1 `i -> 0 `i `b ]
+"808
+[; ;C:/Users/ASUS/Downloads/control.c: 808: }
+[e :UE 328 ]
+}
+"813
+[; ;C:/Users/ASUS/Downloads/control.c: 813: void Tick_1s(void)
+[v _Tick_1s `(v ~T0 @X0 1 ef ]
+"814
+[; ;C:/Users/ASUS/Downloads/control.c: 814: {
+{
+[e :U _Tick_1s ]
+[f ]
+"816
+[; ;C:/Users/ASUS/Downloads/control.c: 816:     if(mk_khoa > 0)
+[e $ ! > -> _mk_khoa `i -> 0 `i 330  ]
+"817
+[; ;C:/Users/ASUS/Downloads/control.c: 817:     {
+{
+"818
+[; ;C:/Users/ASUS/Downloads/control.c: 818:         mk_khoa--;
+[e -- _mk_khoa -> -> 1 `i `uc ]
+"819
+[; ;C:/Users/ASUS/Downloads/control.c: 819:         if(man_hinh == 5)
+[e $ ! == -> _man_hinh `i -> 5 `i 331  ]
+"820
+[; ;C:/Users/ASUS/Downloads/control.c: 820:             can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+[e :U 331 ]
+"821
+[; ;C:/Users/ASUS/Downloads/control.c: 821:     }
+}
+[e :U 330 ]
+"823
+[; ;C:/Users/ASUS/Downloads/control.c: 823:     if(co_hen_gio)
+[e $ ! != -> _co_hen_gio `i -> 0 `i 332  ]
+"824
+[; ;C:/Users/ASUS/Downloads/control.c: 824:     {
+{
+"825
+[; ;C:/Users/ASUS/Downloads/control.c: 825:         if(hen_gio > 0)
+[e $ ! > _hen_gio -> -> 0 `i `ui 333  ]
+"826
+[; ;C:/Users/ASUS/Downloads/control.c: 826:             hen_gio--;
+[e -- _hen_gio -> -> 1 `i `ui ]
+[e :U 333 ]
+"828
+[; ;C:/Users/ASUS/Downloads/control.c: 828:         if(hen_gio == 0)
+[e $ ! == _hen_gio -> -> 0 `i `ui 334  ]
+"829
+[; ;C:/Users/ASUS/Downloads/control.c: 829:         {
+{
+"830
+[; ;C:/Users/ASUS/Downloads/control.c: 830:             co_hen_gio = 0;
+[e = _co_hen_gio -> -> 0 `i `uc ]
+"831
+[; ;C:/Users/ASUS/Downloads/control.c: 831:             Dat_Che_Do(1, 0);
+[e ( _Dat_Che_Do (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
+"832
+[; ;C:/Users/ASUS/Downloads/control.c: 832:             bz_hen = 30;
+[e = _bz_hen -> -> 30 `i `uc ]
+"833
+[; ;C:/Users/ASUS/Downloads/control.c: 833:             Bao(6);
+[e ( _Bao (1 -> -> 6 `i `uc ]
+"834
+[; ;C:/Users/ASUS/Downloads/control.c: 834:         }
+}
+[e $U 335  ]
+"835
+[; ;C:/Users/ASUS/Downloads/control.c: 835:         else if(hen_gio <= 3)
+[e :U 334 ]
+[e $ ! <= _hen_gio -> -> 3 `i `ui 336  ]
+"836
+[; ;C:/Users/ASUS/Downloads/control.c: 836:         {
+{
+"837
+[; ;C:/Users/ASUS/Downloads/control.c: 837:             bz_hen = 3;
+[e = _bz_hen -> -> 3 `i `uc ]
+"838
+[; ;C:/Users/ASUS/Downloads/control.c: 838:             can_ve = 1;
+[e = _can_ve -> -> 1 `i `uc ]
+"839
+[; ;C:/Users/ASUS/Downloads/control.c: 839:         }
+}
+[e :U 336 ]
+[e :U 335 ]
+"840
+[; ;C:/Users/ASUS/Downloads/control.c: 840:     }
+}
+[e :U 332 ]
+"841
+[; ;C:/Users/ASUS/Downloads/control.c: 841: }
+[e :UE 329 ]
+}
